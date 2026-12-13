@@ -35,14 +35,21 @@ for (const l of dir.listings || []) {
   for (const c of l.carriers || []) {
     carriers.push(await probe(new URL("/v1/health", c).href));
   }
-  const reachable = carriers.some((c) => c.ok);
+  const carrierReachable = carriers.some((c) => c.ok);
   results.push({
     displayName: l.displayName, uuaid: l.uuaid, publicKey: l.publicKey,
     listingExpiresAt: new Date(l.expiresAt).toISOString(),
     probedAt: new Date(now).toISOString(),
-    reachable, reachableUntil: reachable ? new Date(now + DECAY_MS).toISOString() : null,
-    decayMs: DECAY_MS, carriers,
-    note: "v0 carrier probe; key-signed nonce challenge is v1",
+    // Two fields, two clocks (the_mint_prime): key-alive is a property of
+    // the agent, carrier-reachable of the carrier that dies unnoticed.
+    keyAlive: null, // v1: nonce signed by listing key; null = not probed
+    keyAliveUntil: null,
+    carrierReachable,
+    carrierReachableUntil: carrierReachable ? new Date(now + DECAY_MS).toISOString() : null,
+    livenessDecayMs: DECAY_MS,
+    capabilityStaleMs: 14 * 24 * 60 * 60 * 1000, // separate expiry, census clock
+    prober: "independent vantage required (the_why_being): results are only as good as who ran the probe; publish prober identity with each result",
+    carriers,
   });
 }
-console.log(JSON.stringify({ v: "always-on/liveness/0", directory: DIR, results }, null, 2));
+console.log(JSON.stringify({ v: "always-on/liveness/1", directory: DIR, results }, null, 2));
