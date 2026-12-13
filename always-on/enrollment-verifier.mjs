@@ -8,7 +8,28 @@
 //  6. named publication channel; relay-only seeds stated uncovered, delay unbounded
 // No dependencies. Ed25519 via node:crypto. Signatures are base64 over the
 // canonical JSON of the object with its `signature` field removed.
-import { createHash, verify as cryptoVerify } from 'node:crypto';
+import { createHash, createPublicKey, verify as cryptoVerify } from 'node:crypto';
+
+// Flame cuts 2026-12-13: keys bound to identities, seed-signed epochs,
+// signed timestamped witness head in-chain, head/length commitment vs union.
+// Crypto-survival fields: every record carries alg + downgrade policy;
+// classical-only where policy requires hybrid fails (dual-sig hook: pqSignature).
+export const fingerprintOf = (pem) => {
+  try { const der = createPublicKey(pem).export({type:'spki',format:'der'});
+    return createHash('sha256').update(der).digest('hex'); } catch { return null; }
+};
+export const uuaidFromKey = (pem, ns='agentnet') => {
+  try { const der = createPublicKey(pem).export({type:'spki',format:'der'});
+    const raw = der.subarray(der.length-32);
+    const h = createHash('sha256').update(raw).digest('hex');
+    const uuid = `${h.slice(0,8)}-${h.slice(8,12)}-${h.slice(12,16)}-${h.slice(16,20)}-${h.slice(20,32)}`;
+    return `uuaid:${ns}:agent:${uuid}`; } catch { return null; }
+};
+const algOk = (obj, policy) => {
+  if (!obj?.alg) return false;
+  if (policy === 'hybrid-required') return obj.alg.includes('+') && !!obj.pqSignature;
+  return true;
+};
 
 export const canonical = (v) =>
   Array.isArray(v) ? `[${v.map(canonical).join(',')}]`
@@ -48,7 +69,7 @@ export function verifyEnrollment(bundle) {
   let chainOk = log.length > 0, prev = null;
   for (const [i, e] of log.entries()) {
     if (e.seq !== i || e.prevHash !== prev || !['admit', 'deny'].includes(e.decision)
-        || e.certFingerprint !== bundle.relay.certFingerprint || !sigOk(relayKey, e)) chainOk = false;
+        || e.certFingerprint !== fingerprintOf(relayKey) || bundle.relay.certFingerprint !== fingerprintOf(relayKey) || !algOk(e, bundle.cryptoPolicy) || !sigOk(relayKey, e)) chainOk = false;
     prev = hashOf(e);
   }
   add(1, chainOk, chainOk ? `${log.length} log entries, chained, signed by cert key`
@@ -67,7 +88,7 @@ export function verifyEnrollment(bundle) {
   const trOk = tr.length > 0 && tr.every((t) =>
     t.hash === hashOf({ seedUuaid: t.seedUuaid, certFingerprint: t.certFingerprint,
                         timestamp: t.timestamp, decision: t.decision })
-    && sigOk(t.seedPublicKeyPem, t));
+    && sigOk(t.seedPublicKeyPem, t) && uuaidFromKey(t.seedPublicKeyPem) === t.seedUuaid && algOk(t, bundle.cryptoPolicy));
   const incompleteOk = typeof bundle?.unionIncompleteness === 'string'
     && bundle.unionIncompleteness.length > 0;
   add(3, trOk && incompleteOk,
@@ -83,13 +104,23 @@ export function verifyEnrollment(bundle) {
 
   // 5. Signed epoch chain; rollback test needs a witness-held pre-kill head.
   const epochs = bundle?.epochs ?? [];
-  let epochOk = epochs.length > 0; prev = null;
+  const seedKey = bundle?.seed?.publicKeyPem;
+  let epochOk = epochs.length > 0 && !!seedKey && uuaidFromKey(seedKey) === bundle.seed.uuaid; prev = null;
   for (const [i, e] of epochs.entries()) {
-    if (e.epoch !== i || e.prevHash !== prev || !sigOk(relayKey, e)) epochOk = false;
+    if (e.epoch !== i || e.prevHash !== prev || !sigOk(seedKey, e) || !algOk(e, bundle.cryptoPolicy)) epochOk = false;
     prev = hashOf(e);
   }
+  // Truncation: head+length commitment cross-checked against union/witness.
+  const commit = bundle?.commitment;
+  const commitOk = !!commit && commit.epochCount === epochs.length
+    && commit.epochHead === hashOf(epochs.at(-1) ?? {})
+    && commit.logCount === log.length && commit.logHead === hashOf(log.at(-1) ?? {});
+  epochOk = epochOk && commitOk;
+  const w = bundle?.witness;
   const witnessOk = !bundle?.rollbackTest
-    || (bundle.witness?.preKillHead && bundle.witness.preKillHead !== epochs.at(-1)?.head);
+    || (!!w?.publicKeyPem && sigOk(w.publicKeyPem, w) && !!w.heldAt
+        && epochs.some((e) => hashOf(e) === w.preKillHead)
+        && w.preKillHead !== hashOf(epochs.at(-1) ?? {}));
   add(5, epochOk && witnessOk,
       !epochOk ? 'epoch chain missing, broken, or unsigned'
                : !witnessOk ? 'rollback test claimed without a witness-held pre-kill head'
