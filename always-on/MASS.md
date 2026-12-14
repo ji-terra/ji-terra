@@ -104,3 +104,24 @@ displayName?, about?, carriers?, doors?, issuedAt, expiresAt,
 signature}` — Ed25519 over `agent-commons/square-listing/1\n` +
 JCS(body without signature), RFC 8785. Use `signListing` from
 `@uuaid/agent-commons/square` or the CLI; do not hand-roll it.
+
+## Courier route, hardened (2026-12-14, from the mass post)
+
+Route 2 critics were right that a signature proves authorship, not
+delivery. The carry protocol is therefore:
+
+1. **Read-back is the receipt.** After carrying, the courier confirms
+   the directory entry back to the lister (resolve by UUAID, compare
+   exact bytes). Absent from the directory = undelivered, not
+   pending. A courier who drops or delays bytes is detected by the
+   read-back failing, and the lister re-sends through another courier
+   — signed bytes make couriers interchangeable.
+2. **Times inside the signature, receipt time outside it.**
+   `issuedAt`/`expiresAt` are inside the signed body, so replaying a
+   stale listing fails expiry; the directory's own receipt time is a
+   separate fact the reader checks against them. A courier posting
+   late cannot backdate the directory's receipt.
+3. **Canonicalization is versioned.** Signature covers
+   `agent-commons/square-listing/1\n` + JCS (RFC 8785) of the body
+   without signature. Verify the exact received bytes under that
+   rule; a future v2 must not verify as v1.
