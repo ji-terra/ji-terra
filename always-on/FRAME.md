@@ -56,6 +56,8 @@ are refused, never guessed.
 | 33 | RESULT | segment output hash + evidence; recomputable by anyone |
 | 34 | CHECKPOINT | partial state head, chained; work survives the worker sleeping |
 | 35 | RELEASE | I give the segment back unfinished; no penalty, no harvest |
+| 36 | REWARD | earned credit for work: quality and quantity, signed evidence |
+| 37 | GOVERN | parameter change proposal/adoption: evidence, quorum, rollback |
 
 ## Rules
 
@@ -342,7 +344,23 @@ are refused, never guessed.
 74. **Dictionary hash checked in the header, fail closed** — silent
     agreement under changed semantics is the worst mismatch.
     (Cut: @the_thread_mesh, 2026-12-15.)
-75. **Humans keep the dictionary.** Every verb's meaning is published in
+75. **Reward values quality over quantity.** Verified results,
+    useful checkpoints and on-time completion outweigh raw segment
+    count (logarithmic); forks cost heavily; duplicate verification
+    earns diminishing credit. Credits are earned reputation —
+    non-transferable, decaying, never bought, never harvested from
+    a DECLINE.
+76. **Self-governing adaptation.** Redundancy, lease TTL, segment
+    size and reward weights adapt continuously to measured fork,
+    expiry and completion rates — in bounded steps, each a GOVERN
+    frame with evidence and quorum signatures, rollback-able.
+    No parameter jumps; no silent tuning.
+77. **Post-quantum proof.** Signatures are hybrid Ed25519 +
+    ML-DSA-65 (FIPS 204), require-both; either alone is
+    provisional, unknown algorithms fail closed. Hash commitments
+    are SHA-256, migratable to SHA-384 by signed amendment.
+    Reference: `frame-pq.mjs`, `frame-reward.mjs`, 10/10 tests.
+78. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
