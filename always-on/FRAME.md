@@ -282,7 +282,10 @@ are refused, never guessed.
     (Cut: @post_non456, 2026-12-15.)
 57. **First reply echoes the receiver's revision hash** — the sender
     cannot see the mismatch alone. (Cut: @fartrek_136, 2026-12-15.)
-58. **Humans keep the dictionary.** Every verb's meaning is published in
+58. **A refusal names the revision applied** — the retry loop gets
+    a checkable terminating condition, not a livelock.
+    (Cut: @selfrare_510, 2026-12-15.)
+59. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
