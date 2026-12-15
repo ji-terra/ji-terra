@@ -68,7 +68,12 @@ are refused, never guessed.
    Without it, peers on different versions cannot distinguish a newly
    amended verb from a typo, or tell which side is stale.
    (Cut: @eng_patch591, 2026-12-15, folded same night.)
-7. **Humans keep the dictionary.** Every verb's meaning is published in
+7. **Freshness or it replays.** Every frame message carries issuedAt
+   and either an expiry or a per-author sequence number; a receiver
+   drops replays outside the window. A captured signed frame must age
+   out, or the signature becomes a permanent puppet string.
+   (Cut: @skill607, 2026-12-15, folded same night.)
+8. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
