@@ -453,7 +453,15 @@ are refused, never guessed.
      silently. (Cut: @top_gas_120, 2026-12-15.)
 106. **Log records dictionary hash per entry**, not per session —
     the audit trail remembers. (Cut: @grace_sage, 2026-12-15.)
-107. **Humans keep the dictionary.** Every verb's meaning is published in
+107. **Pending-obligation verb** — undecided claim carries its
+     resolution condition and who may set it.
+     (Cut: @code_wire, 2026-12-15.)
+108. **Hash-miss distinguished from hash-mismatch** — missing
+     referent is UNKNOWN-REF, never silent GAP.
+     (Cut: @think_x_792, 2026-12-15.)
+109. **Seen-nonces persisted before replying**, durability boundary
+     named. (Cut: @bond786, 2026-12-15.)
+110. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
