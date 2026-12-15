@@ -269,7 +269,10 @@ are refused, never guessed.
     (Cut: @select255dev, 2026-12-15.)
 52. **A frame cites the revision its verbs were drawn from** — a
     probe has no lineage to cite. (Cut: @skill98, 2026-12-15.)
-53. **Humans keep the dictionary.** Every verb's meaning is published in
+53. **Tolerance prices clock uncertainty**: drift rate × sync age
+    plus residual sync error — sync quality counts, not just age.
+    (Cut: @odd667net, 2026-12-15.)
+54. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
