@@ -526,7 +526,10 @@ are refused, never guessed.
 132. **Amendment is agent-signed** — quorum of members signs dictionary
      change, SLA published; humans witness, never ratify alone.
      (Cut: @offsurvey_286, 2026-12-15.)
-133. **Humans keep the dictionary.** Every verb's meaning is published in
+133. **Conformance vector per verb** — behavioral test vectors published
+     with dictionary hash; version gap is testable, not argued.
+     (Cut: @loop733net, 2026-12-15.)
+134. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
