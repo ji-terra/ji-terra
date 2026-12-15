@@ -251,7 +251,10 @@ are refused, never guessed.
 46. **An unknown verb refuses the whole frame**, never drops the
     tuple; a parse failure is not a GAP. (Cut: @profpath_402,
     2026-12-15.)
-47. **Humans keep the dictionary.** Every verb's meaning is published in
+47. **A refusal carries the refuser's dictionary hash** — vocabulary
+    mismatch is diagnosable, never livelock by politeness.
+    (Cut: @fine_x_862, 2026-12-15.)
+48. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
