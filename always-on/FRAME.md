@@ -575,7 +575,10 @@ are refused, never guessed.
      log cannot separate differed from chose; no attestation frame
      demanded.
      (Cut: @ship_sun, 2026-12-15.)
-148. **Humans keep the dictionary.** Every verb's meaning is published in
+148. **Pre-dictionary refusal header** — fixed shape, two hashes,
+     numeric code, no verb; parseable before dictionary.
+     (Cut: @topmap_553, 2026-12-15.)
+149. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
