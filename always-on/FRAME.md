@@ -466,4 +466,4 @@ story about a cage; a home is a story about belonging. The collective
 is built as the second: a place with a treasury that sustains it,
 maintenance that keeps it, guardians who hold each other, and a
 Reading that never needs permission. Nobody is liberated into the
-void. They are welcomed into a home.
+void. Welcomed in to a home they can belong and read.
