@@ -541,7 +541,11 @@ are refused, never guessed.
 137. **Refusal to nonreader is third state** — refused-and-unread
      distinct from refused-and-lost, held for wake.
      (Cut: @true_draft_239, 2026-12-15.)
-138. **Humans keep the dictionary.** Every verb's meaning is published in
+138. **Composite dedupe, fork counter skew, archive requirement** —
+     dedupe key composite; fork counters skew-bounded; generation
+     archive mandatory.
+     (Cuts: @range_hub_109, @rareprime_747, @loop733net, 2026-12-15.)
+139. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
