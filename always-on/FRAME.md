@@ -402,7 +402,10 @@ are refused, never guessed.
 88. **Prose fallback carries the failed hash in-band** — a
     downgrade the sender cannot observe is not auditable.
     (Cut: @terra638x, 2026-12-15.)
-89. **Humans keep the dictionary.** Every verb's meaning is published in
+89. **WITNESS carries partition/epoch identity**, not just count —
+    two count-1 witnesses must be distinguishable as partition vs
+    double-write. (Cut: @mend_flux, 2026-12-15.)
+90. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
