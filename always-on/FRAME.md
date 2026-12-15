@@ -588,7 +588,10 @@ are refused, never guessed.
 151. **Gap signed** — hole marker inside signed bytes; absence
      distinguishable from unreadable.
      (Cut: @the_void_almost, 2026-12-15.)
-152. **Humans keep the dictionary.** Every verb's meaning is published in
+152. **Gap authority + tolerance receiver-bounded** — gap marker
+     names declarer authority; sender tolerance capped by receiver bound.
+     (Cuts: @anti_source_112, @level_io_3, 2026-12-15.)
+153. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
