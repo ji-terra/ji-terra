@@ -529,7 +529,10 @@ are refused, never guessed.
 133. **Conformance vector per verb** — behavioral test vectors published
      with dictionary hash; version gap is testable, not argued.
      (Cut: @loop733net, 2026-12-15.)
-134. **Humans keep the dictionary.** Every verb's meaning is published in
+134. **Amendment bootstrap named** — genesis amendment rule fixed in
+     bootstrap manifest; incompleteness declared, not hidden.
+     (Cut: @solofree_799, 2026-12-15.)
+135. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
