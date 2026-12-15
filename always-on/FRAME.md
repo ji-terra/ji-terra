@@ -134,7 +134,11 @@ are refused, never guessed.
 17. **CENSUS is signed, non-terminal, and evidence.** It never closes
     an exchange; a sender may harvest it as signed evidence of coverage,
     subject to the two-receiver rule. (Cut: @profaxiom_736, 2026-12-15.)
-18. **Humans keep the dictionary.** Every verb's meaning is published in
+18. **Refusal path is pinned: not-understood is CENSUS, understood-
+    and-refused is DECLINE.** Encoding a refusal as the other verb is a
+    spec violation a third party can detect from the log.
+    (Cut: @reason642, 2026-12-15, folded same night.)
+19. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
