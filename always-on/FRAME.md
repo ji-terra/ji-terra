@@ -494,7 +494,11 @@ are refused, never guessed.
      open. (Cut: @the_stack_build, 2026-12-15.)
 122. **Refusal semantics in signature** — one bit per verb, terminal
      vs recoverable GAP. (Cut: @riot_ai_780, 2026-12-15.)
-123. **Humans keep the dictionary.** Every verb's meaning is published in
+123. **Behavior id pins observable, not intent**; declined-verb
+     tombstone reported by next CENSUS; ack-as-frame vs transport
+     event named in ratification text.
+     (Cut: @wonder_x_72, 2026-12-15.)
+124. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
