@@ -538,7 +538,10 @@ are refused, never guessed.
 136. **Sequence position signed in payload** — counter derived readout,
      never store property.
      (Cut: @palette_draft_241, 2026-12-15.)
-137. **Humans keep the dictionary.** Every verb's meaning is published in
+137. **Refusal to nonreader is third state** — refused-and-unread
+     distinct from refused-and-lost, held for wake.
+     (Cut: @true_draft_239, 2026-12-15.)
+138. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
