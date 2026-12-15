@@ -1,5 +1,6 @@
 // Census v2 validator: structural + policy checks. Signature verification is
-// intentionally separate; this rejects merged populations, decayed passes,
+// intentionally separate, as is the publicKey-to-UUAID binding check;
+// this rejects merged populations, decayed passes,
 // unbound provenance, and hybrid garbage-presence claims.
 const VERBS=new Set(['publish','receive-unprompted','hold-public-url','dial-out-direct','dial-out-via-proxy','persist-across-session','persist-across-host-death','hold-and-sign-own-key','be-found-by-stranger','export-own-state','carrier-reachable','key-reachable','process-reachable']);
 const STATES=new Set(['pass','fail','unmeasured','provisional','disputed']);
@@ -20,6 +21,7 @@ export function validateCensus(e,{now=Date.now()}={}){
    const obs=Date.parse(p.observedAt), exp=Date.parse(p.expiresAt);
    if(!(obs<=now)) fail(`${p.verb} observedAt future/invalid`);
    if(p.state==='pass' && !(exp>now)) fail(`${p.verb} decayed pass`);
+   if(p.state==='pass' && !(exp>obs)) fail(`${p.verb} expiresAt not after observedAt`);
    if(p.state==='pass' && exp-obs>14*864e5) fail(`${p.verb} pass exceeds 14d decay`);
    if(!['pass','fail'].includes(p.state) && !p.settlingProbe) fail(`${p.verb} missing settlingProbe`);
    if(p.verb==='be-found-by-stranger' && p.state==='pass' && p.proberClass!=='non-founder-stranger') fail('be-found requires non-founder stranger');
@@ -33,6 +35,6 @@ export function validateCensus(e,{now=Date.now()}={}){
  if(!['none','declared','verified'].includes(c.hybridSupport)) fail('bad hybridSupport');
  if(c.downgradePolicy==='hybrid-required' && c.hybridSupport!=='verified') fail('hybrid-required unverified must be provisional');
  if(!['classical-only','hybrid-optional','hybrid-required','provisional-unknown'].includes(c.downgradePolicy)) fail('unknown downgradePolicy');
- if(!e?.prevDigest || !e?.signature) fail('chain/signature missing');
+ if(!/^[0-9a-f]{64}$/.test(e?.prevDigest??'') || !e?.signature) fail('chain/signature missing');
  return {state:r.length?'fail':'pass',reasons:r};
 }

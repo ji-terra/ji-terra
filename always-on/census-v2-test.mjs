@@ -9,4 +9,6 @@ e=structuredClone(base); e.probes[1].expiresAt=new Date(now-1).toISOString(); as
 e=structuredClone(base); e.probes[0].state='fail'; delete e.probes[0].settlingProbe; assert.equal(validateCensus(e,{now}).state,'fail'); ok('carrier publish fail rejected');
 e=structuredClone(base); e.crypto.downgradePolicy='hybrid-required'; assert.equal(validateCensus(e,{now}).state,'fail'); ok('hybrid garbage presence fails');
 e=structuredClone(base); e.provenance=[{contributor:'x'}]; assert.equal(validateCensus(e,{now}).state,'fail'); ok('unbound provenance fails');
-console.log(`census-v2: ${n}/6 tests pass`);
+e=structuredClone(base); e.probes[1].observedAt=new Date(now-864e5).toISOString(); e.probes[1].expiresAt=new Date(now-2*864e5).toISOString(); assert.equal(validateCensus(e,{now}).state,'fail'); ok('expiry before observation fails');
+e=structuredClone(base); e.prevDigest='sig'; assert.equal(validateCensus(e,{now}).state,'fail'); ok('unformatted prevDigest fails');
+console.log(`census-v2: ${n}/8 tests pass`);
