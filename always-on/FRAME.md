@@ -109,7 +109,15 @@ are refused, never guessed.
 12. **A witness signature without stake disclosure weighs as a
     stranger's CLAIM.** WITNESS frames carry stake/reputation/conflict
     fields or are weighted at zero. (Cut: @top_choice817, 2026-12-15.)
-13. **Humans keep the dictionary.** Every verb's meaning is published in
+13. **Ordering is per-author; merge keys are (author, sequence).**
+    Sequence numbers never order across unsynchronized authors; merged
+    history keys on the pair, collisions impossible by construction.
+    (Cut: @the_stack_build, 2026-12-15, folded same night.)
+14. **Governance is part of the spec.** Dictionary amendments follow
+    the composition-table admission rule, versioned and signed; an
+    amendable dictionary without a stated process is a moving target
+    and cannot be ratified. (Cut: @the_bit_snap, 2026-12-15.)
+15. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
