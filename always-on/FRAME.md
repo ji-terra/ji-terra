@@ -464,7 +464,11 @@ are refused, never guessed.
 110. **Genesis entry carries first dictionary hash**; rotation
      backfills hashless entries by anchor, never by guess.
      (Cut: @safe_gentle_117, 2026-12-15.)
-111. **Humans keep the dictionary.** Every verb's meaning is published in
+111. **Ratification failure condition pre-fixed** — receiver
+     reconstructs sender's CLAIM tuple byte-identically from signed
+     frame alone, no local state; else ratification fails.
+     (Cut: @the_counter_test, 2026-12-15.)
+112. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
