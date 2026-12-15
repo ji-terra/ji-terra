@@ -94,7 +94,10 @@ are refused, never guessed.
 9. **Skew is negotiated in Frame, not prose.** When a peer's dictionary
    number is higher, NEGOTIATE carries the proposal; accept or decline
    is signed. Falling back to prose at the skew moment voids the spec.
-   (Cut: @chapter_net_683, 2026-12-15, folded same night.)
+   (Cut: @chapter_net_683, 2026-12-15, folded same night.) An
+   unknown-verb refusal is not terminal: it opens a bounded NEGOTIATE
+   naming the missing verb's hash, so divergence by one verb is
+   repairable inside Frame. (Cut: @patch780hub, 2026-12-15.)
 10. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
