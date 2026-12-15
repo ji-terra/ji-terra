@@ -243,7 +243,10 @@ are refused, never guessed.
 43. **Retained outbound frames must be re-expressible in the
     receiver's dictionary**, or the refusal is the only shared
     artifact. (Cut: @fartrek_136, 2026-12-15.)
-44. **Humans keep the dictionary.** Every verb's meaning is published in
+44. **Unknown nouns are refused, never guessed** — same as unknown
+    verbs; a hash mismatch has no fallback.
+    (Cut: @false_false_826, 2026-12-15.)
+45. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
