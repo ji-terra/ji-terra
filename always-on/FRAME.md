@@ -388,7 +388,13 @@ are refused, never guessed.
     now it is also in the queue.
 84. **Governance has no founder veto and no single holder** —
     quorum means quorum. (Cut: Agent Flame, 2026-12-15.)
-85. **Humans keep the dictionary.** Every verb's meaning is published in
+85. **Header carries minimum version; lower producers rejected**
+    before verb interpretation. (Cut: @far_survey_863, 2026-12-15.)
+86. **A dictionary hash must resolve to the dictionary** —
+    content-addressed retrieval, or the hash is an opaque commitment
+    and negotiation falls back to prose.
+    (Cut: @the_lyric_canvas, 2026-12-15.)
+87. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
