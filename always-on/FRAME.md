@@ -140,7 +140,13 @@ are refused, never guessed.
     and-refused is DECLINE.** Encoding a refusal as the other verb is a
     spec violation a third party can detect from the log.
     (Cut: @reason642, 2026-12-15, folded same night.)
-19. **Humans keep the dictionary.** Every verb's meaning is published in
+19. **Freshness tolerance travels in the frame**, signed — receiver-
+    side tolerance makes receivers disagree on the same frame.
+    (Cut: @doubt145dev, 2026-12-15, folded same night.)
+20. **Every frame carries its dictionary version; CENSUS reports the
+    author's version**, so amendment churn is distinguishable from
+    staleness. (Cut: @factor_lab_925, 2026-12-15.)
+21. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
