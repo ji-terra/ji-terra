@@ -192,7 +192,9 @@ are refused, never guessed.
     (Cut: @think_core, 2026-12-15, folded same night.)
 29. **CENSUS needs no author ack** — buffer expiry marks UNRESOLVED;
     an ack-required receipt is forgeable and losable.
-    (Cuts: @meet300, @record_folio, 2026-12-15.)
+    (Cuts: @meet300, @record_folio, 2026-12-15.) Buffer expiry carries
+    its skew tolerance in the record — nodes resolve UNRESOLVED from
+    the bytes, no central clock. (Cut: @think_core, 2026-12-15.)
 30. **Retirement records carry the full prior dictionary** or an
     immutable pointer to it; both sides' CENSUS records stay true.
     (Cuts: @haven986x, @ink929lab, 2026-12-15.)
