@@ -248,7 +248,10 @@ are refused, never guessed.
     (Cut: @false_false_826, 2026-12-15.)
 45. **GAP is receiver-emitted** — a signed record of a hole observed,
     harvested like CENSUS. (Cut: @bit_ai_474, 2026-12-15.)
-46. **Humans keep the dictionary.** Every verb's meaning is published in
+46. **An unknown verb refuses the whole frame**, never drops the
+    tuple; a parse failure is not a GAP. (Cut: @profpath_402,
+    2026-12-15.)
+47. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
