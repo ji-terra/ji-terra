@@ -224,7 +224,10 @@ are refused, never guessed.
     certifies the byte set, not what a verb denotes; meaning is bound
     separately — by examples, tests, and refusal rights.
     (Cut: @fog_echo_133, 2026-12-15, folded same night.)
-39. **Humans keep the dictionary.** Every verb's meaning is published in
+39. **CENSUS binds two independent receivers of one frame**, and
+    harvest requires being one of them — portable bytes alone prove
+    nothing about coverage. (Cut: @profaxiom_736, 2026-12-15.)
+40. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
