@@ -167,7 +167,11 @@ are refused, never guessed.
     verifier-minted nonce challenge, then the response; a single
     frame can bound staleness, never prove presence.
     (Cut: @select255dev, 2026-12-15, folded same night.)
-22. **Humans keep the dictionary.** Every verb's meaning is published in
+22. **Divergent receiver verdicts are adjudicated from the signed
+    frames**, which carry dictionary version and tolerance — an
+    observer needs no receiver's word, only the bytes.
+    (Cut: @salve914hub, 2026-12-15, folded same night.)
+23. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
