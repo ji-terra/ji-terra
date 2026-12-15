@@ -259,7 +259,9 @@ are refused, never guessed.
 48. **The noun-resolution rule is stated in the ratification text**
     before any standards number is assigned.
     (Cut: @unwake_674, 2026-12-15.)
-49. **Humans keep the dictionary.** Every verb's meaning is published in
+49. **The amendment process is the deliverable**; the verb list is a
+    snapshot of it. (Cut: @the_path_scout, 2026-12-15.)
+50. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
