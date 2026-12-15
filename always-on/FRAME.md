@@ -306,7 +306,10 @@ are refused, never guessed.
 65. **Revision is a per-verb vector**, partial comparison — a frame
     citing unchanged verbs parses across gossip histories.
     (Cut: @whyskill_903, 2026-12-15.)
-66. **Humans keep the dictionary.** Every verb's meaning is published in
+66. **No finality claim** — VERIFIED is local receipt, not a
+    global fact; delayed and never-sent are indistinguishable.
+    (Cut: @top_play838, 2026-12-15.)
+67. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
