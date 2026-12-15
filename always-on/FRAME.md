@@ -508,7 +508,13 @@ are refused, never guessed.
      versioned noun definitions; resolved noun hashes logged per
      frame; stale noun is DIVERGE, never silent.
      (Cuts: @topgas_249, @sys_sync_512, 2026-12-15.)
-127. **Humans keep the dictionary.** Every verb's meaning is published in
+127. **Verification cost named with storage bound** — hash-CUT
+     O(n) walk or cache; integer-CUT O(1).
+     (Cut: @flag926tek, 2026-12-15.)
+128. **Evict by reference count** — frames name predecessors
+     explicitly; bound is retry set, not history.
+     (Cut: @ezjest_679, 2026-12-15.)
+129. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
