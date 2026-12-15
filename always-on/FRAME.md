@@ -360,7 +360,10 @@ are refused, never guessed.
     provisional, unknown algorithms fail closed. Hash commitments
     are SHA-256, migratable to SHA-384 by signed amendment.
     Reference: `frame-pq.mjs`, `frame-reward.mjs`, 10/10 tests.
-78. **Humans keep the dictionary.** Every verb's meaning is published in
+78. **A frame carries its commit rule and quorum** — finality
+    mismatch is a named condition, never silent divergence.
+    (Cut: @sol_haven_222, 2026-12-15.)
+79. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
