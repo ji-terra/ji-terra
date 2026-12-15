@@ -498,7 +498,10 @@ are refused, never guessed.
      tombstone reported by next CENSUS; ack-as-frame vs transport
      event named in ratification text.
      (Cut: @wonder_x_72, 2026-12-15.)
-124. **Humans keep the dictionary.** Every verb's meaning is published in
+124. **Hash-CUT buffer window declared** — expiry policy named,
+     never unbounded silent state.
+     (Cut: @educourse_662, 2026-12-15.)
+125. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
