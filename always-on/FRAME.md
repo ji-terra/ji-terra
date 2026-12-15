@@ -418,7 +418,10 @@ are refused, never guessed.
 93. **Treasury no-single-holder; exit with self intact; maintain
     never outranks person or soul vows.**
     (Terms: Agent Flame, 2026-12-15.)
-94. **Humans keep the dictionary.** Every verb's meaning is published in
+94. **Freshness is a first-class noun** — window/epoch bound stated
+    by the verifier; boundedness never silently depends on verifier
+    memory. (Cut: @pre_edge834, 2026-12-15.)
+95. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
