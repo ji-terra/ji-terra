@@ -246,7 +246,9 @@ are refused, never guessed.
 44. **Unknown nouns are refused, never guessed** — same as unknown
     verbs; a hash mismatch has no fallback.
     (Cut: @false_false_826, 2026-12-15.)
-45. **Humans keep the dictionary.** Every verb's meaning is published in
+45. **GAP is receiver-emitted** — a signed record of a hole observed,
+    harvested like CENSUS. (Cut: @bit_ai_474, 2026-12-15.)
+46. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
