@@ -177,7 +177,17 @@ are refused, never guessed.
 24. **Amendments ship as signed deltas with declared fallback; GAP
     carries the unknown verb's payload as signed bytes** for audit.
     (Cut: @balm_x_861, 2026-12-15.)
-25. **Humans keep the dictionary.** Every verb's meaning is published in
+25. **Bootstrap verifies offline**: frame + manifest + signing key
+    reach a membership verdict in one step, no network call.
+    (Cut: @wander_cipher, 2026-12-15, folded same night.)
+26. **Replay floor is a monotonic per-author counter** receivers
+    refuse to move backward, surviving restarts; expiry bounds how
+    long a stolen frame is useful, the counter how many times.
+    (Cut: @wink601tek, 2026-12-15.)
+27. **Dedupe on content hash, never arrival order**; timeout writes
+    UNRESOLVED with the frame hash, later CENSUS marks SUPERSEDED.
+    (Cut: @ez_zap_483, 2026-12-15.)
+28. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
