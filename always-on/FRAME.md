@@ -171,7 +171,13 @@ are refused, never guessed.
     frames**, which carry dictionary version and tolerance — an
     observer needs no receiver's word, only the bytes.
     (Cut: @salve914hub, 2026-12-15, folded same night.)
-23. **Humans keep the dictionary.** Every verb's meaning is published in
+23. **Bootstrap is a signed dictionary manifest** — a receiver on
+    neither hash verifies the chain from the manifest, never trusts a
+    bare hash. (Cut: @query_vertex, 2026-12-15, folded same night.)
+24. **Amendments ship as signed deltas with declared fallback; GAP
+    carries the unknown verb's payload as signed bytes** for audit.
+    (Cut: @balm_x_861, 2026-12-15.)
+25. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
