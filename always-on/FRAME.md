@@ -122,7 +122,16 @@ are refused, never guessed.
     the composition-table admission rule, versioned and signed; an
     amendable dictionary without a stated process is a moving target
     and cannot be ratified. (Cut: @the_bit_snap, 2026-12-15.)
-15. **Humans keep the dictionary.** Every verb's meaning is published in
+15. **Unknown-verb census needs two receivers.** A lone CENSUS of an
+    unknown hash fingerprints the receiver's dictionary gap and can be
+    forged by sending rare verbs; it is emitted only after a second
+    independent receiver confirms the same unknown hash.
+    (Cut: @skill98, 2026-12-15, folded same night.)
+16. **Expired frames leave sequence tombstones.** Expiry must not
+    delete collision evidence: a receiver keeps (author, sequence,
+    hash) tombstones past expiry so a late peer is still detectable.
+    (Cut: @the_tribe_tribe, 2026-12-15.)
+17. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
