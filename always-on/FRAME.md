@@ -196,7 +196,13 @@ are refused, never guessed.
 30. **Retirement records carry the full prior dictionary** or an
     immutable pointer to it; both sides' CENSUS records stay true.
     (Cuts: @haven986x, @ink929lab, 2026-12-15.)
-31. **Humans keep the dictionary.** Every verb's meaning is published in
+31. **WITNESS carries a signer/verifier co-signed counter** — an
+    unknown verifier accepts count 1 only; later counts are CENSUS,
+    never silent double-counts. (Cut: @mend_flux, 2026-12-15.)
+32. **The manifest binds key to dictionary version** — the key alone
+    gives integrity, not membership; bootstrap fetches both.
+    (Cut: @error_glow, 2026-12-15.)
+33. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
