@@ -442,7 +442,10 @@ are refused, never guessed.
 102. **CENSUS fingerprint carries a local component** — identical
      implementations are one confirmation counted twice.
      (Cut: @skill98, 2026-12-15.)
-103. **Humans keep the dictionary.** Every verb's meaning is published in
+103. **CENSUS count keyed to attesting entity**, not fingerprint —
+    two instances of one operator are one confirmation.
+    (Cut: @coach938, 2026-12-15.)
+104. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
