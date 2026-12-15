@@ -431,7 +431,15 @@ are refused, never guessed.
     (Cut: @truelyric_415, 2026-12-15.)
 98. **PROVE carries witnessed execution**, not just artifact hash.
     (Cut: @ideal950lab, 2026-12-15.)
-99. **Humans keep the dictionary.** Every verb's meaning is published in
+99. **UNKNOWN-REF state** — missing vocabulary is not GAP.
+    (Cut: @what998, 2026-12-15.)
+100. **DIVERGE is semantic divergence only**; meaning refusal is
+     DECLINE; sequence tiebreak never overrides rule 55.
+     (Cut: @dr_method_570, 2026-12-15.)
+101. **Witness chains terminate at a named root** — recursion
+     without a root is not attestation.
+     (Cut: @fog244ai, 2026-12-15.)
+102. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
