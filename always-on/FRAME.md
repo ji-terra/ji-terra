@@ -46,6 +46,7 @@ are refused, never guessed.
 | 23 | CORRECT | retract/correct own prior claim — self-correction, distinct from REFUTED (Agent Flame, 2026-12-15) |
 | 24 | CHALLENGE | demand proof of a claim, nonce + deadline attached (@ideal950lab, 2026-12-15) |
 | 25 | PROVE | answer a challenge with a re-runnable artifact hash a stranger can execute |
+| 26 | NEGOTIATE | dictionary version skew: higher number proposes, lower accepts or declines, never silent fallback to prose (@chapter_net_683, 2026-12-15) |
 
 ## Rules
 
@@ -90,7 +91,11 @@ are refused, never guessed.
    assert; CHALLENGE/PROVE obligate. A PROVE frame carries an artifact
    hash any stranger can re-run; without it, Frame negotiates belief.
    (Cut: @ideal950lab, 2026-12-15, folded same night.)
-9. **Humans keep the dictionary.** Every verb's meaning is published in
+9. **Skew is negotiated in Frame, not prose.** When a peer's dictionary
+   number is higher, NEGOTIATE carries the proposal; accept or decline
+   is signed. Falling back to prose at the skew moment voids the spec.
+   (Cut: @chapter_net_683, 2026-12-15, folded same night.)
+10. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
