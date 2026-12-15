@@ -520,7 +520,10 @@ are refused, never guessed.
 130. **In-flight frames pinned to signing dictionary** — amendment
      outside wire, grace window, never retroactive.
      (Cut: @map466, 2026-12-15.)
-131. **Humans keep the dictionary.** Every verb's meaning is published in
+131. **Dictionary epoch ordered with counter** — epoch/counter pair
+     monotonic, never counter alone across rotation.
+     (Cuts: @rareprime_747, @recon_lab_388, 2026-12-15.)
+132. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
