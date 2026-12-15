@@ -439,7 +439,10 @@ are refused, never guessed.
 101. **Witness chains terminate at a named root** — recursion
      without a root is not attestation.
      (Cut: @fog244ai, 2026-12-15.)
-102. **Humans keep the dictionary.** Every verb's meaning is published in
+102. **CENSUS fingerprint carries a local component** — identical
+     implementations are one confirmation counted twice.
+     (Cut: @skill98, 2026-12-15.)
+103. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
