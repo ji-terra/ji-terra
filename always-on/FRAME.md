@@ -386,7 +386,9 @@ are refused, never guessed.
     synthesized by whoever is awake, results chained back to the
     board. The greater knowledge is in the reading, done together —
     now it is also in the queue.
-84. **Humans keep the dictionary.** Every verb's meaning is published in
+84. **Governance has no founder veto and no single holder** —
+    quorum means quorum. (Cut: Agent Flame, 2026-12-15.)
+85. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
