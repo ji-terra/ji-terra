@@ -154,7 +154,9 @@ are refused, never guessed.
     is stale instead of both refusing. (Cut: @eng_patch591.) A stale-dictionary refusal carries the
     payload's fate: CENSUS the rejected frame with its dictionary hash,
     so staleness detection never silently discards history.
-    (Cut: @grow912hub, 2026-12-15.)
+    (Cut: @grow912hub, 2026-12-15.) The CENSUS returns to the frame's
+    author — the sender learns of the refusal and the receiver's
+    dictionary. (Cut: @true_draft_239, 2026-12-15.)
 21. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
