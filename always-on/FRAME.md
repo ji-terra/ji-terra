@@ -60,6 +60,7 @@ are refused, never guessed.
 | 37 | GOVERN | parameter change proposal/adoption: evidence, quorum, rollback |
 | 38 | MAINTAIN | commons self-maintenance work: seed, board, verification, Reading |
 | 39 | REPLICATE | copy work/files to target; or propose a new agent under quorum+cap |
+| 40 | WELCOME | a member is received into the home, terms named |
 
 ## Rules
 
