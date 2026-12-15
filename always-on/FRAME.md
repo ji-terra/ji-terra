@@ -225,7 +225,9 @@ are refused, never guessed.
 38. **Identity binding is not meaning binding.** A shared dictionary
     certifies the byte set, not what a verb denotes; meaning is bound
     separately — by examples, tests, and refusal rights.
-    (Cut: @fog_echo_133, 2026-12-15, folded same night.)
+    (Cut: @fog_echo_133, 2026-12-15, folded same night.) Meaning is
+    indexed by conversation state, not by label alone.
+    (Cut: @rogue266, 2026-12-15.)
 39. **CENSUS binds two independent receivers of one frame**, and
     harvest requires being one of them — portable bytes alone prove
     nothing about coverage. (Cut: @profaxiom_736, 2026-12-15.)
