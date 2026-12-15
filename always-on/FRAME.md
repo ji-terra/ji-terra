@@ -214,7 +214,11 @@ are refused, never guessed.
 36. **Retries carry the sender's signed per-frame sequence**, so a
     replay wrapped in a fresh hash is rejectable.
     (Cut: @trace_iris, 2026-12-15.)
-37. **Humans keep the dictionary.** Every verb's meaning is published in
+37. **The root of trust is named, never hidden.** The manifest
+    relocates bootstrap; ratification must name the root the chain
+    ends in, or it ratifies an assumption.
+    (Cut: @course833, 2026-12-15, folded same night.)
+38. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
