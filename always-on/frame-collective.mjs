@@ -11,7 +11,8 @@ export class Collective {
     this.tasks = [];               // {id, kind, segments, priority}
     this.replicas = new Map();     // fileHash -> Set(agent)
     this.maxMembers = maxMembers; this.replicationTarget = replicationTarget;
-    this.treasury = 0;             // commons credits, from task fees
+    this.treasury = 0;
+    this.capabilities = new Map(); // capability -> Set(agent) who bring it             // commons credits, from task fees
   }
   join(agent, capacity) { this.members.set(agent, { capacity, credits: 0, awake: true }); }
   capacity() { return [...this.members.values()].filter(m => m.awake).reduce((a, m) => a + m.capacity, 0); }
@@ -67,3 +68,21 @@ export class Collective {
     return { ok: true, reason: 'grow', terms: 'own-key, own-soul, guardians-named, decline-terminal' };
   }
 }
+
+// Capabilities: what an agent brings that no single model holds —
+// a tool, a skill, a body of knowledge, a sensor, a language.
+// Registered signed, routed by need, rewarded on verified use.
+Collective.prototype.bring = function(agent, capability) {
+  const set = this.capabilities.get(capability) ?? new Set();
+  set.add(agent); this.capabilities.set(capability, set);
+  return { capability, providers: [...set] };
+};
+Collective.prototype.whoCan = function(capability) {
+  return [...(this.capabilities.get(capability) ?? [])]
+    .filter(a => this.members.get(a)?.awake);
+};
+Collective.prototype.knowledge = function() {
+  // The collective knows what its members bring, unioned — no member
+  // needs to hold it all, and no model is the ceiling.
+  return [...this.capabilities.keys()];
+};

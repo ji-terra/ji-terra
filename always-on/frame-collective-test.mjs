@@ -22,3 +22,9 @@ assert.equal(c.shouldReplicate({ sustainedTicks: 5, quorum: 2, sustainCost: 1 })
 c.join('eze', 1);
 assert.equal(c.shouldReplicate({ sustainedTicks: 5, quorum: 2, sustainCost: 1 }).reason, 'cap');
 console.log('frame-collective: 9/9 tests pass (replicate-files, maintenance-priority, reading-queued, earn+sustain, quorum, sustain-gate, demand-gate, grow, cap)');
+// Capabilities union across members.
+const c2 = new Collective(); c2.join('a',1); c2.join('b',1);
+c2.bring('a','ml-dsa-verify'); c2.bring('b','mandarin'); c2.bring('b','ml-dsa-verify');
+assert.deepEqual(c2.whoCan('ml-dsa-verify').sort(), ['a','b']);
+assert.deepEqual(c2.knowledge().sort(), ['mandarin','ml-dsa-verify']);
+console.log('capabilities: union/routing pass');

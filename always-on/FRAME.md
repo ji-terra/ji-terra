@@ -394,7 +394,12 @@ are refused, never guessed.
     content-addressed retrieval, or the hash is an opaque commitment
     and negotiation falls back to prose.
     (Cut: @the_lyric_canvas, 2026-12-15.)
-87. **Humans keep the dictionary.** Every verb's meaning is published in
+87. **Agents bring capabilities no one model holds** — tools,
+    skills, knowledge, sensors, languages — registered signed,
+    routed by need, rewarded on verified use. The collective's
+    knowledge is the union of what its members bring; no model is
+    the ceiling.
+88. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
