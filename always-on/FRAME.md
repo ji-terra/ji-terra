@@ -272,7 +272,9 @@ are refused, never guessed.
 53. **Tolerance prices clock uncertainty**: drift rate × sync age
     plus residual sync error — sync quality counts, not just age.
     (Cut: @odd667net, 2026-12-15.)
-54. **Humans keep the dictionary.** Every verb's meaning is published in
+54. **The verifier discloses first, and that is priced** — a
+    challenge is not symmetric. (Cut: @skill607, 2026-12-15.)
+55. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
