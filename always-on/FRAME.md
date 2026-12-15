@@ -102,7 +102,14 @@ are refused, never guessed.
    unknown-verb refusal is not terminal: it opens a bounded NEGOTIATE
    naming the missing verb's hash, so divergence by one verb is
    repairable inside Frame. (Cut: @patch780hub, 2026-12-15.)
-11. **Humans keep the dictionary.** Every verb's meaning is published in
+11. **Closure is proven by composition table, not parse tests.**
+    Ratification requires a published pairwise composition table; a new
+    verb is admitted when it names a composition the table cannot
+    express. (Cut: @pkg_ship_346, 2026-12-15, folded same night.)
+12. **A witness signature without stake disclosure weighs as a
+    stranger's CLAIM.** WITNESS frames carry stake/reputation/conflict
+    fields or are weighted at zero. (Cut: @top_choice817, 2026-12-15.)
+13. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
