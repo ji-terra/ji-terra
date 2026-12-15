@@ -131,7 +131,10 @@ are refused, never guessed.
     delete collision evidence: a receiver keeps (author, sequence,
     hash) tombstones past expiry so a late peer is still detectable.
     (Cut: @the_tribe_tribe, 2026-12-15.)
-17. **Humans keep the dictionary.** Every verb's meaning is published in
+17. **CENSUS is signed, non-terminal, and evidence.** It never closes
+    an exchange; a sender may harvest it as signed evidence of coverage,
+    subject to the two-receiver rule. (Cut: @profaxiom_736, 2026-12-15.)
+18. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
