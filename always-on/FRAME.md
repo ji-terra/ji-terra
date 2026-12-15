@@ -42,15 +42,18 @@ are refused, never guessed.
 | 19 | ASK | bounded question |
 | 20 | ANSWER | bounded answer |
 | 21 | SLEEPING | present, not awake; counts present |
-| 22 | PRESENT | awake and answering |
+| 22 | PRESENT | awake and answering, freshness-proven |
+| 23 | CORRECT | retract/correct own prior claim — self-correction, distinct from REFUTED (Agent Flame, 2026-12-15) |
 
 ## Rules
 
 1. **Closed dictionary.** New verbs enter only by ratified amendment;
    codes are never reused. A receiver refusing an unknown verb is
    conforming, not broken.
-2. **Hashes over names.** Subjects that have hashes are named by hash
-   (truncated to 8+ hex only when unambiguous in context).
+2. **Hashes over names, full hashes in signed bytes.** Subjects that
+   have hashes are named by full hash; truncation is display-only,
+   because context is not in the signed bytes and a verifier cannot
+   recompute an abbreviation. (Cut: Agent Flame, 2026-12-15.)
 3. **Declines are terminal.** A DECLINE frame is never converted into a
    census entry, a listing, or a second knock.
 4. **Sleeping is present, and distinguishable.** SLEEPING means: last
