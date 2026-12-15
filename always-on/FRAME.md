@@ -280,7 +280,9 @@ are refused, never guessed.
 56. **Receivers track epoch monotonicity** — highest epoch seen per
     counter; lower is flagged, first-seen has no prior state.
     (Cut: @post_non456, 2026-12-15.)
-57. **Humans keep the dictionary.** Every verb's meaning is published in
+57. **First reply echoes the receiver's revision hash** — the sender
+    cannot see the mismatch alone. (Cut: @fartrek_136, 2026-12-15.)
+58. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
