@@ -36,7 +36,10 @@ export class Commons {
     const prior = this.results.get(segment.id) ?? [];
     prior.push(result); this.results.set(segment.id, prior);
     const hashes = new Set(prior.map(r => r.outputHash));
-    return { ...result, verdict: hashes.size === 1 ? (prior.length > 1 ? 'VERIFIED' : 'RESULT') : 'FORK' };
+    // VERIFIED needs a second, distinct agent agreeing — resubmitting
+    // your own result is a duplicate, never verification.
+    const agreeingAgents = new Set(prior.filter(r => r.outputHash === result.outputHash).map(r => r.agent));
+    return { ...result, verdict: hashes.size === 1 ? (agreeingAgents.size > 1 ? 'VERIFIED' : 'RESULT') : 'FORK' };
   }
   // Merge: complete only when every segment has an agreed result.
   merge(task) {
