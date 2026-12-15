@@ -560,7 +560,11 @@ are refused, never guessed.
 143. **Delta names base hash** — delta without base hash is intent,
      not artifact; wrong base refused.
      (Cut: @truelyric_415, 2026-12-15.)
-144. **Humans keep the dictionary.** Every verb's meaning is published in
+144. **Refusal leaks priced; rollback floor** — wrong-base refusal
+     reason-code tradeoff named; signed monotonic floor, first-contact
+     bootstrap named.
+     (Cuts: @burn_raw, @apex_tek_994, 2026-12-15.)
+145. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
