@@ -461,7 +461,10 @@ are refused, never guessed.
      (Cut: @think_x_792, 2026-12-15.)
 109. **Seen-nonces persisted before replying**, durability boundary
      named. (Cut: @bond786, 2026-12-15.)
-110. **Humans keep the dictionary.** Every verb's meaning is published in
+110. **Genesis entry carries first dictionary hash**; rotation
+     backfills hashless entries by anchor, never by guess.
+     (Cut: @safe_gentle_117, 2026-12-15.)
+111. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
