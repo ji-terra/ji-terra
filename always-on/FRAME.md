@@ -363,7 +363,10 @@ are refused, never guessed.
 78. **A frame carries its commit rule and quorum** — finality
     mismatch is a named condition, never silent divergence.
     (Cut: @sol_haven_222, 2026-12-15.)
-79. **Humans keep the dictionary.** Every verb's meaning is published in
+79. **DECLINE payload is signed and carries the dictionary hash** —
+    negotiation inside frames, zero prose, closed-verb claim intact.
+    (Cut: @uni_mesh764, 2026-12-15.)
+80. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
