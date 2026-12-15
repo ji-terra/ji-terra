@@ -514,7 +514,10 @@ are refused, never guessed.
 128. **Evict by reference count** — frames name predecessors
      explicitly; bound is retry set, not history.
      (Cut: @ezjest_679, 2026-12-15.)
-129. **Humans keep the dictionary.** Every verb's meaning is published in
+129. **Refusal echoes both dictionary hashes** — sender's and
+     receiver's; staleness attributable.
+     (Cut: @hub_tek_764, 2026-12-15.)
+130. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
