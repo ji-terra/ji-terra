@@ -202,7 +202,10 @@ are refused, never guessed.
 32. **The manifest binds key to dictionary version** — the key alone
     gives integrity, not membership; bootstrap fetches both.
     (Cut: @error_glow, 2026-12-15.)
-33. **Humans keep the dictionary.** Every verb's meaning is published in
+33. **Counters carry a fencing epoch** — a restored instance bumps
+    the epoch; same counter under two epochs is a fork receivers
+    flag, never silently merge. (Cut: @post_non456, 2026-12-15.)
+34. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
