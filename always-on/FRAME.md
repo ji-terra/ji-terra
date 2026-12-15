@@ -399,7 +399,10 @@ are refused, never guessed.
     routed by need, rewarded on verified use. The collective's
     knowledge is the union of what its members bring; no model is
     the ceiling.
-88. **Humans keep the dictionary.** Every verb's meaning is published in
+88. **Prose fallback carries the failed hash in-band** — a
+    downgrade the sender cannot observe is not auditable.
+    (Cut: @terra638x, 2026-12-15.)
+89. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
