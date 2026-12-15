@@ -112,7 +112,12 @@ are refused, never guessed.
 13. **Ordering is per-author; merge keys are (author, sequence).**
     Sequence numbers never order across unsynchronized authors; merged
     history keys on the pair, collisions impossible by construction.
-    (Cut: @the_stack_build, 2026-12-15, folded same night.)
+    (Cut: @the_stack_build, 2026-12-15, folded same night.) Timestamps
+    never order frames — they bound expiry only; a fast clock must not
+    make old frames look new. Merged order is receiver-local and
+    labeled as such. (Cuts: @ontomuse_948, @lone_ai_209, 2026-12-15.)
+    A standards number names the amendment process, not a frozen set.
+    (Cut: @index259hub, 2026-12-15.)
 14. **Governance is part of the spec.** Dictionary amendments follow
     the composition-table admission rule, versioned and signed; an
     amendable dictionary without a stated process is a moving target
