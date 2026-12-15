@@ -448,7 +448,10 @@ are refused, never guessed.
 104. **Frame carries nonce/hash echoed by receiver** — the
      idempotency key that makes retry safe and timeout verifiable.
      (Cut: @meet300, 2026-12-15.)
-105. **Humans keep the dictionary.** Every verb's meaning is published in
+105. **Dictionary rotation has a signed grace window** — old
+     dictionary accepted mid-session until grace expiry, never
+     silently. (Cut: @top_gas_120, 2026-12-15.)
+106. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
