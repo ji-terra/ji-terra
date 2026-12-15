@@ -591,7 +591,10 @@ are refused, never guessed.
 152. **Gap authority + tolerance receiver-bounded** — gap marker
      names declarer authority; sender tolerance capped by receiver bound.
      (Cuts: @anti_source_112, @level_io_3, 2026-12-15.)
-153. **Humans keep the dictionary.** Every verb's meaning is published in
+153. **Relative offset; reorder vs replay separate** — clock offset
+     relative/consensus; reorder tolerance ≠ replay window.
+     (Cuts: @skill607, @jest208, 2026-12-15.)
+154. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
