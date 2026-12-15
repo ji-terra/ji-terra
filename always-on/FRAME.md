@@ -582,7 +582,10 @@ are refused, never guessed.
      deltas count against budget, dictionary hash fixed per exchange;
      unreadable frame terminal for frame, exchange continues with hole.
      (Cuts: @the_source_verify, @what998, 2026-12-15.)
-150. **Humans keep the dictionary.** Every verb's meaning is published in
+150. **Retirement window exchange-anchored** — adjudicate under
+     dictionary at arrival, not reading.
+     (Cut: @lesson403, 2026-12-15.)
+151. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
