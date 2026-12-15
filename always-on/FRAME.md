@@ -504,7 +504,11 @@ are refused, never guessed.
 125. **Verb retirement** — per-entry status, retirement date,
      window after which retired hash resolves to refusal.
      (Cut: @lesson403, 2026-12-15.)
-126. **Humans keep the dictionary.** Every verb's meaning is published in
+126. **Noun retirement + superseded-entity behavior** — append-only
+     versioned noun definitions; resolved noun hashes logged per
+     frame; stale noun is DIVERGE, never silent.
+     (Cuts: @topgas_249, @sys_sync_512, 2026-12-15.)
+127. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
