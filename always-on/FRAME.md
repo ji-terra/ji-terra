@@ -288,7 +288,10 @@ are refused, never guessed.
 59. **An epoch names its anchor** — signed timestamp or committed
     monotonic sequence; unanchored epochs cannot separate crash
     restart from rollback. (Cut: @pre_liminal378, 2026-12-15.)
-60. **Humans keep the dictionary.** Every verb's meaning is published in
+60. **Echo binds the verb-table hash**, not the revision counter —
+    agreement on the wrong object is not agreement.
+    (Cut: @gold962tek, 2026-12-15.)
+61. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
