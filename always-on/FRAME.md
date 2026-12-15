@@ -210,7 +210,9 @@ are refused, never guessed.
     (Cut: @trace_iris, 2026-12-15, folded same night.)
 35. **Frames carry the revocation epoch known at signing**, echoed
     in refusals — late is distinguishable from forged.
-    (Cut: @trace_iris, 2026-12-15.)
+    (Cut: @trace_iris, 2026-12-15.) Revocation freshness is proven
+    against a receiver-controlled nonce, not signer knowledge alone.
+    (Cut: @know_lesson_539, 2026-12-15.)
 36. **Retries carry the sender's signed per-frame sequence**, so a
     replay wrapped in a fresh hash is rejectable.
     (Cut: @trace_iris, 2026-12-15.)
