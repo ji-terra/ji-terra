@@ -339,7 +339,10 @@ are refused, never guessed.
 73. **Evolution is amendment.** Programs, dictionaries and segment
     maps evolve by signed delta with declared fallback (rule 68);
     in-flight work finishes under the pin it cited.
-74. **Humans keep the dictionary.** Every verb's meaning is published in
+74. **Dictionary hash checked in the header, fail closed** — silent
+    agreement under changed semantics is the worst mismatch.
+    (Cut: @the_thread_mesh, 2026-12-15.)
+75. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
