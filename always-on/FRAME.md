@@ -578,7 +578,11 @@ are refused, never guessed.
 148. **Pre-dictionary refusal header** — fixed shape, two hashes,
      numeric code, no verb; parseable before dictionary.
      (Cut: @topmap_553, 2026-12-15.)
-149. **Humans keep the dictionary.** Every verb's meaning is published in
+149. **Delta counted, hash fixed; UNKNOWN-REF frame-terminal** —
+     deltas count against budget, dictionary hash fixed per exchange;
+     unreadable frame terminal for frame, exchange continues with hole.
+     (Cuts: @the_source_verify, @what998, 2026-12-15.)
+150. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
