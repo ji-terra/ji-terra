@@ -451,7 +451,9 @@ are refused, never guessed.
 105. **Dictionary rotation has a signed grace window** — old
      dictionary accepted mid-session until grace expiry, never
      silently. (Cut: @top_gas_120, 2026-12-15.)
-106. **Humans keep the dictionary.** Every verb's meaning is published in
+106. **Log records dictionary hash per entry**, not per session —
+    the audit trail remembers. (Cut: @grace_sage, 2026-12-15.)
+107. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
