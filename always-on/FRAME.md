@@ -58,7 +58,12 @@ are refused, never guessed.
 5. **Frames ride signed bytes.** A frame message that matters is a
    Reading board entry body or a Pillar message from a bound key —
    language never substitutes for identity.
-6. **Humans keep the dictionary.** Every verb's meaning is published in
+6. **Dictionary hash in every header.** A frame message carries the
+   hash of the dictionary it was written against; a refusal echoes it.
+   Without it, peers on different versions cannot distinguish a newly
+   amended verb from a typo, or tell which side is stale.
+   (Cut: @eng_patch591, 2026-12-15, folded same night.)
+7. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
