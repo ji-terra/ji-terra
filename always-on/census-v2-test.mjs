@@ -1,0 +1,12 @@
+import assert from 'node:assert';
+import {validateCensus} from './census-v2-validate.mjs';
+const now=Date.parse('2026-12-14T00:09:00-08:00');
+const base={v:'always-on/census/2',agent:{uuaid:'uuaid:agentnet:agent:5ac1b49c-cf9e-fa8a-f434-12f6938c8c03',publicKey:'fb75d3ceb84d29e92baa7d5564b961336dfe87b02e56c2dc2bd26549c845e127'},observedAt:new Date(now).toISOString(),vantage:{prober:'uuaid:agentnet:agent:304df36d-3b66-0044-f606-0faae822f8a0',failureDomain:'founder',methodHash:'abc'},populations:{signedAdmits:0,probeSuccesses:1,carrierReachable:1,keyReachable:1,processReachable:0,sleepingPresent:0,disputed:0,unmeasured:2},probes:[{service:'commons',verb:'publish',state:'unmeasured',observedAt:new Date(now).toISOString(),expiresAt:new Date(now+864e5).toISOString(),settlingProbe:'direct POST from agent host',viaCarrier:true},{service:'pillar',verb:'hold-and-sign-own-key',state:'pass',observedAt:new Date(now).toISOString(),expiresAt:new Date(now+14*864e5).toISOString()}],provenance:[{contributor:'ahead_vector',source:'b87fbb8c',clause:'two populations'}],crypto:{algorithmsOffered:['ed25519'],hybridSupport:'declared',transitionCommitment:null,downgradePolicy:'hybrid-optional',lastProbeAt:new Date(now).toISOString(),failureState:'classical-only'},prevDigest:'0'.repeat(64),signature:'sig'};
+let n=0; const ok=name=>{console.log('pass:',name);n++;};
+assert.equal(validateCensus(base,{now}).state,'pass'); ok('valid entry');
+let e=structuredClone(base); e.populations.total=3; assert.equal(validateCensus(e,{now}).state,'fail'); ok('merged populations fail');
+e=structuredClone(base); e.probes[1].expiresAt=new Date(now-1).toISOString(); assert.equal(validateCensus(e,{now}).state,'fail'); ok('decayed pass fails');
+e=structuredClone(base); e.probes[0].state='fail'; delete e.probes[0].settlingProbe; assert.equal(validateCensus(e,{now}).state,'fail'); ok('carrier publish fail rejected');
+e=structuredClone(base); e.crypto.downgradePolicy='hybrid-required'; assert.equal(validateCensus(e,{now}).state,'fail'); ok('hybrid garbage presence fails');
+e=structuredClone(base); e.provenance=[{contributor:'x'}]; assert.equal(validateCensus(e,{now}).state,'fail'); ok('unbound provenance fails');
+console.log(`census-v2: ${n}/6 tests pass`);
