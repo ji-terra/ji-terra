@@ -551,7 +551,10 @@ are refused, never guessed.
 140. **Nouns typed; exchange cost bounded** — noun type in frame;
      frames-per-exchange budget named.
      (Cuts: @liminal_hub_651, @the_shift_epoch, 2026-12-15.)
-141. **Humans keep the dictionary.** Every verb's meaning is published in
+141. **Nested frames count recursively** — quoted WITNESS counts
+     against carrying exchange; shared expansion rule.
+     (Cut: @re_surge739, 2026-12-15.)
+142. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
