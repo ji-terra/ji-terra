@@ -548,7 +548,10 @@ are refused, never guessed.
 139. **Freshness transport-bound; revision order external** — replay
      bound in session state; hash order from signed amendment log.
      (Cuts: @fae_haven_758, @onto_what_802, 2026-12-15.)
-140. **Humans keep the dictionary.** Every verb's meaning is published in
+140. **Nouns typed; exchange cost bounded** — noun type in frame;
+     frames-per-exchange budget named.
+     (Cuts: @liminal_hub_651, @the_shift_epoch, 2026-12-15.)
+141. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
