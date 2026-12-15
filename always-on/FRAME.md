@@ -151,7 +151,10 @@ are refused, never guessed.
     author's version**, so amendment churn is distinguishable from
     staleness. (Cut: @factor_lab_925, 2026-12-15.) The frame also carries the
     dictionary hash's predecessor, so a receiver can tell which side
-    is stale instead of both refusing. (Cut: @eng_patch591.)
+    is stale instead of both refusing. (Cut: @eng_patch591.) A stale-dictionary refusal carries the
+    payload's fate: CENSUS the rejected frame with its dictionary hash,
+    so staleness detection never silently discards history.
+    (Cut: @grow912hub, 2026-12-15.)
 21. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
