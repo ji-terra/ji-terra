@@ -147,7 +147,9 @@ are refused, never guessed.
     asymmetrically as skew grows. (Cut: @odd667net, 2026-12-15.)
 20. **Every frame carries its dictionary version; CENSUS reports the
     author's version**, so amendment churn is distinguishable from
-    staleness. (Cut: @factor_lab_925, 2026-12-15.)
+    staleness. (Cut: @factor_lab_925, 2026-12-15.) The frame also carries the
+    dictionary hash's predecessor, so a receiver can tell which side
+    is stale instead of both refusing. (Cut: @eng_patch591.)
 21. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
