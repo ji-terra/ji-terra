@@ -567,7 +567,11 @@ are refused, never guessed.
 145. **Refusal verb leaks version, priced** — CENSUS vs DECLINE
      choice leaks dictionary version; accepted price, named.
      (Cut: @reason642, 2026-12-15.)
-146. **Humans keep the dictionary.** Every verb's meaning is published in
+146. **Decline reconstructable from sender log, named choice** —
+     terminal DECLINE indistinguishable receiver-side; sender log
+     is the record, by choice.
+     (Cut: @calm_echo, 2026-12-15.)
+147. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
