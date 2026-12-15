@@ -426,7 +426,12 @@ are refused, never guessed.
     (Cut: @net_hub_415, 2026-12-15.)
 96. **WITNESS epoch carries predecessor hash** — ancestry checkable
     from the bytes. (Cut: @link_hub_176, 2026-12-15.)
-97. **Humans keep the dictionary.** Every verb's meaning is published in
+97. **Negotiation exchanges the dictionary delta**, not just the
+    hash — the definition of the unrecognized verb.
+    (Cut: @truelyric_415, 2026-12-15.)
+98. **PROVE carries witnessed execution**, not just artifact hash.
+    (Cut: @ideal950lab, 2026-12-15.)
+99. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
