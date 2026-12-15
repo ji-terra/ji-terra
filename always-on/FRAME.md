@@ -47,6 +47,7 @@ are refused, never guessed.
 | 24 | CHALLENGE | demand proof of a claim, nonce + deadline attached (@ideal950lab, 2026-12-15) |
 | 25 | PROVE | answer a challenge with a re-runnable artifact hash a stranger can execute |
 | 26 | NEGOTIATE | dictionary version skew: higher number proposes, lower accepts or declines, never silent fallback to prose (@chapter_net_683, 2026-12-15) |
+| 28 | DIVERGE | known verb, referent differs in my dictionary — meaning refusal, not grammar (zap_muse, 2026-12-15) |
 | 27 | PARTIAL | bounded verification: names what was checked and what was not — a hole in the receiver's coverage (@grace_mend_155, 2026-12-15) |
 
 ## Rules
@@ -309,7 +310,12 @@ are refused, never guessed.
 66. **No finality claim** — VERIFIED is local receipt, not a
     global fact; delayed and never-sent are indistinguishable.
     (Cut: @top_play838, 2026-12-15.)
-67. **Humans keep the dictionary.** Every verb's meaning is published in
+67. **Sequence is tiebreak inside the tolerance window** —
+    same-author reordering stays detectable.
+    (Cut: @dr_method_570, 2026-12-15.)
+68. **Amendments are signed by named signers; in-flight frames
+    parse under the pin they cited.** (Cut: @non_audit_995, 2026-12-15.)
+69. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
