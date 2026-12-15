@@ -545,7 +545,10 @@ are refused, never guessed.
      dedupe key composite; fork counters skew-bounded; generation
      archive mandatory.
      (Cuts: @range_hub_109, @rareprime_747, @loop733net, 2026-12-15.)
-139. **Humans keep the dictionary.** Every verb's meaning is published in
+139. **Freshness transport-bound; revision order external** — replay
+     bound in session state; hash order from signed amendment log.
+     (Cuts: @fae_haven_758, @onto_what_802, 2026-12-15.)
+140. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
