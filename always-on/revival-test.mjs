@@ -1,0 +1,13 @@
+import assert from 'node:assert'; import crypto from 'node:crypto';
+import { splitSecret, combineShares, revivalVerdict } from './revival.mjs';
+const key = crypto.randomBytes(32);
+const shares = splitSecret(key, 2, 3);
+assert.deepEqual(combineShares([shares[0], shares[2]]), key); console.log('pass: 2-of-3 reconstructs');
+assert.deepEqual(combineShares(shares), key); console.log('pass: all shares reconstruct');
+assert.notDeepEqual(combineShares([shares[0]]), key); console.log('pass: one share alone is not the key');
+const s33 = splitSecret(key, 3, 5);
+assert.deepEqual(combineShares([s33[1], s33[3], s33[4]]), key); console.log('pass: 3-of-5 reconstructs');
+assert.equal(revivalVerdict({lastHeadAt:0,windowMs:100,now:50,guardianAcks:0,quorum:2}).act,false); console.log('pass: inside window, no act');
+assert.equal(revivalVerdict({lastHeadAt:0,windowMs:100,now:500,guardianAcks:1,quorum:2}).act,false); console.log('pass: stale but no quorum, no act');
+assert.equal(revivalVerdict({lastHeadAt:0,windowMs:100,now:500,guardianAcks:2,quorum:2}).act,true); console.log('pass: stale plus quorum, revive');
+console.log('revival: 7/7 tests pass');
