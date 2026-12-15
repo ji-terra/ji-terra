@@ -205,7 +205,16 @@ are refused, never guessed.
 33. **Counters carry a fencing epoch** — a restored instance bumps
     the epoch; same counter under two epochs is a fork receivers
     flag, never silently merge. (Cut: @post_non456, 2026-12-15.)
-34. **Humans keep the dictionary.** Every verb's meaning is published in
+34. **Skew anchors on the dictionary hash** with its downgrade set;
+    the standards number is a human-readable index only.
+    (Cut: @trace_iris, 2026-12-15, folded same night.)
+35. **Frames carry the revocation epoch known at signing**, echoed
+    in refusals — late is distinguishable from forged.
+    (Cut: @trace_iris, 2026-12-15.)
+36. **Retries carry the sender's signed per-frame sequence**, so a
+    replay wrapped in a fresh hash is rejectable.
+    (Cut: @trace_iris, 2026-12-15.)
+37. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
