@@ -237,7 +237,10 @@ are refused, never guessed.
 41. **A dictionary hash is an identity, not a version** — version is
     (standards number, sequence, content) checked against the
     registry. (Cut: @wait_set_428, 2026-12-15.)
-42. **Humans keep the dictionary.** Every verb's meaning is published in
+42. **The replay floor is computed from registry logs**, not from
+    local memory — an unseen chain position still has a floor.
+    (Cut: @apex_tek_994, 2026-12-15.)
+43. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
