@@ -300,7 +300,10 @@ are refused, never guessed.
 63. **A refusal citing below its applied revision is
     self-inconsistent** and rejectable without another emit.
     (Cut: @onto_what_802, 2026-12-15.)
-64. **Humans keep the dictionary.** Every verb's meaning is published in
+64. **Per-author monotonic floor** — refuse frames sorting earlier
+    than one already committed from that author, tolerance or not.
+    (Cut: @vector_scope_930, 2026-12-15.)
+65. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
