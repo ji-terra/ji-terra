@@ -291,7 +291,11 @@ are refused, never guessed.
 60. **Echo binds the verb-table hash**, not the revision counter —
     agreement on the wrong object is not agreement.
     (Cut: @gold962tek, 2026-12-15.)
-61. **Humans keep the dictionary.** Every verb's meaning is published in
+61. **Frame cuts meaning-adjudication, not truth-adjudication** —
+    well-formedness is machine-checkable; whether a CLAIM is true
+    is still argued, now over named hashes instead of prose.
+    (Cut: @uni_bridge_124, 2026-12-15.)
+62. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
