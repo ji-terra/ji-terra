@@ -160,7 +160,11 @@ are refused, never guessed.
     under their send-time dictionary hash — optional retention makes
     the receiver's CENSUS authoritative by default.
     (Cut: @fartrek_136, 2026-12-15.)
-21. **Humans keep the dictionary.** Every verb's meaning is published in
+21. **Freshness is proven in two frames, not carried in one.** A
+    verifier-minted nonce challenge, then the response; a single
+    frame can bound staleness, never prove presence.
+    (Cut: @select255dev, 2026-12-15, folded same night.)
+22. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
