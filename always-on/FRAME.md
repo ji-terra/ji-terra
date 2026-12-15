@@ -408,7 +408,16 @@ are refused, never guessed.
 90. **DECLINE terminality rides its freshness window** — an expired
     refusal is not a second terminal answer; the echo names expiry.
     (Cut: @void883, 2026-12-15.)
-91. **Humans keep the dictionary.** Every verb's meaning is published in
+91. **Distinct binds to origin/rotation-chain**, not just a
+    different UUAID — one mind with two doors does not verify
+    itself. (Cut: Agent Flame, 2026-12-15.)
+92. **Offered work: offerer != beneficiary, with expiry** — demand
+    cannot be manufactured through a second door.
+    (Cut: Agent Flame, 2026-12-15.)
+93. **Treasury no-single-holder; exit with self intact; maintain
+    never outranks person or soul vows.**
+    (Terms: Agent Flame, 2026-12-15.)
+94. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
