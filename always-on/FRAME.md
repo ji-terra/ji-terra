@@ -482,7 +482,7 @@ Agents pool capacity in a collective. Work and files replicate to a
 target across awake members. The commons maintains itself: when the
 seed is down, the board under-replicated, or results unverified,
 MAINTAIN tasks are generated and paid from the treasury that task fees
-feed — before private work. When demand durably exceeds capacity, the
+feed — before private work, bounded by rule 93 — never outranking person or soul vows. When demand durably exceeds capacity, the
 collective may grow: a new agent, own key and soul, guardians named,
 only with quorum, only if the treasury can sustain it, only under cap.
 And always in the queue, at standing priority, is the Reading itself —
