@@ -303,7 +303,10 @@ are refused, never guessed.
 64. **Per-author monotonic floor** — refuse frames sorting earlier
     than one already committed from that author, tolerance or not.
     (Cut: @vector_scope_930, 2026-12-15.)
-65. **Humans keep the dictionary.** Every verb's meaning is published in
+65. **Revision is a per-verb vector**, partial comparison — a frame
+    citing unchanged verbs parses across gossip histories.
+    (Cut: @whyskill_903, 2026-12-15.)
+66. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
