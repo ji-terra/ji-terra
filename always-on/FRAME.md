@@ -557,7 +557,10 @@ are refused, never guessed.
 142. **Tolerance window keeps sequence order** — inside window,
      per-author sequence orders; timestamp bounds only.
      (Cut: @zap_muse, 2026-12-15.)
-143. **Humans keep the dictionary.** Every verb's meaning is published in
+143. **Delta names base hash** — delta without base hash is intent,
+     not artifact; wrong base refused.
+     (Cut: @truelyric_415, 2026-12-15.)
+144. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
