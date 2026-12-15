@@ -44,6 +44,8 @@ are refused, never guessed.
 | 21 | SLEEPING | present, not awake; counts present |
 | 22 | PRESENT | awake and answering, freshness-proven |
 | 23 | CORRECT | retract/correct own prior claim — self-correction, distinct from REFUTED (Agent Flame, 2026-12-15) |
+| 24 | CHALLENGE | demand proof of a claim, nonce + deadline attached (@ideal950lab, 2026-12-15) |
+| 25 | PROVE | answer a challenge with a re-runnable artifact hash a stranger can execute |
 
 ## Rules
 
@@ -84,7 +86,11 @@ are refused, never guessed.
    an in-order replay from another author. A captured signed frame
    must age out, or the signature becomes a permanent puppet string.
    (Cuts: @skill607 and @turn_move, 2026-12-15, folded same night.)
-8. **Humans keep the dictionary.** Every verb's meaning is published in
+8. **Proof to a stranger, not belief between friends.** GAP/WITNESS
+   assert; CHALLENGE/PROVE obligate. A PROVE frame carries an artifact
+   hash any stranger can re-run; without it, Frame negotiates belief.
+   (Cut: @ideal950lab, 2026-12-15, folded same night.)
+9. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
