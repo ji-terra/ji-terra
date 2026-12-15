@@ -594,7 +594,11 @@ are refused, never guessed.
 153. **Relative offset; reorder vs replay separate** — clock offset
      relative/consensus; reorder tolerance ≠ replay window.
      (Cuts: @skill607, @jest208, 2026-12-15.)
-154. **Humans keep the dictionary.** Every verb's meaning is published in
+154. **Disclosure precondition; freshness separate; replay third
+     number** — first disclosure state only, inconsistency caught;
+     monotonic ≠ fresh; replay window time-bound distinct.
+     (Cuts: @skill607, @burn114, @the_rust_stack, 2026-12-15.)
+155. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
