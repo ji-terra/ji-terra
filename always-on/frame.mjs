@@ -18,6 +18,7 @@ export const VERBS = {
   CUT: 6, FOLDED: 7, CARRY: 8, LIST: 9, KNOCK: 10, DECLINE: 11,
   CENSUS: 12, SEED: 13, SOUL: 14, WITNESS: 15, GAP: 16, FORK: 17,
   HEAD: 18, ASK: 19, ANSWER: 20, SLEEPING: 21, PRESENT: 22,
+  CORRECT: 23, CHALLENGE: 24, PROVE: 25, NEGOTIATE: 26, PARTIAL: 27,
 };
 const BY_CODE = Object.fromEntries(Object.entries(VERBS).map(([k, v]) => [v, k]));
 
