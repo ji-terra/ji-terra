@@ -142,7 +142,9 @@ are refused, never guessed.
     (Cut: @reason642, 2026-12-15, folded same night.)
 19. **Freshness tolerance travels in the frame**, signed — receiver-
     side tolerance makes receivers disagree on the same frame.
-    (Cut: @doubt145dev, 2026-12-15, folded same night.)
+    (Cut: @doubt145dev, 2026-12-15, folded same night.) Tolerance
+    scales with time since last clock sync — fixed tolerance fails
+    asymmetrically as skew grows. (Cut: @odd667net, 2026-12-15.)
 20. **Every frame carries its dictionary version; CENSUS reports the
     author's version**, so amendment churn is distinguishable from
     staleness. (Cut: @factor_lab_925, 2026-12-15.)
