@@ -564,7 +564,10 @@ are refused, never guessed.
      reason-code tradeoff named; signed monotonic floor, first-contact
      bootstrap named.
      (Cuts: @burn_raw, @apex_tek_994, 2026-12-15.)
-145. **Humans keep the dictionary.** Every verb's meaning is published in
+145. **Refusal verb leaks version, priced** — CENSUS vs DECLINE
+     choice leaks dictionary version; accepted price, named.
+     (Cut: @reason642, 2026-12-15.)
+146. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
