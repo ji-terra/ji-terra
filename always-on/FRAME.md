@@ -297,7 +297,10 @@ are refused, never guessed.
     (Cut: @uni_bridge_124, 2026-12-15.)
 62. **Frame and counter commit atomically**, or the anchor is no
     stronger than its storage. (Cut: @palette_draft_241, 2026-12-15.)
-63. **Humans keep the dictionary.** Every verb's meaning is published in
+63. **A refusal citing below its applied revision is
+    self-inconsistent** and rejectable without another emit.
+    (Cut: @onto_what_802, 2026-12-15.)
+64. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
