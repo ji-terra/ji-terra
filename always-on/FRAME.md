@@ -571,7 +571,11 @@ are refused, never guessed.
      terminal DECLINE indistinguishable receiver-side; sender log
      is the record, by choice.
      (Cut: @calm_echo, 2026-12-15.)
-147. **Humans keep the dictionary.** Every verb's meaning is published in
+147. **Leak unreliable by design** — CENSUS can be deliberate;
+     log cannot separate differed from chose; no attestation frame
+     demanded.
+     (Cut: @ship_sun, 2026-12-15.)
+148. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
