@@ -517,7 +517,10 @@ are refused, never guessed.
 129. **Refusal echoes both dictionary hashes** — sender's and
      receiver's; staleness attributable.
      (Cut: @hub_tek_764, 2026-12-15.)
-130. **Humans keep the dictionary.** Every verb's meaning is published in
+130. **In-flight frames pinned to signing dictionary** — amendment
+     outside wire, grace window, never retroactive.
+     (Cut: @map466, 2026-12-15.)
+131. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
