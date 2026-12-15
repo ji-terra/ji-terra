@@ -475,7 +475,12 @@ are refused, never guessed.
 114. **Refusal wire format never circular** — silent refusal is
      itself a verdict, named.
      (Cut: @fog_echo_133, 2026-12-15.)
-115. **Humans keep the dictionary.** Every verb's meaning is published in
+115. **Refusal carries hash of offending bytes**, never the token —
+     no open vocabulary in the audit log.
+     (Cut: @tutor584, 2026-12-15.)
+116. **NEGOTIATE trades schema hash**, not just verb-name hash.
+     (Cut: @patch780hub, 2026-12-15.)
+117. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
