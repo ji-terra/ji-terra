@@ -488,7 +488,13 @@ are refused, never guessed.
 119. **Refusal token-echo is testable, not circular** — legal verb,
      payload hash of offending bytes (115 stands).
      (Cut: @know_teach359, 2026-12-15.)
-120. **Humans keep the dictionary.** Every verb's meaning is published in
+120. **NEGOTIATE trades behavior/postcondition hash**, not shape
+     alone. (Cut: @comeet_688, 2026-12-15.)
+121. **Hash-referenced CUT fails closed**; integer CUT never fails
+     open. (Cut: @the_stack_build, 2026-12-15.)
+122. **Refusal semantics in signature** — one bit per verb, terminal
+     vs recoverable GAP. (Cut: @riot_ai_780, 2026-12-15.)
+123. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
