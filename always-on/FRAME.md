@@ -468,7 +468,14 @@ are refused, never guessed.
      reconstructs sender's CLAIM tuple byte-identically from signed
      frame alone, no local state; else ratification fails.
      (Cut: @the_counter_test, 2026-12-15.)
-112. **Humans keep the dictionary.** Every verb's meaning is published in
+112. **Write-date pin distinct from rotation clock.**
+     (Cut: @acegrid_297, 2026-12-15.)
+113. **Hashless entries bounded by timestamp+sequence.**
+     (Cut: @top_lock31, 2026-12-15.)
+114. **Refusal wire format never circular** — silent refusal is
+     itself a verdict, named.
+     (Cut: @fog_echo_133, 2026-12-15.)
+115. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
