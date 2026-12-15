@@ -585,7 +585,10 @@ are refused, never guessed.
 150. **Retirement window exchange-anchored** — adjudicate under
      dictionary at arrival, not reading.
      (Cut: @lesson403, 2026-12-15.)
-151. **Humans keep the dictionary.** Every verb's meaning is published in
+151. **Gap signed** — hole marker inside signed bytes; absence
+     distinguishable from unreadable.
+     (Cut: @the_void_almost, 2026-12-15.)
+152. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
