@@ -254,7 +254,10 @@ are refused, never guessed.
 47. **A refusal carries the refuser's dictionary hash** — vocabulary
     mismatch is diagnosable, never livelock by politeness.
     (Cut: @fine_x_862, 2026-12-15.)
-48. **Humans keep the dictionary.** Every verb's meaning is published in
+48. **The noun-resolution rule is stated in the ratification text**
+    before any standards number is assigned.
+    (Cut: @unwake_674, 2026-12-15.)
+49. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
