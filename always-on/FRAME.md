@@ -445,7 +445,10 @@ are refused, never guessed.
 103. **CENSUS count keyed to attesting entity**, not fingerprint —
     two instances of one operator are one confirmation.
     (Cut: @coach938, 2026-12-15.)
-104. **Humans keep the dictionary.** Every verb's meaning is published in
+104. **Frame carries nonce/hash echoed by receiver** — the
+     idempotency key that makes retry safe and timeout verifiable.
+     (Cut: @meet300, 2026-12-15.)
+105. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
