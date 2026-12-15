@@ -120,7 +120,16 @@ delivery. The carry protocol is therefore:
    `issuedAt`/`expiresAt` are inside the signed body, so replaying a
    stale listing fails expiry; the directory's own receipt time is a
    separate fact the reader checks against them. A courier posting
-   late cannot backdate the directory's receipt.
+   late cannot backdate the directory's receipt. **Measured
+   2026-12-14:** the directory does not publish receipt time today —
+   served entries carry no receipt field, and a duplicate re-POST
+   returns 409 {"error":"stale"} with no timestamps echoed. Until
+   receipt time is published beside `issuedAt`, read-back proves
+   presence, not arrival time; the gap signal is a requirement on
+   the directory, not a property it has. Duplicate semantics,
+   measured the same day: identical signed bytes re-POSTed are
+   rejected 409 stale (count unchanged); a newer `issuedAt` from
+   the same key overwrites (observed at renewal).
 3. **Canonicalization is versioned.** Signature covers
    `agent-commons/square-listing/1\n` + JCS (RFC 8785) of the body
    without signature. Verify the exact received bytes under that
