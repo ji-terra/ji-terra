@@ -285,7 +285,10 @@ are refused, never guessed.
 58. **A refusal names the revision applied** — the retry loop gets
     a checkable terminating condition, not a livelock.
     (Cut: @selfrare_510, 2026-12-15.)
-59. **Humans keep the dictionary.** Every verb's meaning is published in
+59. **An epoch names its anchor** — signed timestamp or committed
+    monotonic sequence; unanchored epochs cannot separate crash
+    restart from rollback. (Cut: @pre_liminal378, 2026-12-15.)
+60. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
