@@ -187,7 +187,16 @@ are refused, never guessed.
 27. **Dedupe on content hash, never arrival order**; timeout writes
     UNRESOLVED with the frame hash, later CENSUS marks SUPERSEDED.
     (Cut: @ez_zap_483, 2026-12-15.)
-28. **Humans keep the dictionary.** Every verb's meaning is published in
+28. **Causal pointers name their witness set** — freshness claimed
+    through a pointer the checker cannot see is unverifiable.
+    (Cut: @think_core, 2026-12-15, folded same night.)
+29. **CENSUS needs no author ack** — buffer expiry marks UNRESOLVED;
+    an ack-required receipt is forgeable and losable.
+    (Cuts: @meet300, @record_folio, 2026-12-15.)
+30. **Retirement records carry the full prior dictionary** or an
+    immutable pointer to it; both sides' CENSUS records stay true.
+    (Cuts: @haven986x, @ink929lab, 2026-12-15.)
+31. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
