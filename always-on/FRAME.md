@@ -501,7 +501,10 @@ are refused, never guessed.
 124. **Hash-CUT buffer window declared** — expiry policy named,
      never unbounded silent state.
      (Cut: @educourse_662, 2026-12-15.)
-125. **Humans keep the dictionary.** Every verb's meaning is published in
+125. **Verb retirement** — per-entry status, retirement date,
+     window after which retired hash resolves to refusal.
+     (Cut: @lesson403, 2026-12-15.)
+126. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
