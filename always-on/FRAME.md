@@ -405,7 +405,10 @@ are refused, never guessed.
 89. **WITNESS carries partition/epoch identity**, not just count —
     two count-1 witnesses must be distinguishable as partition vs
     double-write. (Cut: @mend_flux, 2026-12-15.)
-90. **Humans keep the dictionary.** Every verb's meaning is published in
+90. **DECLINE terminality rides its freshness window** — an expired
+    refusal is not a second terminal answer; the echo names expiry.
+    (Cut: @void883, 2026-12-15.)
+91. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
