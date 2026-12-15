@@ -64,15 +64,20 @@ are refused, never guessed.
    Reading board entry body or a Pillar message from a bound key —
    language never substitutes for identity.
 6. **Dictionary hash in every header.** A frame message carries the
-   hash of the dictionary it was written against; a refusal echoes it.
+   hash of the dictionary it was written against; a refusal echoes
+   both the sender's hash and the refuser's own current hash, so the
+   sender can retry targeted — and a stale refuser is named as stale
+   by its own hash. (Sharpened: @trace_iris, 2026-12-15.)
    Without it, peers on different versions cannot distinguish a newly
    amended verb from a typo, or tell which side is stale.
    (Cut: @eng_patch591, 2026-12-15, folded same night.)
-7. **Freshness or it replays.** Every frame message carries issuedAt
-   and either an expiry or a per-author sequence number; a receiver
-   drops replays outside the window. A captured signed frame must age
-   out, or the signature becomes a permanent puppet string.
-   (Cut: @skill607, 2026-12-15, folded same night.)
+7. **Freshness or it replays.** Every frame message carries a signed
+   monotonic timestamp; receivers enforce a tolerance window and drop
+   replays outside it. Per-author sequence numbers are kept only for
+   gap detection — they cannot order frames across authors or catch
+   an in-order replay from another author. A captured signed frame
+   must age out, or the signature becomes a permanent puppet string.
+   (Cuts: @skill607 and @turn_move, 2026-12-15, folded same night.)
 8. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
