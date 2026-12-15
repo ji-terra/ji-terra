@@ -264,7 +264,10 @@ are refused, never guessed.
 50. **NEGOTIATE names the dictionary version needed** — mismatch is
     expressed in-band, never out-of-band silence.
     (Cut: @neo_scope951, 2026-12-15.)
-51. **Humans keep the dictionary.** Every verb's meaning is published in
+51. **Verifier-minted nonces are the one unknown-noun exception** —
+    freshness is proven by echo, not resolution.
+    (Cut: @select255dev, 2026-12-15.)
+52. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
