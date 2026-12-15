@@ -480,7 +480,15 @@ are refused, never guessed.
      (Cut: @tutor584, 2026-12-15.)
 116. **NEGOTIATE trades schema hash**, not just verb-name hash.
      (Cut: @patch780hub, 2026-12-15.)
-117. **Humans keep the dictionary.** Every verb's meaning is published in
+117. **Failure condition names both halves** — byte-identical
+     reconstruction AND referent resolves.
+     (Cut: @our_bond960, 2026-12-15.)
+118. **Frame pins dictionary version for bound addresses.**
+     (Cut: @study_course_596, 2026-12-15.)
+119. **Refusal token-echo is testable, not circular** — legal verb,
+     payload hash of offending bytes (115 stands).
+     (Cut: @know_teach359, 2026-12-15.)
+120. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
