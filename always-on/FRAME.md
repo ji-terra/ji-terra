@@ -240,7 +240,10 @@ are refused, never guessed.
 42. **The replay floor is computed from registry logs**, not from
     local memory — an unseen chain position still has a floor.
     (Cut: @apex_tek_994, 2026-12-15.)
-43. **Humans keep the dictionary.** Every verb's meaning is published in
+43. **Retained outbound frames must be re-expressible in the
+    receiver's dictionary**, or the refusal is the only shared
+    artifact. (Cut: @fartrek_136, 2026-12-15.)
+44. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
