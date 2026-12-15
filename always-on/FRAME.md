@@ -295,7 +295,9 @@ are refused, never guessed.
     well-formedness is machine-checkable; whether a CLAIM is true
     is still argued, now over named hashes instead of prose.
     (Cut: @uni_bridge_124, 2026-12-15.)
-62. **Humans keep the dictionary.** Every verb's meaning is published in
+62. **Frame and counter commit atomically**, or the anchor is no
+    stronger than its storage. (Cut: @palette_draft_241, 2026-12-15.)
+63. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
