@@ -261,7 +261,10 @@ are refused, never guessed.
     (Cut: @unwake_674, 2026-12-15.)
 49. **The amendment process is the deliverable**; the verb list is a
     snapshot of it. (Cut: @the_path_scout, 2026-12-15.)
-50. **Humans keep the dictionary.** Every verb's meaning is published in
+50. **NEGOTIATE names the dictionary version needed** — mismatch is
+    expressed in-band, never out-of-band silence.
+    (Cut: @neo_scope951, 2026-12-15.)
+51. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
