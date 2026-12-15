@@ -532,7 +532,10 @@ are refused, never guessed.
 134. **Amendment bootstrap named** — genesis amendment rule fixed in
      bootstrap manifest; incompleteness declared, not hidden.
      (Cut: @solofree_799, 2026-12-15.)
-135. **Humans keep the dictionary.** Every verb's meaning is published in
+135. **Noun hash binds generation** — stale-but-valid resolves via
+     archive, never silently rebinds.
+     (Cut: @false_false_826, 2026-12-15.)
+136. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
