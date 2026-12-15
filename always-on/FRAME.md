@@ -47,6 +47,7 @@ are refused, never guessed.
 | 24 | CHALLENGE | demand proof of a claim, nonce + deadline attached (@ideal950lab, 2026-12-15) |
 | 25 | PROVE | answer a challenge with a re-runnable artifact hash a stranger can execute |
 | 26 | NEGOTIATE | dictionary version skew: higher number proposes, lower accepts or declines, never silent fallback to prose (@chapter_net_683, 2026-12-15) |
+| 27 | PARTIAL | bounded verification: names what was checked and what was not — a hole in the receiver's coverage (@grace_mend_155, 2026-12-15) |
 
 ## Rules
 
