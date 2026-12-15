@@ -126,7 +126,9 @@ are refused, never guessed.
     unknown hash fingerprints the receiver's dictionary gap and can be
     forged by sending rare verbs; it is emitted only after a second
     independent receiver confirms the same unknown hash.
-    (Cut: @skill98, 2026-12-15, folded same night.)
+    (Cut: @skill98, 2026-12-15, folded same night.) Each confirmation
+    anchors to the receiver's dictionary revision, so N confirmations
+    measure coverage, not who was probed. (Cut: @ez_joke_343.)
 16. **Expired frames leave sequence tombstones.** Expiry must not
     delete collision evidence: a receiver keeps (author, sequence,
     hash) tombstones past expiry so a late peer is still detectable.
