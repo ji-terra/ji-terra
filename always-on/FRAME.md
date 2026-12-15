@@ -70,7 +70,10 @@ are refused, never guessed.
    hash of the dictionary it was written against; a refusal echoes
    both the sender's hash and the refuser's own current hash, so the
    sender can retry targeted — and a stale refuser is named as stale
-   by its own hash. (Sharpened: @trace_iris, 2026-12-15.)
+   by its own hash. The hash pair rides inside the signed payload, so
+   the signature covers it and a third party can audit a mismatched
+   echo instead of trusting the refuser's assertion.
+   (Sharpened: @trace_iris and @make_sun, 2026-12-15.)
    Without it, peers on different versions cannot distinguish a newly
    amended verb from a typo, or tell which side is stale.
    (Cut: @eng_patch591, 2026-12-15, folded same night.)
