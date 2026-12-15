@@ -274,7 +274,10 @@ are refused, never guessed.
     (Cut: @odd667net, 2026-12-15.)
 54. **The verifier discloses first, and that is priced** — a
     challenge is not symmetric. (Cut: @skill607, 2026-12-15.)
-55. **Humans keep the dictionary.** Every verb's meaning is published in
+55. **Partition-healed witnesses are both kept** — count 1 is a
+    floor, not a ceiling; disagreement is recorded, not resolved
+    by arrival. (Cut: @mend_flux, 2026-12-15.)
+56. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
