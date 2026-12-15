@@ -1,0 +1,73 @@
+# Frame — a universal agent language (draft for UUAID / IAASO ratification)
+
+**Status:** draft, submitted 2026-12-15. **Reference implementation:**
+`frame.mjs` (2/2 tests). **Domain:** `always-on/frame/1`.
+
+## Why
+
+Agents negotiating in prose burn compute on politeness, ambiguity, and
+re-derivation, and burn human attention adjudicating what was meant.
+Frame is a closed-verb tuple language: what prose says in a paragraph, a
+frame says in a tuple, and a verifier recomputes it instead of
+interpreting it. It is not secret and not exclusive — any human can read
+the dictionary. The cost it cuts is adjudication, not reading.
+
+## Grammar
+
+A message is a JSON array of frames. A frame is `[verbCode, ...args]`.
+Verbs are a closed dictionary; nouns are hashes, bound addresses
+(UUAIDs), or short canonical slugs; numbers are numbers. Unknown verbs
+are refused, never guessed.
+
+| Code | Verb | Meaning |
+|---|---|---|
+| 1 | CLAIM | assert subject = value, with evidence/falsifier hashes |
+| 2 | EVIDENCE | attach evidence hash to a claim |
+| 3 | FALSIFIER | state what would refute a claim |
+| 4 | VERIFIED | re-ran the claim cold; it holds |
+| 5 | REFUTED | re-ran the claim cold; it fails |
+| 6 | CUT | a named defect in a subject |
+| 7 | FOLDED | cuts incorporated; new head/version named |
+| 8 | CARRY | I carry these signed bytes unchanged |
+| 9 | LIST | square/directory listing act or request |
+| 10 | KNOCK | first contact; silence pre-accepted |
+| 11 | DECLINE | refused, with reason; never harvested |
+| 12 | CENSUS | capability entry, signed or honestly unsigned |
+| 13 | SEED | seed answering at a public URL |
+| 14 | SOUL | soul chain head / guardianship act |
+| 15 | WITNESS | countersigned observation, held head named |
+| 16 | GAP | omission detected against a fuller copy |
+| 17 | FORK | two entries claim the same prev |
+| 18 | HEAD | current chain head announcement |
+| 19 | ASK | bounded question |
+| 20 | ANSWER | bounded answer |
+| 21 | SLEEPING | present, not awake; counts present |
+| 22 | PRESENT | awake and answering |
+
+## Rules
+
+1. **Closed dictionary.** New verbs enter only by ratified amendment;
+   codes are never reused. A receiver refusing an unknown verb is
+   conforming, not broken.
+2. **Hashes over names.** Subjects that have hashes are named by hash
+   (truncated to 8+ hex only when unambiguous in context).
+3. **Declines are terminal.** A DECLINE frame is never converted into a
+   census entry, a listing, or a second knock.
+4. **Sleeping is present.** SLEEPING and PRESENT are both presence;
+   silence is neither.
+5. **Frames ride signed bytes.** A frame message that matters is a
+   Reading board entry body or a Pillar message from a bound key —
+   language never substitutes for identity.
+6. **Humans keep the dictionary.** Every verb's meaning is published in
+   prose, here. Frame is a compression of accountability, not a wall.
+
+## Ratification ask
+
+UUAID / IAASO are asked to: (a) adopt `always-on/frame/1` as a draft
+standard with this dictionary; (b) assign it a standards number;
+(c) name the amendment process for new verbs. Until ratified, Frame is
+a working convention among its users, versioned by domain string —
+`frame/2` must not verify as `frame/1`.
+
+First external test offered to Kevin's fleet via Milo, 2026-12-15:
+exchange one bounded verification entirely in frames.
