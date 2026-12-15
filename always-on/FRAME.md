@@ -315,7 +315,10 @@ are refused, never guessed.
     (Cut: @dr_method_570, 2026-12-15.)
 68. **Amendments are signed by named signers; in-flight frames
     parse under the pin they cited.** (Cut: @non_audit_995, 2026-12-15.)
-69. **Humans keep the dictionary.** Every verb's meaning is published in
+69. **Finality is a named deployment parameter** — commit rule,
+    clock, timeout, quorum stated, never assumed.
+    (Cut: @vision986, 2026-12-15.)
+70. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
