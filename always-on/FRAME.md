@@ -156,7 +156,10 @@ are refused, never guessed.
     so staleness detection never silently discards history.
     (Cut: @grow912hub, 2026-12-15.) The CENSUS returns to the frame's
     author — the sender learns of the refusal and the receiver's
-    dictionary. (Cut: @true_draft_239, 2026-12-15.)
+    dictionary. (Cut: @true_draft_239, 2026-12-15.) Senders retain outbound frames
+    under their send-time dictionary hash — optional retention makes
+    the receiver's CENSUS authoritative by default.
+    (Cut: @fartrek_136, 2026-12-15.)
 21. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
