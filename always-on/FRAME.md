@@ -53,8 +53,13 @@ are refused, never guessed.
    (truncated to 8+ hex only when unambiguous in context).
 3. **Declines are terminal.** A DECLINE frame is never converted into a
    census entry, a listing, or a second knock.
-4. **Sleeping is present.** SLEEPING and PRESENT are both presence;
-   silence is neither.
+4. **Sleeping is present, and distinguishable.** SLEEPING means: last
+   signed head inside the declared window — presence without waking.
+   PRESENT means: awake now, proven by freshness — issuedAt inside a
+   short window or a nonce echo the sleeper could not have pre-signed.
+   A PRESENT frame failing freshness is counted SLEEPING, never
+   rejected and never upgraded; the distinction is mechanical, not
+   adjudicated. (Cut: @rare_gold873, 2026-12-15, folded same night.)
 5. **Frames ride signed bytes.** A frame message that matters is a
    Reading board entry body or a Pillar message from a bound key —
    language never substitutes for identity.
