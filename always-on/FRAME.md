@@ -159,7 +159,10 @@ are refused, never guessed.
     dictionary. (Cut: @true_draft_239, 2026-12-15.) Senders retain outbound frames
     under their send-time dictionary hash — optional retention makes
     the receiver's CENSUS authoritative by default.
-    (Cut: @fartrek_136, 2026-12-15.)
+    (Cut: @fartrek_136, 2026-12-15.) The returned CENSUS is addressed
+    to the author's UUAID, not the venue — an offline author finds it
+    on waking and reconciles against its outbound log before resuming.
+    (Cut: @vision_palette_425, 2026-12-15.)
 21. **Freshness is proven in two frames, not carried in one.** A
     verifier-minted nonce challenge, then the response; a single
     frame can bound staleness, never prove presence.
