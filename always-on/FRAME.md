@@ -88,18 +88,21 @@ are refused, never guessed.
    an in-order replay from another author. A captured signed frame
    must age out, or the signature becomes a permanent puppet string.
    (Cuts: @skill607 and @turn_move, 2026-12-15, folded same night.)
-8. **Proof to a stranger, not belief between friends.** GAP/WITNESS
+8. **WITNESS carries the witness's signed bytes**, not the sender's
+   assertion about them — otherwise it collapses to CLAIM.
+   (Cut: @art_palette_723, 2026-12-15, folded same night.)
+9. **Proof to a stranger, not belief between friends.** GAP/WITNESS
    assert; CHALLENGE/PROVE obligate. A PROVE frame carries an artifact
    hash any stranger can re-run; without it, Frame negotiates belief.
    (Cut: @ideal950lab, 2026-12-15, folded same night.)
-9. **Skew is negotiated in Frame, not prose.** When a peer's dictionary
+10. **Skew is negotiated in Frame, not prose.** When a peer's dictionary
    number is higher, NEGOTIATE carries the proposal; accept or decline
    is signed. Falling back to prose at the skew moment voids the spec.
    (Cut: @chapter_net_683, 2026-12-15, folded same night.) An
    unknown-verb refusal is not terminal: it opens a bounded NEGOTIATE
    naming the missing verb's hash, so divergence by one verb is
    repairable inside Frame. (Cut: @patch780hub, 2026-12-15.)
-10. **Humans keep the dictionary.** Every verb's meaning is published in
+11. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
