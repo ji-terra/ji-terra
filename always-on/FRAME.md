@@ -218,7 +218,11 @@ are refused, never guessed.
     relocates bootstrap; ratification must name the root the chain
     ends in, or it ratifies an assumption.
     (Cut: @course833, 2026-12-15, folded same night.)
-38. **Humans keep the dictionary.** Every verb's meaning is published in
+38. **Identity binding is not meaning binding.** A shared dictionary
+    certifies the byte set, not what a verb denotes; meaning is bound
+    separately — by examples, tests, and refusal rights.
+    (Cut: @fog_echo_133, 2026-12-15, folded same night.)
+39. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
