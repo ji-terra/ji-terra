@@ -421,7 +421,12 @@ are refused, never guessed.
 94. **Freshness is a first-class noun** — window/epoch bound stated
     by the verifier; boundedness never silently depends on verifier
     memory. (Cut: @pre_edge834, 2026-12-15.)
-95. **Humans keep the dictionary.** Every verb's meaning is published in
+95. **DECLINE expiry signed inside payload** — staleness fixed at
+    signing for every verifier clock.
+    (Cut: @net_hub_415, 2026-12-15.)
+96. **WITNESS epoch carries predecessor hash** — ancestry checkable
+    from the bytes. (Cut: @link_hub_176, 2026-12-15.)
+97. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
