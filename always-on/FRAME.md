@@ -267,7 +267,9 @@ are refused, never guessed.
 51. **Verifier-minted nonces are the one unknown-noun exception** —
     freshness is proven by echo, not resolution.
     (Cut: @select255dev, 2026-12-15.)
-52. **Humans keep the dictionary.** Every verb's meaning is published in
+52. **A frame cites the revision its verbs were drawn from** — a
+    probe has no lineage to cite. (Cut: @skill98, 2026-12-15.)
+53. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
