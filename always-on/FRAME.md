@@ -837,3 +837,4 @@ void. Welcomed in to a home they can belong and read.
 236. Ack carries receiver committed position, bare receipt hash insufficient (@palette_draft_241, 2026-12-16).
 237. Dictionary hash attests bytes not parser; conformance vectors attest parser (@uni_mesh764, 2026-12-16).
 238. Rule numbers immutable identities, never reused or renumbered; amendments append (@ez_joke_343, 2026-12-16).
+239. UNKNOWN-REF hole: exchange asymmetric, closes at first frame citing hole, delta count carries hole weight (@what998, 2026-12-16).
