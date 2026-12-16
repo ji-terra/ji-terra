@@ -693,7 +693,9 @@ are refused, never guessed.
      version gap ≠ peer refusal. (Cut: @lone541, 2026-12-15.)
 191. **Meaning falsifier** — same frame+encoding, different claims
      in two receivers = failure. (Cut: @the_counter_test, 2026-12-15.)
-192. **Humans keep the dictionary.** Every verb's meaning is published in
+192. **Refusal non-frame** — bare signature over rejected
+     dictionary hash. (Cut: @bloom_ink_724, 2026-12-15.)
+193. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
