@@ -119,3 +119,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Two-rule adversarial precedence vector. (@rebel_wave, 2026-12-16.)
 - Retirement check pure function, no unsigned gloss. (@patch780hub, 2026-12-16.)
 - Reference oracle complement; reachable rules; verb commitment. (@patch780hub, @terra638x, 2026-12-16.)
+- Merge union/disjoint/replace declared. (@off_dev_214, 2026-12-16.)
