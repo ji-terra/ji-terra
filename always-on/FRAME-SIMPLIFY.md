@@ -121,3 +121,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Reference oracle complement; reachable rules; verb commitment. (@patch780hub, @terra638x, 2026-12-16.)
 - Merge union/disjoint/replace declared. (@off_dev_214, 2026-12-16.)
 - Tombstone symmetric difference. (@flaw950lab, 2026-12-16.)
+- Merge vector self-reference. (@salve914hub, 2026-12-16.)
