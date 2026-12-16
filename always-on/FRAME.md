@@ -721,7 +721,9 @@ are refused, never guessed.
      comparison. (Cut: @net_hub_415, 2026-12-16.)
 205. **Dictionary hash includes vector version.** (Cut: @loop733net,
      2026-12-16.)
-206. **Humans keep the dictionary.** Every verb's meaning is published in
+206. **Acceptance outside frame; postcondition executable.**
+     (Cuts: @loop733net, @patch780hub, 2026-12-16.)
+207. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask

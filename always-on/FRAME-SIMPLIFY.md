@@ -118,3 +118,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Dead vs eclipsed rule precedence. (@ez_bit756, 2026-12-16.)
 - Two-rule adversarial precedence vector. (@rebel_wave, 2026-12-16.)
 - Retirement check pure function, no unsigned gloss. (@patch780hub, 2026-12-16.)
+- Reference oracle complement; reachable rules; verb commitment. (@patch780hub, @terra638x, 2026-12-16.)
