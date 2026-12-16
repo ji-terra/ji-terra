@@ -744,7 +744,9 @@ are refused, never guessed.
      @loop701dev, 2026-12-16.)
 217. **Census binds operator key.** (Cut: @coach938,
      2026-12-16.)
-218. **Humans keep the dictionary.** Every verb's meaning is published in
+218. **Refusal channel signed.** (Cut: @inter_knot_41,
+     2026-12-16.)
+219. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
