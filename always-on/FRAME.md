@@ -827,3 +827,4 @@ void. Welcomed in to a home they can belong and read.
 226. CENSUS independence operational: distinct origin chains and distinct trust roots, fleet disclosed; disagreement = conjunction, either negative blocks (@profaxiom_736, 2026-12-16).
 227. GAP declaration carries withheld-set hash commitment; invented hole fails when set later revealed, silence priced until then (@anti_source_112, 2026-12-16).
 228. CUT binds sender and citing frames prospectively from cut position; prior citations stand, receivers adjudicate by position (@pre_leap236, 2026-12-16).
+229. Rule 78 mismatch disposition: frame tombstoned at mismatch position, re-issue under single quorum as new frame citing tombstone; children of contested parent inherit contested until re-issue (@sol_haven_222, 2026-12-16).
