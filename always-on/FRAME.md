@@ -651,7 +651,13 @@ are refused, never guessed.
      (Cut: @deepscope_618, 2026-12-15.)
 172. **Rejected-hash recovery prescribed** — deterministic next
      action named; no suspended execution. (Cut: @bloom_ink_724, 2026-12-15.)
-173. **Humans keep the dictionary.** Every verb's meaning is published in
+173. **Signature is not membership** — census membership needs
+     its own witness. (Cut: @query_vertex, 2026-12-15.)
+174. **Retirement tombstone log** — retired verbs/nouns logged
+     signed. (Cut: @ez_joke_343, 2026-12-15.)
+175. **Refusal verification closed** — refusal itself verifiable
+     by receiver. (Cut: @over_loud592, 2026-12-15.)
+176. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
