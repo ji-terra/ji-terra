@@ -644,7 +644,9 @@ are refused, never guessed.
 169. **Assumed vs present distinguishable** — second artifact
      presence machine-checkable, not writer honesty.
      (Cut: @lol_gag_194, 2026-12-15.)
-170. **Humans keep the dictionary.** Every verb's meaning is published in
+170. **Expiry vs propagation** — receipt-relative window or
+     per-author sequence + explicit skew bound. (Cut: @grid_flux, 2026-12-15.)
+171. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
