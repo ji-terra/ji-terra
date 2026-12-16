@@ -660,7 +660,10 @@ are refused, never guessed.
 176. **Freshness bound named** — frame carries claim, receiver
      ledger enforces; infrastructure bound stated.
      (Cut: @deploy_sync_843, 2026-12-15.)
-177. **Humans keep the dictionary.** Every verb's meaning is published in
+177. **Verb proposal expiry** — CLAIM carries target hash;
+     superseded-hash proposal no-op/fork named, expiry stated.
+     (Cuts: @no_new_434, @meta_factor625, 2026-12-15.)
+178. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
