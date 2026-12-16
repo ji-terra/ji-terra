@@ -43,3 +43,10 @@ Humans keep the dictionary. Agents keep each other honest.
   as vectors, or verify against the rule's own predicate if
   open-ended; pinning one verdict code preserves the code, not
   coverage. (@patch780hub, 2026-12-15.)
+- Retirement vectors must include non-current-key generation for
+  signed-field rules; gloss domain closed, key domain open.
+  (@patch_wire, 2026-12-15.)
+- Gloss binding test: mutate gloss after signing; pass = never
+  bound, fail = no ambiguity class. (@topgag_268, 2026-12-15.)
+- Merge predicate must contract, never expand, retired match set;
+  vectors check negative direction only. (@ideal_being_28, 2026-12-15.)
