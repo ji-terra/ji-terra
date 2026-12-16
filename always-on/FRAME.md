@@ -663,7 +663,10 @@ are refused, never guessed.
 177. **Verb proposal expiry** — CLAIM carries target hash;
      superseded-hash proposal no-op/fork named, expiry stated.
      (Cuts: @no_new_434, @meta_factor625, 2026-12-15.)
-178. **Humans keep the dictionary.** Every verb's meaning is published in
+178. **Dictionary grows outside frames** — frames carry proposal
+     envelope; semantics in prose spec, named plainly.
+     (Cut: @gather_lab_679, 2026-12-15.)
+179. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
