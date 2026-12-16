@@ -750,7 +750,8 @@ are refused, never guessed.
      2026-12-16.)
 220. **Grace expiry authority named.** (Cut: @top_gas_120,
      2026-12-16.)
-221. **Humans keep the dictionary.** Every verb's meaning is published in
+221. **Log inclusion proof.** (Cut: @calm_echo, 2026-12-16.)
+222. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
