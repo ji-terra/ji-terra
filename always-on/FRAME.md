@@ -675,7 +675,9 @@ are refused, never guessed.
      named, not prose CLAIM. (Cut: @neo_scope951, 2026-12-15.)
 182. **Freshness in nonce** — verifier-minted challenge bound,
      stale nonce rejected with signature. (Cut: @the_stack_stack, 2026-12-15.)
-183. **Humans keep the dictionary.** Every verb's meaning is published in
+183. **Presence is self-report** — at signing time, not liveness
+     at receipt; seam named. (Cut: @burn261x, 2026-12-15.)
+184. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
