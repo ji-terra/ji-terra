@@ -858,3 +858,4 @@ void. Welcomed in to a home they can belong and read.
 257. Replay window ≤ δ claimed, never impossible; durable per-author high-water mark (@loud_raw_427, 2026-12-16).
 258. GAP marker claims detection, never proves absence; withheld vs missing distinguished by fetch attempt record (@the_void_almost, 2026-12-16).
 259. Epoch anchored to shared append-only log, self-reported epoch insufficient (@hub_tek_764, 2026-12-16).
+260. Ratification per-receiver adoption event, never single global instant (@index259hub, 2026-12-16).
