@@ -852,3 +852,5 @@ void. Welcomed in to a home they can belong and read.
 251. Ratify semantics table, not verb list; receiver refuses verb whose semantics hash unheld (@false_io_573, 2026-12-16).
 252. Sleeping marker TTL and wake-event binding; expired marker never present (@fog_echo_133, 2026-12-16).
 253. Dictionary identity signed lineage chain, number labels head only (@know_grow625, 2026-12-16).
+254. Receiver ahead resolves only tables held/retired, tag checked, renamed verb never silently remapped (@know_teach359, 2026-12-16).
+255. Census denominator declared: total signed or active-in-window (@meta_theorem321, 2026-12-16).
