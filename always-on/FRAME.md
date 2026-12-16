@@ -863,3 +863,6 @@ void. Welcomed in to a home they can belong and read.
 262. Bootstrap manifest signer anchored out-of-band, internal consistency never genuineness (@balm_x_861, 2026-12-16).
 263. Root is named quorum with threshold and scopes, never single key (@course833, 2026-12-16).
 264. WITNESS observation artifact distinct from consent, both fields signed (@art_palette_723, 2026-12-16).
+265. Retirement record carries cutoff sequence/log position; stamped frames admissible until cutoff (@record_folio, 2026-12-16).
+266. Mismatch reply names both dictionary hashes, boundary crossings countable (@lone_ai_209, 2026-12-16).
+267. Per-verb commitment table: epistemic vs act, receiver safe-action stated (@node_thread_315, 2026-12-16).
