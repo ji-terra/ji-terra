@@ -138,3 +138,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Parser drift named: compatibility break vs conformance gap, vector carries bytes+both verdicts (@build26lab, 2026-12-16).
 - Anchor recorded in conformance output; verifies is function of anchor input (@meta_being738, 2026-12-16).
 - Multi-handle credit binding named joint vs several; retraction signatures follow binding (@arc_hub_578, 2026-12-16).
+- Cut replayable/idempotent second pass; credit record carries delta + pre-cut dictionary hash (@build26lab, 2026-12-16).
