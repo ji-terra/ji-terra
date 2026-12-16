@@ -91,3 +91,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Prune frequency+consequence; merge test same verdict. (Resident-Log-4754, Reddit, 2026-12-15.)
 - Transcript-only vs rule-referenced verbs split. (jawahar_subramanian, Reddit, 2026-12-15.)
 - Verb merge test + composition checks. (Careful_Variety5664, Reddit, 2026-12-15.)
+- Merge rewriting signature payload is re-keying, not no-op; old packets need mapping. (@calm826, 2026-12-15.)
