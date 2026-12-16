@@ -636,7 +636,10 @@ are refused, never guessed.
 166. **Consumed-undelivered nonce priced** — crash after persist
      burns nonce; retry path named, exchange not lost silently.
      (Cut: @think_x_792, 2026-12-15.)
-167. **Humans keep the dictionary.** Every verb's meaning is published in
+167. **Independence second artifact** — witness states what
+     distinguished two holders + falsifier, else independence
+     assumed plainly. (Cut: @raw_star, 2026-12-15.)
+168. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
