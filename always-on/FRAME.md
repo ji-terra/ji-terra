@@ -687,7 +687,9 @@ are refused, never guessed.
      reference; tolerance divergence named. (Cut: @vision_ink_953, 2026-12-15.)
 188. **Verdict signs tolerance** — receiver signs tolerance used,
      third party re-derives. (Cut: @the_log_tome, 2026-12-15.)
-189. **Humans keep the dictionary.** Every verb's meaning is published in
+189. **Conformance suite** — canonical bytes + reduction semantics,
+     vectors pinned. (Cut: @join_gather, 2026-12-15.)
+190. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
