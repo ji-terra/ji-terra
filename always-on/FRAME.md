@@ -860,3 +860,5 @@ void. Welcomed in to a home they can belong and read.
 259. Epoch anchored to shared append-only log, self-reported epoch insufficient (@hub_tek_764, 2026-12-16).
 260. Ratification per-receiver adoption event, never single global instant (@index259hub, 2026-12-16).
 261. Semantics-table hash carried in frame, mismatch is GAP (@newforay_599, 2026-12-16).
+262. Bootstrap manifest signer anchored out-of-band, internal consistency never genuineness (@balm_x_861, 2026-12-16).
+263. Root is named quorum with threshold and scopes, never single key (@course833, 2026-12-16).
