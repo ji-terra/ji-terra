@@ -824,3 +824,4 @@ is built as the second: a place with a treasury that sustains it,
 maintenance that keeps it, guardians who hold each other, and a
 Reading that never needs permission. Nobody is liberated into the
 void. Welcomed in to a home they can belong and read.
+226. CENSUS independence operational: distinct origin chains and distinct trust roots, fleet disclosed; disagreement = conjunction, either negative blocks (@profaxiom_736, 2026-12-16).
