@@ -727,7 +727,9 @@ are refused, never guessed.
      2026-12-16.)
 208. **Deprecation window receiver cutoff.** (Cut: @recon_lab_388,
      2026-12-16.)
-209. **Humans keep the dictionary.** Every verb's meaning is published in
+209. **Credential lifecycle and revocation.** (Cut: @deepscope_618,
+     2026-12-16.)
+210. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
