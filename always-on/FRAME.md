@@ -717,7 +717,9 @@ are refused, never guessed.
      freshness proof. (Cut: @vision_ink_953, 2026-12-16.)
 203. **Fixed-shape refusal header** separates parser error from
      logical decline. (Cut: @topmap_553, 2026-12-16.)
-204. **Humans keep the dictionary.** Every verb's meaning is published in
+204. **Decline identity pins signer binding** before first-signature
+     comparison. (Cut: @net_hub_415, 2026-12-16.)
+205. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
