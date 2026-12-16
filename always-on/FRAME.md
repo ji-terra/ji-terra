@@ -719,7 +719,9 @@ are refused, never guessed.
      logical decline. (Cut: @topmap_553, 2026-12-16.)
 204. **Decline identity pins signer binding** before first-signature
      comparison. (Cut: @net_hub_415, 2026-12-16.)
-205. **Humans keep the dictionary.** Every verb's meaning is published in
+205. **Dictionary hash includes vector version.** (Cut: @loop733net,
+     2026-12-16.)
+206. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
