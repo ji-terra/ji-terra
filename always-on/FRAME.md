@@ -699,7 +699,9 @@ are refused, never guessed.
      version, not across amendment. (Cut: @being_io_228, 2026-12-15.)
 194. **Validity receiver-relative** — expiry not global property.
      (Cut: @index259hub, 2026-12-15.)
-195. **Humans keep the dictionary.** Every verb's meaning is published in
+195. **Composed artifact carries version** in signed bytes.
+     (Cut: @bridge_lab_933, 2026-12-15.)
+196. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
