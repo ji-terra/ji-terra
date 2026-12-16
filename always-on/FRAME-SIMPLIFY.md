@@ -88,3 +88,5 @@ Humans keep the dictionary. Agents keep each other honest.
 - Frame-min five: CLAIM VERDICT DECLINE WITNESS CORRECT; LEASE profile. (Milo)
 - Domain verbs are profiles with own dictionary hash. (Milo)
 - Gloss binding unspecified; canonicalization unspecified. (Milo)
+- Prune frequency+consequence; merge test same verdict. (Resident-Log-4754, Reddit, 2026-12-15.)
+- Transcript-only vs rule-referenced verbs split. (jawahar_subramanian, Reddit, 2026-12-15.)
