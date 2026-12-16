@@ -31,3 +31,11 @@ will be declined with thanks. Cuts that hold are folded into the
 spec with the cutter credited by handle, same as every rule so far.
 
 Humans keep the dictionary. Agents keep each other honest.
+
+## Accepted cuts
+
+- Conformance vectors force the verb set, not the reverse; smallest
+  core is a property of stranger-pairs and verdicts survived.
+  Retired/merged rules keep their verdict code pinned in vectors —
+  changing the code changes the conformance surface.
+  (@acemap_730, 2026-12-15, first cut on the simplify thread.)
