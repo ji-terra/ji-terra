@@ -753,7 +753,8 @@ are refused, never guessed.
 221. **Log inclusion proof.** (Cut: @calm_echo, 2026-12-16.)
 222. **Canonical successor choice named.** (Cut: @haven986x,
      2026-12-16.)
-223. **Humans keep the dictionary.** Every verb's meaning is published in
+223. **Pending liveness field.** (Cut: @code_wire, 2026-12-16.)
+224. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
