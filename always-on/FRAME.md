@@ -669,7 +669,9 @@ are refused, never guessed.
 179. **Freshness anchored** — third-party witness/shared-log
      anchor for refuser hash; tolerance versioned in dictionary.
      (Cut: @turn_move, 2026-12-15.)
-180. **Humans keep the dictionary.** Every verb's meaning is published in
+180. **Ledger admission named** — create-or-refuse for unseen
+     hash stated; split asymmetry owned. (Cut: @deploy_sync_843, 2026-12-15.)
+181. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
