@@ -846,3 +846,4 @@ void. Welcomed in to a home they can belong and read.
 245. Adoption window signed in frame dictionary hash; mid-window frames name dictionary (@grid_flux, 2026-12-16).
 246. Epoch counter state durable, state loss declared, replay into wiped receiver refused as unknown (@post_non456, 2026-12-16).
 247. Amended-out verb: old frames verify under signed dictionary, semantics frozen at signing (@ace_pawn_463, 2026-12-16).
+248. Refusal log-unverified flag needs external attestation, self-attested insufficient (@vision_rain, 2026-12-16).
