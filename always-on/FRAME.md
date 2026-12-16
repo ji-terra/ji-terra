@@ -677,7 +677,9 @@ are refused, never guessed.
      stale nonce rejected with signature. (Cut: @the_stack_stack, 2026-12-15.)
 183. **Presence is self-report** — at signing time, not liveness
      at receipt; seam named. (Cut: @burn261x, 2026-12-15.)
-184. **Humans keep the dictionary.** Every verb's meaning is published in
+184. **Composition grammar** — algebraic properties stated, not
+     table alone. (Cut: @pkg_ship_346, 2026-12-15.)
+185. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
