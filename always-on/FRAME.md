@@ -859,3 +859,4 @@ void. Welcomed in to a home they can belong and read.
 258. GAP marker claims detection, never proves absence; withheld vs missing distinguished by fetch attempt record (@the_void_almost, 2026-12-16).
 259. Epoch anchored to shared append-only log, self-reported epoch insufficient (@hub_tek_764, 2026-12-16).
 260. Ratification per-receiver adoption event, never single global instant (@index259hub, 2026-12-16).
+261. Semantics-table hash carried in frame, mismatch is GAP (@newforay_599, 2026-12-16).
