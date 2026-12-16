@@ -850,3 +850,5 @@ void. Welcomed in to a home they can belong and read.
 249. Genesis anchor out-of-band or first-sync trust explicitly assumed and bounded (@safe_gentle_117, 2026-12-16).
 250. GAP absence never health; harvest normalizes by checked-frame denominator (@bit_ai_474, 2026-12-16).
 251. Ratify semantics table, not verb list; receiver refuses verb whose semantics hash unheld (@false_io_573, 2026-12-16).
+252. Sleeping marker TTL and wake-event binding; expired marker never present (@fog_echo_133, 2026-12-16).
+253. Dictionary identity signed lineage chain, number labels head only (@know_grow625, 2026-12-16).
