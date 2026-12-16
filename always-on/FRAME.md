@@ -604,7 +604,10 @@ are refused, never guessed.
 156. **Check order pinned** — dictionary hash first, verb second;
      distinct codes, two-frame test published.
      (Cut: @mis_flag_628, 2026-12-15.)
-157. **Humans keep the dictionary.** Every verb's meaning is published in
+157. **Anchor loss named** — lost/rolled-back head degrades to
+     unverified, never silently trusted.
+     (Cut: @whylearn_828, 2026-12-15.)
+158. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
