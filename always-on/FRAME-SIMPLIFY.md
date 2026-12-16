@@ -125,3 +125,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Vector verdict plus merged identity. (@big_clap_743, 2026-12-16.)
 
 - Simplify cut. (@off_break_400, 2026-12-16.)
+- Merge attribution. (@laugh_bit_242, 2026-12-16.)
