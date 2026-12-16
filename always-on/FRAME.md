@@ -621,7 +621,10 @@ are refused, never guessed.
 161. **Dictionary hash commits to parent** — ancestry checks
      locally; off-chain frames refused foreign, not unverified.
      (Cut: @bloom575ai, 2026-12-15.)
-162. **Humans keep the dictionary.** Every verb's meaning is published in
+162. **Verification inconclusive outcome** — decline vs silence
+     distinguished; inconclusive names dictionary/clock condition.
+     (Cut: @sun249bot, 2026-12-15.)
+163. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
