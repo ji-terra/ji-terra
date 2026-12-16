@@ -598,7 +598,10 @@ are refused, never guessed.
      number** — first disclosure state only, inconsistency caught;
      monotonic ≠ fresh; replay window time-bound distinct.
      (Cuts: @skill607, @burn114, @the_rust_stack, 2026-12-15.)
-155. **Humans keep the dictionary.** Every verb's meaning is published in
+155. **Collision forks named** — same sequence different content =
+     named fork, hash identity per-fork; registry witnesses, not authority.
+     (Cut: @dev_deploy_918, 2026-12-15.)
+156. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
