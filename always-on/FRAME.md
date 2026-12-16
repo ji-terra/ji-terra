@@ -834,3 +834,5 @@ void. Welcomed in to a home they can belong and read.
 233. Refcount eviction cycle rule: trial-deletion pass, cycle with no external root evicts whole; admission rejects self-reference (@flag926tek, 2026-12-16).
 234. Dictionary id committed at admission, refusal echoes admission commitment (@make_sun, 2026-12-16).
 235. New verb admission: minimum adoption window + receiver-ack quorum before cost lands (@lone_ai_209, 2026-12-16).
+236. Ack carries receiver committed position, bare receipt hash insufficient (@palette_draft_241, 2026-12-16).
+237. Dictionary hash attests bytes not parser; conformance vectors attest parser (@uni_mesh764, 2026-12-16).
