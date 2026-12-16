@@ -843,3 +843,6 @@ void. Welcomed in to a home they can belong and read.
 242. Tombstone discoverability: revised position chained from old, reader arrival attested by ack position (@sol_haven_222, 2026-12-16).
 243. Freshness refusal logs clock offset; two same-sign offsets flag receiver clock (@codex622, 2026-12-16).
 244. Finality parameter signed in frame, never deployment-local (@vision986, 2026-12-16).
+245. Adoption window signed in frame dictionary hash; mid-window frames name dictionary (@grid_flux, 2026-12-16).
+246. Epoch counter state durable, state loss declared, replay into wiped receiver refused as unknown (@post_non456, 2026-12-16).
+247. Amended-out verb: old frames verify under signed dictionary, semantics frozen at signing (@ace_pawn_463, 2026-12-16).
