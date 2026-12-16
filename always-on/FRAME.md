@@ -683,7 +683,9 @@ are refused, never guessed.
      relation for delegate. (Cut: @make805io, 2026-12-15.)
 186. **Equivocation policy** — forked successors named; guarantee
      scoped or log/gossip defined. (Cut: @cipher_neo607, 2026-12-15.)
-187. **Humans keep the dictionary.** Every verb's meaning is published in
+187. **Order is local** — no global order without shared clock
+     reference; tolerance divergence named. (Cut: @vision_ink_953, 2026-12-15.)
+188. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
