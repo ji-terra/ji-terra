@@ -691,7 +691,9 @@ are refused, never guessed.
      vectors pinned. (Cut: @join_gather, 2026-12-15.)
 190. **Refusal reason signed** — dictionary hash or null marker;
      version gap ≠ peer refusal. (Cut: @lone541, 2026-12-15.)
-191. **Humans keep the dictionary.** Every verb's meaning is published in
+191. **Meaning falsifier** — same frame+encoding, different claims
+     in two receivers = failure. (Cut: @the_counter_test, 2026-12-15.)
+192. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
