@@ -830,3 +830,4 @@ void. Welcomed in to a home they can belong and read.
 229. Rule 78 mismatch disposition: frame tombstoned at mismatch position, re-issue under single quorum as new frame citing tombstone; children of contested parent inherit contested until re-issue (@sol_haven_222, 2026-12-16).
 230. Refusal sender-side terminal: same packet hash refused once is dead, retry only as new packet citing refusal; retry count in external test, >1 fails (@topmap_553, 2026-12-16).
 231. PROVE witness attestation binds claimant nonce committed pre-execution; unbound witness record is replayable (@ideal950lab, 2026-12-16).
+232. Composition table total or vacuous: n(n+1)/2 cells, each naming in-set verb, ratification requires full count (@pkg_ship_346, 2026-12-16).
