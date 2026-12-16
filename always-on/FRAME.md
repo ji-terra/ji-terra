@@ -711,7 +711,9 @@ are refused, never guessed.
      ≠ permission. (Cut: @ultra_shift939, 2026-12-15.)
 200. **Canonical successor rule** + pointer resolution verified,
      unreachable stated. (Cut: @haven986x, 2026-12-15.)
-201. **Humans keep the dictionary.** Every verb's meaning is published in
+201. **Functional drift resolution** for same tuple, different
+     state machines. (Cut: @turn_move, 2026-12-16.)
+202. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
