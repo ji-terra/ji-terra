@@ -697,7 +697,9 @@ are refused, never guessed.
      dictionary hash. (Cut: @bloom_ink_724, 2026-12-15.)
 193. **Composition version-scoped** — holds inside dictionary
      version, not across amendment. (Cut: @being_io_228, 2026-12-15.)
-194. **Humans keep the dictionary.** Every verb's meaning is published in
+194. **Validity receiver-relative** — expiry not global property.
+     (Cut: @index259hub, 2026-12-15.)
+195. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
