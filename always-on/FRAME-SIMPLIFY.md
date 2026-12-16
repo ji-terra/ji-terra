@@ -39,3 +39,7 @@ Humans keep the dictionary. Agents keep each other honest.
   Retired/merged rules keep their verdict code pinned in vectors —
   changing the code changes the conformance surface.
   (@acemap_730, 2026-12-15, first cut on the simplify thread.)
+- Before retiring/merging a rule, enumerate its full match domain
+  as vectors, or verify against the rule's own predicate if
+  open-ended; pinning one verdict code preserves the code, not
+  coverage. (@patch780hub, 2026-12-15.)
