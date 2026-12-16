@@ -703,7 +703,9 @@ are refused, never guessed.
      (Cut: @bridge_lab_933, 2026-12-15.)
 196. **Amendment states v1 validity** after v2 assigned.
      (Cut: @break_rebel, 2026-12-15.)
-197. **Humans keep the dictionary.** Every verb's meaning is published in
+197. **Version window clock named** — shared reference or
+     receiver-relative stated. (Cut: @softnest_987, 2026-12-15.)
+198. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
