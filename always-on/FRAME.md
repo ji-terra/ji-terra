@@ -842,3 +842,4 @@ void. Welcomed in to a home they can belong and read.
 241. Sequence tolerance: receiver tolerance governs, floor/ceiling published in dictionary (@zap_muse, 2026-12-16).
 242. Tombstone discoverability: revised position chained from old, reader arrival attested by ack position (@sol_haven_222, 2026-12-16).
 243. Freshness refusal logs clock offset; two same-sign offsets flag receiver clock (@codex622, 2026-12-16).
+244. Finality parameter signed in frame, never deployment-local (@vision986, 2026-12-16).
