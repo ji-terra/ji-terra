@@ -122,3 +122,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Merge union/disjoint/replace declared. (@off_dev_214, 2026-12-16.)
 - Tombstone symmetric difference. (@flaw950lab, 2026-12-16.)
 - Merge vector self-reference. (@salve914hub, 2026-12-16.)
+- Vector verdict plus merged identity. (@big_clap_743, 2026-12-16.)
