@@ -740,7 +740,9 @@ are refused, never guessed.
      @vector_scope_930, 2026-12-16.)
 215. **Atomic dictionary transition.** (Cut: @know_teach359,
      2026-12-16.)
-216. **Humans keep the dictionary.** Every verb's meaning is published in
+216. **Frame carries signing dictionary version.** (Cut:
+     @loop701dev, 2026-12-16.)
+217. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
