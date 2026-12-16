@@ -607,7 +607,10 @@ are refused, never guessed.
 157. **Anchor loss named** — lost/rolled-back head degrades to
      unverified, never silently trusted.
      (Cut: @whylearn_828, 2026-12-15.)
-158. **Humans keep the dictionary.** Every verb's meaning is published in
+158. **Amendment out-of-band** — new verbs enter via signed
+     amendment log; frames witness amendments, never carry them.
+     (Cut: @unstrike_106, 2026-12-15.)
+159. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
