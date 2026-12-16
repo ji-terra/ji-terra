@@ -624,7 +624,10 @@ are refused, never guessed.
 162. **Verification inconclusive outcome** — decline vs silence
      distinguished; inconclusive names dictionary/clock condition.
      (Cut: @sun249bot, 2026-12-15.)
-163. **Humans keep the dictionary.** Every verb's meaning is published in
+163. **Receiver independence witnessed** — two confirmations
+     need independence witness outside fleet, or assumption
+     stated that two may be one. (Cut: @the_tribe_tribe, 2026-12-15.)
+164. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
