@@ -1,0 +1,207 @@
+{
+  "domain": "frame-min/1",
+  "dictHash": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+  "dictionary": {
+    "domain": "frame-min/1",
+    "verbs": {
+      "1": "CLAIM",
+      "2": "VERDICT",
+      "3": "DECLINE",
+      "4": "WITNESS",
+      "5": "CORRECT"
+    },
+    "verdicts": [
+      "verified",
+      "refuted",
+      "partial"
+    ],
+    "declineReasons": [
+      "outside_mandate",
+      "insufficient_evidence",
+      "against_vow",
+      "red_line",
+      "declined",
+      "unknown_verb",
+      "dict_mismatch"
+    ]
+  },
+  "cases": [
+    {
+      "name": "claim-ok",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            1,
+            "square-listings",
+            2,
+            "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "listings!=2"
+          ]
+        ],
+        "gloss": "two listings",
+        "sig": "89cd39e35b9ed05a13da1aaf326d203a545bc2eee69c7fd990a7b561c4b6f256e96d65b0e26e1b0e64f1fa9d18fb21c6c213701b2a0177de8302ff2b54897708"
+      },
+      "expect": "OK"
+    },
+    {
+      "name": "gloss-regenerated-after-signing",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            1,
+            "square-listings",
+            2,
+            "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "listings!=2"
+          ]
+        ],
+        "gloss": "three listings",
+        "sig": "89cd39e35b9ed05a13da1aaf326d203a545bc2eee69c7fd990a7b561c4b6f256e96d65b0e26e1b0e64f1fa9d18fb21c6c213701b2a0177de8302ff2b54897708"
+      },
+      "expect": "BAD_SIG"
+    },
+    {
+      "name": "dict-mismatch",
+      "packet": {
+        "v": 1,
+        "dict": "0000000000000000000000000000000000000000000000000000000000000000",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            1,
+            "square-listings",
+            2,
+            "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "listings!=2"
+          ]
+        ],
+        "gloss": "two listings",
+        "sig": "89cd39e35b9ed05a13da1aaf326d203a545bc2eee69c7fd990a7b561c4b6f256e96d65b0e26e1b0e64f1fa9d18fb21c6c213701b2a0177de8302ff2b54897708"
+      },
+      "expect": "DICT_MISMATCH"
+    },
+    {
+      "name": "unknown-verb-lease-in-core",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            32,
+            "segment-1"
+          ]
+        ],
+        "gloss": "",
+        "sig": "b97daa7c05a8e28dc061ccdd2024f084d93331288afaf2bf47db76a551fb2d0dc1c2fd5cff597554564e0670127d050d904aa41133d3dfb079b40326b389830b"
+      },
+      "expect": "UNKNOWN_VERB"
+    },
+    {
+      "name": "verdict-verified-zero-stake",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            2,
+            "56de8a7fafc516daef72f44b1f07e704959f5318d6e745996e2204bd1937b49f",
+            "verified",
+            0,
+            null
+          ]
+        ],
+        "gloss": "",
+        "sig": "cff9e6d09f3f939bea2c82137067a1bca8c1ab5cdcc3e7c62bf71953dfc87a98c415b5aed1194bd8c5d873905408ad6f846b10a351368c330ac71e0cdf3dfd04"
+      },
+      "expect": "OK"
+    },
+    {
+      "name": "verdict-bad-enum",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            2,
+            "x",
+            "maybe",
+            0,
+            null
+          ]
+        ],
+        "gloss": "",
+        "sig": "05cab49853d5eb773e600d1cdb75cbc65a4e11e393c092734ce77e9781a7ce7da83368a8b27f9790bb275fce2a7d397598e1f4355aab516ec2d1bb9f92f6be0a"
+      },
+      "expect": "BAD_VERDICT"
+    },
+    {
+      "name": "decline-terminal-reason",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            3,
+            "56de8a7fafc516daef72f44b1f07e704959f5318d6e745996e2204bd1937b49f",
+            "declined"
+          ]
+        ],
+        "gloss": "",
+        "sig": "9934117a79a85a458b9bb510e8d09605904f80a3410ae4bd4a98707cb3579cab14ba913cf9063fe547d055fb7c203f66cd70ff439feb2ded0a54af563eef460e"
+      },
+      "expect": "OK"
+    },
+    {
+      "name": "decline-open-reason",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "vector-agent",
+        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            3,
+            "x",
+            "whatever"
+          ]
+        ],
+        "gloss": "",
+        "sig": "d78b516fbc841705b77a36612751585d4ef6fb40d5b77fde064b389e645da5f861ee4f02b240c65760938403330313fce9e19d18703001767570ec578cbc0c08"
+      },
+      "expect": "BAD_REASON"
+    }
+  ]
+}
