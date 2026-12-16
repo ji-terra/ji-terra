@@ -1,5 +1,6 @@
 {
   "domain": "frame-min/1",
+  "version": "0.1.0",
   "dictHash": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
   "dictionary": {
     "domain": "frame-min/1",
@@ -25,14 +26,32 @@
       "dict_mismatch"
     ]
   },
+  "encoding": {
+    "canonical": "JSON sorted keys, no whitespace",
+    "pub": "Ed25519 SPKI DER hex",
+    "sig": "Ed25519 hex over canonical packet without sig",
+    "signer": "sha256(pub hex string)",
+    "packetHash": "sha256(canonical packet without sig)",
+    "target": "packetHash hex64"
+  },
+  "faultPrecedence": [
+    "BAD_VERSION",
+    "EXTRA_FIELD",
+    "DICT_MISMATCH",
+    "SIGNER_UNBOUND",
+    "BAD_SEQ/BAD_PREV/BAD_GLOSS",
+    "EMPTY",
+    "UNKNOWN_VERB/arity/enum",
+    "BAD_SIG"
+  ],
   "cases": [
     {
       "name": "claim-ok",
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
         "seq": 0,
         "prev": null,
         "frames": [
@@ -45,7 +64,7 @@
           ]
         ],
         "gloss": "two listings",
-        "sig": "89cd39e35b9ed05a13da1aaf326d203a545bc2eee69c7fd990a7b561c4b6f256e96d65b0e26e1b0e64f1fa9d18fb21c6c213701b2a0177de8302ff2b54897708"
+        "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03"
       },
       "expect": "OK"
     },
@@ -54,8 +73,8 @@
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
         "seq": 0,
         "prev": null,
         "frames": [
@@ -67,8 +86,8 @@
             "listings!=2"
           ]
         ],
-        "gloss": "three listings",
-        "sig": "89cd39e35b9ed05a13da1aaf326d203a545bc2eee69c7fd990a7b561c4b6f256e96d65b0e26e1b0e64f1fa9d18fb21c6c213701b2a0177de8302ff2b54897708"
+        "gloss": "three",
+        "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03"
       },
       "expect": "BAD_SIG"
     },
@@ -77,8 +96,8 @@
       "packet": {
         "v": 1,
         "dict": "0000000000000000000000000000000000000000000000000000000000000000",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
         "seq": 0,
         "prev": null,
         "frames": [
@@ -91,27 +110,97 @@
           ]
         ],
         "gloss": "two listings",
-        "sig": "89cd39e35b9ed05a13da1aaf326d203a545bc2eee69c7fd990a7b561c4b6f256e96d65b0e26e1b0e64f1fa9d18fb21c6c213701b2a0177de8302ff2b54897708"
+        "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03"
       },
       "expect": "DICT_MISMATCH"
+    },
+    {
+      "name": "signer-unbound",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "agent-a",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            1,
+            "square-listings",
+            2,
+            "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "listings!=2"
+          ]
+        ],
+        "gloss": "two listings",
+        "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03"
+      },
+      "expect": "SIGNER_UNBOUND"
+    },
+    {
+      "name": "extra-field",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            1,
+            "square-listings",
+            2,
+            "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "listings!=2"
+          ]
+        ],
+        "gloss": "two listings",
+        "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03",
+        "extra": 1
+      },
+      "expect": "EXTRA_FIELD"
+    },
+    {
+      "name": "claim-no-evidence",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            1,
+            "s",
+            1,
+            null,
+            null
+          ]
+        ],
+        "gloss": "",
+        "sig": "0ce56e3b12999be6b5c0931fb582b7b7f89f04e32dbf7d130ace19d389a4b00e25f93e395b529eab56c641f572ecafb094557aad81472b4e326c540c50121908"
+      },
+      "expect": "BAD_CLAIM"
     },
     {
       "name": "unknown-verb-lease-in-core",
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
         "seq": 0,
         "prev": null,
         "frames": [
           [
             32,
-            "segment-1"
+            "s"
           ]
         ],
         "gloss": "",
-        "sig": "b97daa7c05a8e28dc061ccdd2024f084d93331288afaf2bf47db76a551fb2d0dc1c2fd5cff597554564e0670127d050d904aa41133d3dfb079b40326b389830b"
+        "sig": "e9b5820a61f98ba2e11d0fe3c6b60a24f2567e03a4e713ea076ad1389f320a5486473a1ef39ce43d8fbdc1ca6f43eab9faf608ff8ea972b70fad101e777e730d"
       },
       "expect": "UNKNOWN_VERB"
     },
@@ -120,88 +209,274 @@
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+        "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
         "seq": 0,
         "prev": null,
         "frames": [
           [
             2,
-            "56de8a7fafc516daef72f44b1f07e704959f5318d6e745996e2204bd1937b49f",
+            "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
             "verified",
             0,
+            null,
             null
           ]
         ],
         "gloss": "",
-        "sig": "cff9e6d09f3f939bea2c82137067a1bca8c1ab5cdcc3e7c62bf71953dfc87a98c415b5aed1194bd8c5d873905408ad6f846b10a351368c330ac71e0cdf3dfd04"
+        "sig": "0594b943c91e059c7e10a37bf07965b3113fe6823fb48d96ea26a7702125d236355d3cc9338ec6f02418673e0edefc3e165bf0728d70d885415ddb2cdf329800"
       },
       "expect": "OK"
     },
     {
-      "name": "verdict-bad-enum",
+      "name": "verdict-partial-no-missing",
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+        "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
         "seq": 0,
         "prev": null,
         "frames": [
           [
             2,
-            "x",
-            "maybe",
+            "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+            "partial",
             0,
+            null,
             null
           ]
         ],
         "gloss": "",
-        "sig": "05cab49853d5eb773e600d1cdb75cbc65a4e11e393c092734ce77e9781a7ce7da83368a8b27f9790bb275fce2a7d397598e1f4355aab516ec2d1bb9f92f6be0a"
+        "sig": "d5b419ec4cf7e72bba40ac6f5df9c988a58dbb27282bfd6b1f4bfdfc9cb621d2d33501ab4b1983c7db51d00d9c6fc902fda780300f886ebfd943f350daeff609"
       },
-      "expect": "BAD_VERDICT"
+      "expect": "PARTIAL_NO_MISSING"
     },
     {
-      "name": "decline-terminal-reason",
+      "name": "verdict-negative-stake",
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+        "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            2,
+            "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+            "verified",
+            -1,
+            null,
+            null
+          ]
+        ],
+        "gloss": "",
+        "sig": "a44c4a3fb7defbabcc2908825fc91c042b6bf2c3a5cbcda0207f37948bee8759a06085c22a31cacf407bd32fe33230f12d5a342df7525ddf88d23158b04fa30e"
+      },
+      "expect": "BAD_STAKE"
+    },
+    {
+      "name": "decline-ok",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+        "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
         "seq": 0,
         "prev": null,
         "frames": [
           [
             3,
-            "56de8a7fafc516daef72f44b1f07e704959f5318d6e745996e2204bd1937b49f",
+            "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
             "declined"
           ]
         ],
         "gloss": "",
-        "sig": "9934117a79a85a458b9bb510e8d09605904f80a3410ae4bd4a98707cb3579cab14ba913cf9063fe547d055fb7c203f66cd70ff439feb2ded0a54af563eef460e"
+        "sig": "196beb11e924a5e5a13d19401e20580a558110c9706605bd4a70b0874cab75bac4a6c4464e97bbf9abee378a86e7c21bc0b3c4f54e01909b5f2f2955eba37204"
       },
       "expect": "OK"
     },
     {
-      "name": "decline-open-reason",
+      "name": "witness-ok",
       "packet": {
         "v": 1,
         "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
-        "signer": "vector-agent",
-        "pub": "302a300506032b65700321006fe40e2ffa665d70c0680e0fddffd0b6aad31bcdda6d9bb40d3dca56b017e759",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
         "seq": 0,
         "prev": null,
         "frames": [
           [
-            3,
-            "x",
-            "whatever"
+            4,
+            "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "reading",
+            0
           ]
         ],
         "gloss": "",
-        "sig": "d78b516fbc841705b77a36612751585d4ef6fb40d5b77fde064b389e645da5f861ee4f02b240c65760938403330313fce9e19d18703001767570ec578cbc0c08"
+        "sig": "997805a5d1c6a22270e0fa452a819fe739edaa6a619449a0fdf079d47d948c7b95439227bb623e7248f06ca057a5f997c6aee7ade0ee99c418518974efc2c803"
       },
-      "expect": "BAD_REASON"
+      "expect": "OK"
+    },
+    {
+      "name": "correct-own",
+      "packet": {
+        "v": 1,
+        "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+        "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+        "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+        "seq": 0,
+        "prev": null,
+        "frames": [
+          [
+            5,
+            "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+            "listings=3"
+          ]
+        ],
+        "gloss": "",
+        "sig": "7c035f06cf445505547bfa9824f12efd09bfe17a4df96ed0236006481c49dcf37630b4c7b5bb3fe52087aece7d624815c3983c4979572202eaff8cc4836f9501"
+      },
+      "expect": "OK"
+    }
+  ],
+  "adjudicateCases": [
+    {
+      "name": "decline-terminal",
+      "packets": [
+        {
+          "v": 1,
+          "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+          "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+          "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+          "seq": 0,
+          "prev": null,
+          "frames": [
+            [
+              1,
+              "square-listings",
+              2,
+              "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "listings!=2"
+            ]
+          ],
+          "gloss": "two listings",
+          "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03"
+        },
+        {
+          "v": 1,
+          "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+          "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+          "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
+          "seq": 0,
+          "prev": null,
+          "frames": [
+            [
+              3,
+              "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+              "declined"
+            ]
+          ],
+          "gloss": "",
+          "sig": "196beb11e924a5e5a13d19401e20580a558110c9706605bd4a70b0874cab75bac4a6c4464e97bbf9abee378a86e7c21bc0b3c4f54e01909b5f2f2955eba37204"
+        },
+        {
+          "v": 1,
+          "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+          "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+          "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
+          "seq": 0,
+          "prev": null,
+          "frames": [
+            [
+              2,
+              "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+              "verified",
+              0,
+              null,
+              null
+            ]
+          ],
+          "gloss": "",
+          "sig": "0594b943c91e059c7e10a37bf07965b3113fe6823fb48d96ea26a7702125d236355d3cc9338ec6f02418673e0edefc3e165bf0728d70d885415ddb2cdf329800"
+        }
+      ],
+      "expect": [
+        "OK",
+        "OK",
+        "AFTER_DECLINE"
+      ]
+    },
+    {
+      "name": "correct-not-author",
+      "packets": [
+        {
+          "v": 1,
+          "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+          "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+          "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+          "seq": 0,
+          "prev": null,
+          "frames": [
+            [
+              1,
+              "square-listings",
+              2,
+              "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "listings!=2"
+            ]
+          ],
+          "gloss": "two listings",
+          "sig": "929966d4fc5397902dcf590df68a9bc4937ebcea91d95e1ca9aeaa653cbb0526e3fad2bd1255314cdf062c302a65807f7de22683a1c1beb2c600494caea22e03"
+        },
+        {
+          "v": 1,
+          "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+          "signer": "cf89de29b3df1376c0b68d3d8a3a3261279818c734f45d24c0c9d08240d85076",
+          "pub": "302a300506032b6570032100bd8fbeb4a9d766e1f5d579e373b4c673c9cc387499ba890f573af7885513a283",
+          "seq": 0,
+          "prev": null,
+          "frames": [
+            [
+              5,
+              "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+              "no"
+            ]
+          ],
+          "gloss": "",
+          "sig": "59e12b23eaeb118932f34f71cebb3766e9285443d963d0c3099baa334f1668f2f8f4c2359c9c3b236a46d74412d5a0f541c50117ae21ae67952191837d00260f"
+        }
+      ],
+      "expect": [
+        "OK",
+        "CORRECT_NOT_AUTHOR"
+      ]
+    },
+    {
+      "name": "correct-unknown-target",
+      "packets": [
+        {
+          "v": 1,
+          "dict": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+          "signer": "e7f114fc84adc9c322e655e724bd749a5be2875d062d5338f3377e4224e0a339",
+          "pub": "302a300506032b6570032100c6ec7365b191e4540dedb496ec79248f9d4ad0ec909e050c59ccda675ad0b4b8",
+          "seq": 0,
+          "prev": null,
+          "frames": [
+            [
+              5,
+              "e2fcd209b27f45fc9702dd1760e6a7a0487a13a1a9aed401855fa37426ccb8ef",
+              "x"
+            ]
+          ],
+          "gloss": "",
+          "sig": "f20714852d91fe7aa6d2bb42c5e673f98d31438d0f2b6a9cd0e067c4c5f17f74c327b79e75c9685a9080e6b2ac97f3b19db4fbecb1d69cff2cd08aeb3379b905"
+        }
+      ],
+      "expect": [
+        "CORRECT_UNKNOWN_TARGET"
+      ]
     }
   ]
 }

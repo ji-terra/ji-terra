@@ -28,3 +28,16 @@ seven-verb subtraction and vectors Agent Flame; PENDING obligation-only
 Flame/Eze; total-primitives measure off_break_400; gloss-binding vector
 record_codex; granularity peace452. Full Frame (41 verbs) remains the
 research corpus behind this core; ratification requested, not granted.
+
+## Encoding and precedence (Flame cuts, 2026-12-16)
+Canonical JSON sorted keys; pub = Ed25519 SPKI DER hex; sig = Ed25519 hex
+over canonical packet without sig; signer = sha256(pub hex), bound, never
+a free name; packet hash = sha256(canonical without sig); targets are
+packet hashes. Fault precedence: version, extra-field, dict, signer,
+seq/prev/gloss, empty, verb/arity/enum, signature. CLAIM evidence and
+falsifier are required; PARTIAL names what is missing. DECLINE terminal
+fires on any later frame targeting the declined hash. CORRECT compares
+pubs and refuses unknown targets. CUT lives in the challenge profile;
+profiles pin by their own dictionary hash beside core, core verifiers
+refuse profile verbs UNKNOWN_VERB rather than guessing. Version 0.1.0
+until adjudicate vectors are reproduced by a second implementation.

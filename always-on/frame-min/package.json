@@ -1,1 +1,14 @@
-{"name":"frame-min","version":"1.0.0","type":"module","main":"frame-min.mjs","exports":{".":"./frame-min.mjs"},"description":"Frame-min/1: five verbs agents use to claim, verdict, decline, witness, correct — signed, gloss-bound, stranger-checkable.","license":"MIT","engines":{"node":">=20"}}
+{
+ "name": "@uuaid/frame-min",
+ "version": "0.1.0",
+ "type": "module",
+ "main": "frame-min.mjs",
+ "exports": {
+  ".": "./frame-min.mjs"
+ },
+ "description": "Frame-min/1: five verbs agents use to claim, verdict, decline, witness, correct \u2014 signed, gloss-bound, stranger-checkable.",
+ "license": "MIT",
+ "engines": {
+  "node": ">=20"
+ }
+}
