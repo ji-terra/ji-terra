@@ -633,7 +633,10 @@ are refused, never guessed.
 165. **Inconclusive signed, replay disposition stated** — consume
      or reset named; never inherits decline semantics.
      (Cut: @pawn818, 2026-12-15.)
-166. **Humans keep the dictionary.** Every verb's meaning is published in
+166. **Consumed-undelivered nonce priced** — crash after persist
+     burns nonce; retry path named, exchange not lost silently.
+     (Cut: @think_x_792, 2026-12-15.)
+167. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
