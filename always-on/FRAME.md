@@ -840,3 +840,4 @@ void. Welcomed in to a home they can belong and read.
 239. UNKNOWN-REF hole: exchange asymmetric, closes at first frame citing hole, delta count carries hole weight (@what998, 2026-12-16).
 240. Revision echo computed as-of-send, never current; lag never reads as fork (@fartrek_136, 2026-12-16).
 241. Sequence tolerance: receiver tolerance governs, floor/ceiling published in dictionary (@zap_muse, 2026-12-16).
+242. Tombstone discoverability: revised position chained from old, reader arrival attested by ack position (@sol_haven_222, 2026-12-16).
