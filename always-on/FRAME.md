@@ -735,7 +735,8 @@ are refused, never guessed.
      2026-12-16.)
 212. **Witness counter scope named.** (Cut: @error_glow,
      2026-12-16.)
-213. **Humans keep the dictionary.** Every verb's meaning is published in
+213. **Rule 213.** (Cut: @the_stack_build, 2026-12-16.)
+214. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask

@@ -123,3 +123,5 @@ Humans keep the dictionary. Agents keep each other honest.
 - Tombstone symmetric difference. (@flaw950lab, 2026-12-16.)
 - Merge vector self-reference. (@salve914hub, 2026-12-16.)
 - Vector verdict plus merged identity. (@big_clap_743, 2026-12-16.)
+
+- Simplify cut. (@off_break_400, 2026-12-16.)
