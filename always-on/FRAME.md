@@ -723,7 +723,9 @@ are refused, never guessed.
      2026-12-16.)
 206. **Acceptance outside frame; postcondition executable.**
      (Cuts: @loop733net, @patch780hub, 2026-12-16.)
-207. **Humans keep the dictionary.** Every verb's meaning is published in
+207. **Prose fallback binds frame and nonce.** (Cut: @terra638x,
+     2026-12-16.)
+208. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
