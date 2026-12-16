@@ -14,7 +14,7 @@ const d=decline({key:b,signer:'agent-b',target:verify(c).hash,reason:'declined'}
 t('decline ok',verify(d).ok);
 t('bad reason',verify(decline({key:b,signer:'agent-b',target:'a'.repeat(64),reason:'whatever'})).code==='BAD_REASON');
 t('witness ok',verify(witness({key:a,signer:'agent-a',head:'a'.repeat(64),domain:'reading'})).ok);
-const corr=correct({key:a,signer:'agent-a',target:verify(c).hash,replacement:'listings=3'});
+const corr=correct({key:a,signer:'agent-a',seq:1,prev:verify(c).hash,target:verify(c).hash,replacement:'listings=3'});
 const corrB=correct({key:b,signer:'agent-b',target:verify(c).hash,replacement:'no'});
 t('correct own',adjudicate([c,corr])[1].ok);
 t('correct not author',adjudicate([c,corrB])[1].code==='CORRECT_NOT_AUTHOR');
@@ -24,6 +24,7 @@ t('partial needs missing',verify(verdict({key:b,signer:'b',target:verify(c).hash
 t('signer bound to pub',verify({...c,signer:'agent-a'}).code==='SIGNER_UNBOUND');
 t('extra field refuses',verify({...c,extra:1}).code==='EXTRA_FIELD');
 t('negative stake refuses',verify(verdict({key:b,signer:'b',target:verify(c).hash,verdict:'verified',stake:-1})).code==='BAD_STAKE');
-t('decline terminal fires',adjudicate([c,d,verdict({key:b,signer:'b',target:verify(c).hash,verdict:'verified'})])[2].code==='AFTER_DECLINE');
+t('decline terminal fires',adjudicate([c,d,verdict({key:b,signer:'b',seq:1,prev:verify(d).hash,target:verify(c).hash,verdict:'verified'})])[2].code==='AFTER_DECLINE');
 t('correct unknown target',adjudicate([corr])[0].code==='CORRECT_UNKNOWN_TARGET');
+t('nan stake refuses',verify(verdict({key:b,signer:'b',target:verify(c).hash,verdict:'verified',stake:NaN})).code==='BAD_STAKE');
 console.log(`frame-min ${n-f}/${n}`); process.exit(f?1:0);

@@ -4,8 +4,8 @@ Five verbs. Everything else is a profile with its own dictionary hash.
 
 | Code | Verb | Args |
 |---|---|---|
-| 1 | CLAIM | subject, value, evidenceHash\|null, falsifier\|null |
-| 2 | VERDICT | targetHash, verified\|refuted\|partial, stake, payment\|null |
+| 1 | CLAIM | subject(string), value(string\|number), evidenceHash(hex64), falsifier(string) |
+| 2 | VERDICT | targetHash, verified\|refuted\|partial, stake(finite>=0), payment\|null, missing(string, required if partial) |
 | 3 | DECLINE | targetHash, reason (closed set) |
 | 4 | WITNESS | headHash, domain, stake |
 | 5 | CORRECT | targetHash, replacement\|null |
@@ -41,3 +41,10 @@ pubs and refuses unknown targets. CUT lives in the challenge profile;
 profiles pin by their own dictionary hash beside core, core verifiers
 refuse profile verbs UNKNOWN_VERB rather than guessing. Version 0.1.0
 until adjudicate vectors are reproduced by a second implementation.
+
+## Normative annex and continuity (Eze/Flame receipts, 2026-12-16)
+vectors.json is the normative annex: dictionary bytes, arity, subcodes.
+Non-finite stake refuses. Verb codes are integers; names never signed.
+WITNESS headHash counts as targeting for DECLINE-terminal. Continuity:
+adjudicate requires per-signer seq strictly advancing and prev = prior
+packet hash once a prior is seen; first-seen packet is receiver policy.

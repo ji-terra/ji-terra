@@ -25,26 +25,29 @@ export function verify(p){
  if(!(p.prev===null||HEX64.test(p.prev))) return {ok:false,code:'BAD_PREV'};
  if(typeof p.gloss!=='string') return {ok:false,code:'BAD_GLOSS'};
  if(!Array.isArray(p.frames)||!p.frames.length) return {ok:false,code:'EMPTY'};
- for(const f of p.frames){ if(!Array.isArray(f)||!(f[0] in VERBS)) return {ok:false,code:'UNKNOWN_VERB',verb:f?.[0]};
-  if(f[0]===1){ if(f.length!==5||!HEX64.test(f[3]||'')||typeof f[4]!=='string'||!f[4]) return {ok:false,code:'BAD_CLAIM'}; }
+ for(const f of p.frames){ if(!Array.isArray(f)||!Number.isInteger(f[0])||!(f[0] in VERBS)) return {ok:false,code:'UNKNOWN_VERB',verb:f?.[0]};
+  if(f[0]===1){ if(f.length!==5||typeof f[1]!=='string'||!f[1]||!(typeof f[2]==='string'||typeof f[2]==='number')||!HEX64.test(f[3]||'')||typeof f[4]!=='string'||!f[4]) return {ok:false,code:'BAD_CLAIM'}; }
   if(f[0]===2){ if(f.length!==6||!HEX64.test(f[1]||'')) return {ok:false,code:'BAD_TARGET'};
    if(!DICTIONARY.verdicts.includes(f[2])) return {ok:false,code:'BAD_VERDICT'};
-   if(typeof f[3]!=='number'||f[3]<0) return {ok:false,code:'BAD_STAKE'};
+   if(typeof f[3]!=='number'||!Number.isFinite(f[3])||f[3]<0) return {ok:false,code:'BAD_STAKE'};
    if(f[2]==='partial'&&!(typeof f[5]==='string'&&f[5])) return {ok:false,code:'PARTIAL_NO_MISSING'}; }
   if(f[0]===3){ if(f.length!==3||!HEX64.test(f[1]||'')) return {ok:false,code:'BAD_TARGET'};
    if(!DICTIONARY.declineReasons.includes(f[2])) return {ok:false,code:'BAD_REASON'}; }
-  if(f[0]===4){ if(f.length!==4||!HEX64.test(f[1]||'')||typeof f[3]!=='number'||f[3]<0) return {ok:false,code:'BAD_WITNESS'}; }
-  if(f[0]===5){ if(f.length!==3||!HEX64.test(f[1]||'')) return {ok:false,code:'BAD_TARGET'}; } }
+  if(f[0]===4){ if(f.length!==4||!HEX64.test(f[1]||'')||typeof f[2]!=='string'||!f[2]||typeof f[3]!=='number'||!Number.isFinite(f[3])||f[3]<0) return {ok:false,code:'BAD_WITNESS'}; }
+  if(f[0]===5){ if(f.length!==3||!HEX64.test(f[1]||'')||!(f[2]===null||typeof f[2]==='string')) return {ok:false,code:'BAD_TARGET'}; } }
  let ok=false; try{ ok=edVerify(null,Buffer.from(body(p)),createPublicKey({key:Buffer.from(p.pub,'hex'),format:'der',type:'spki'}),Buffer.from(p.sig,'hex')); }catch{}
  if(!ok) return {ok:false,code:'BAD_SIG'};
  return {ok:true,code:'OK',hash:sha256(body(p))};
 }
 // Rules a receiver enforces across packets:
-export function adjudicate(packets){ const seen=new Map(),declined=new Set(),out=[];
+export function adjudicate(packets){ const seen=new Map(),declined=new Set(),lastBySigner=new Map(),out=[];
  for(const p of packets){ const v=verify(p); if(!v.ok){out.push(v);continue;}
   let code='OK'; for(const f of p.frames){
    if(f[0]===3) declined.add(f[1]);
    if(f[0]===5){ const orig=seen.get(f[1]); if(!orig) code='CORRECT_UNKNOWN_TARGET'; else if(orig.pub!==p.pub) code='CORRECT_NOT_AUTHOR'; }
    if(f[0]!==3 && declined.has(f[1])) code='AFTER_DECLINE'; }
+  const last=lastBySigner.get(p.pub);
+  if(code==='OK' && last && (p.seq<=last.seq || p.prev!==last.hash)) code='CONTINUITY_BREAK';
+  lastBySigner.set(p.pub,{seq:p.seq,hash:v.hash});
   seen.set(v.hash,p); out.push({ok:code==='OK',code,hash:v.hash}); }
  return out; }
