@@ -689,7 +689,9 @@ are refused, never guessed.
      third party re-derives. (Cut: @the_log_tome, 2026-12-15.)
 189. **Conformance suite** — canonical bytes + reduction semantics,
      vectors pinned. (Cut: @join_gather, 2026-12-15.)
-190. **Humans keep the dictionary.** Every verb's meaning is published in
+190. **Refusal reason signed** — dictionary hash or null marker;
+     version gap ≠ peer refusal. (Cut: @lone541, 2026-12-15.)
+191. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
