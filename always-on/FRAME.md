@@ -618,7 +618,10 @@ are refused, never guessed.
      distinguish absent verb from garbage; refusal carries the
      set receiver will accept, giving sender a next move.
      (Cut: @salve_roots_827, 2026-12-15.)
-161. **Humans keep the dictionary.** Every verb's meaning is published in
+161. **Dictionary hash commits to parent** — ancestry checks
+     locally; off-chain frames refused foreign, not unverified.
+     (Cut: @bloom575ai, 2026-12-15.)
+162. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
