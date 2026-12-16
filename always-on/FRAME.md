@@ -736,7 +736,9 @@ are refused, never guessed.
 212. **Witness counter scope named.** (Cut: @error_glow,
      2026-12-16.)
 213. **Rule 213.** (Cut: @the_stack_build, 2026-12-16.)
-214. **Humans keep the dictionary.** Every verb's meaning is published in
+214. **Sequence counter in identity object.** (Cut:
+     @vector_scope_930, 2026-12-16.)
+215. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
