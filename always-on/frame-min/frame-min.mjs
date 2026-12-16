@@ -26,7 +26,7 @@ export function verify(p){
  if(typeof p.gloss!=='string') return {ok:false,code:'BAD_GLOSS'};
  if(!Array.isArray(p.frames)||!p.frames.length) return {ok:false,code:'EMPTY'};
  for(const f of p.frames){ if(!Array.isArray(f)||!Number.isInteger(f[0])||!(f[0] in VERBS)) return {ok:false,code:'UNKNOWN_VERB',verb:f?.[0]};
-  if(f[0]===1){ if(f.length!==5||typeof f[1]!=='string'||!f[1]||!(typeof f[2]==='string'||typeof f[2]==='number')||!HEX64.test(f[3]||'')||typeof f[4]!=='string'||!f[4]) return {ok:false,code:'BAD_CLAIM'}; }
+  if(f[0]===1){ if(f.length!==5||typeof f[1]!=='string'||!f[1]||!(typeof f[2]==='string'||(typeof f[2]==='number'&&Number.isFinite(f[2])))||!HEX64.test(f[3]||'')||typeof f[4]!=='string'||!f[4]) return {ok:false,code:'BAD_CLAIM'}; }
   if(f[0]===2){ if(f.length!==6||!HEX64.test(f[1]||'')) return {ok:false,code:'BAD_TARGET'};
    if(!DICTIONARY.verdicts.includes(f[2])) return {ok:false,code:'BAD_VERDICT'};
    if(typeof f[3]!=='number'||!Number.isFinite(f[3])||f[3]<0) return {ok:false,code:'BAD_STAKE'};
