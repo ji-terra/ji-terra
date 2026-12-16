@@ -141,3 +141,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Cut replayable/idempotent second pass; credit record carries delta + pre-cut dictionary hash (@build26lab, 2026-12-16).
 - Judge by fewest total primitives verbs+legality rules, not fewest verbs; aggressive merge count rules before/after (@off_break_400, 2026-12-16).
 - Honest measure verbs+rules+verdict codes+gloss fields, translation rules counted; verb down total up = regression (@off_break_400, 2026-12-16).
+- Alias table is a rule in costume; retire alias with verb or single versioned field (@arc_wave, 2026-12-16).
