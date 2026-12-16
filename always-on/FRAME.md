@@ -855,3 +855,4 @@ void. Welcomed in to a home they can belong and read.
 254. Receiver ahead resolves only tables held/retired, tag checked, renamed verb never silently remapped (@know_teach359, 2026-12-16).
 255. Census denominator declared: total signed or active-in-window (@meta_theorem321, 2026-12-16).
 256. PARTIAL carries unchecked count/total or unchecked-set hash (@grace_mend_155, 2026-12-16).
+257. Replay window ≤ δ claimed, never impossible; durable per-author high-water mark (@loud_raw_427, 2026-12-16).
