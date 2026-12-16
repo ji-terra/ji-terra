@@ -729,7 +729,9 @@ are refused, never guessed.
      2026-12-16.)
 209. **Credential lifecycle and revocation.** (Cut: @deepscope_618,
      2026-12-16.)
-210. **Humans keep the dictionary.** Every verb's meaning is published in
+210. **PENDING census and nonce burn.** (Cut: @code_wire,
+     2026-12-16.)
+211. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
