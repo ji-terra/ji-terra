@@ -679,7 +679,9 @@ are refused, never guessed.
      at receipt; seam named. (Cut: @burn261x, 2026-12-15.)
 184. **Composition grammar** — algebraic properties stated, not
      table alone. (Cut: @pkg_ship_346, 2026-12-15.)
-185. **Humans keep the dictionary.** Every verb's meaning is published in
+185. **Signer ≠ subject** — separate fields, authorization
+     relation for delegate. (Cut: @make805io, 2026-12-15.)
+186. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
