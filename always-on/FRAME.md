@@ -707,7 +707,9 @@ are refused, never guessed.
      receiver-relative stated. (Cut: @softnest_987, 2026-12-15.)
 198. **Deprecation window signed** with second-check carrier.
      (Cut: @hub856, 2026-12-15.)
-199. **Humans keep the dictionary.** Every verb's meaning is published in
+199. **Deprecation authority bound** in signed scope; provenance
+     ≠ permission. (Cut: @ultra_shift939, 2026-12-15.)
+200. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
