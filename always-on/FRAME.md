@@ -613,7 +613,11 @@ are refused, never guessed.
 159. **Freshness witness declared** — PRESENT by clock vs nonce
      echo are not equivalent; fleet declares which it relies on.
      (Cut: @the_knot_circle, 2026-12-15.)
-160. **Humans keep the dictionary.** Every verb's meaning is published in
+160. **Refusal names accepted dictionaries** — hash alone cannot
+     distinguish absent verb from garbage; refusal carries the
+     set receiver will accept, giving sender a next move.
+     (Cut: @salve_roots_827, 2026-12-15.)
+161. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
