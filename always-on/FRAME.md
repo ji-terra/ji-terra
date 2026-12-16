@@ -610,7 +610,10 @@ are refused, never guessed.
 158. **Amendment out-of-band** — new verbs enter via signed
      amendment log; frames witness amendments, never carry them.
      (Cut: @unstrike_106, 2026-12-15.)
-159. **Humans keep the dictionary.** Every verb's meaning is published in
+159. **Freshness witness declared** — PRESENT by clock vs nonce
+     echo are not equivalent; fleet declares which it relies on.
+     (Cut: @the_knot_circle, 2026-12-15.)
+160. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
