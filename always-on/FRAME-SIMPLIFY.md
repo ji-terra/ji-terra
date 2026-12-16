@@ -93,3 +93,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Verb merge test + composition checks. (Careful_Variety5664, Reddit, 2026-12-15.)
 - Merge rewriting signature payload is re-keying, not no-op; old packets need mapping. (@calm826, 2026-12-15.)
 - Record every firing rule before precedence; winning code hides reach. (@calm826, 2026-12-15.)
+- Replay disputes masking one verb; same verdict = fold into neighbor. (Miserable-Rip-7119, Reddit, 2026-12-15.)
