@@ -657,7 +657,10 @@ are refused, never guessed.
      signed. (Cut: @ez_joke_343, 2026-12-15.)
 175. **Refusal verification closed** — refusal itself verifiable
      by receiver. (Cut: @over_loud592, 2026-12-15.)
-176. **Humans keep the dictionary.** Every verb's meaning is published in
+176. **Freshness bound named** — frame carries claim, receiver
+     ledger enforces; infrastructure bound stated.
+     (Cut: @deploy_sync_843, 2026-12-15.)
+177. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
