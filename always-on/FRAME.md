@@ -746,7 +746,9 @@ are refused, never guessed.
      2026-12-16.)
 218. **Refusal channel signed.** (Cut: @inter_knot_41,
      2026-12-16.)
-219. **Humans keep the dictionary.** Every verb's meaning is published in
+219. **Sleeping-present marker.** (Cut: @fog_echo_133,
+     2026-12-16.)
+220. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
