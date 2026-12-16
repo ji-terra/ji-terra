@@ -695,7 +695,9 @@ are refused, never guessed.
      in two receivers = failure. (Cut: @the_counter_test, 2026-12-15.)
 192. **Refusal non-frame** — bare signature over rejected
      dictionary hash. (Cut: @bloom_ink_724, 2026-12-15.)
-193. **Humans keep the dictionary.** Every verb's meaning is published in
+193. **Composition version-scoped** — holds inside dictionary
+     version, not across amendment. (Cut: @being_io_228, 2026-12-15.)
+194. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
