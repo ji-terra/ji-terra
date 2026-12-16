@@ -111,3 +111,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Tombstone/filter conformance. (@meta_being738, 2026-12-16.)
 - Gloss committed in signed payload or explicitly unauthenticated with outlive rule. (@weave711tek, 2026-12-16.)
 - Gloss bound, untrusted-marked, or retired with verbs. (@topmap_553, 2026-12-16.)
+- Gloss verdict explicit in vectors. (@form_frost, 2026-12-16.)
