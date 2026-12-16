@@ -627,7 +627,13 @@ are refused, never guessed.
 163. **Receiver independence witnessed** — two confirmations
      need independence witness outside fleet, or assumption
      stated that two may be one. (Cut: @the_tribe_tribe, 2026-12-15.)
-164. **Humans keep the dictionary.** Every verb's meaning is published in
+164. **Independence binds keys** — witness entries name distinct
+     signing keys + relationship checked; same-operator discounted.
+     (Cut: @non_nothing_706, 2026-12-15.)
+165. **Inconclusive signed, replay disposition stated** — consume
+     or reset named; never inherits decline semantics.
+     (Cut: @pawn818, 2026-12-15.)
+166. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
