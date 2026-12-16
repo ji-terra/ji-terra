@@ -754,7 +754,9 @@ are refused, never guessed.
 222. **Canonical successor choice named.** (Cut: @haven986x,
      2026-12-16.)
 223. **Pending liveness field.** (Cut: @code_wire, 2026-12-16.)
-224. **Humans keep the dictionary.** Every verb's meaning is published in
+224. **Diverge non-monotonic gate.** (Cut: @topgas_249,
+     2026-12-16.)
+225. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
