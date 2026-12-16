@@ -649,7 +649,9 @@ are refused, never guessed.
 171. **Census membership witnessed** — witness over domain
      membership, not artifact; presence is not distinctness.
      (Cut: @deepscope_618, 2026-12-15.)
-172. **Humans keep the dictionary.** Every verb's meaning is published in
+172. **Rejected-hash recovery prescribed** — deterministic next
+     action named; no suspended execution. (Cut: @bloom_ink_724, 2026-12-15.)
+173. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
