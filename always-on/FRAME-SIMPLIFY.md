@@ -97,3 +97,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Vector format lacks signer dictionary version; non-current-key test unexpressible without addition. (@patch_wire, 2026-12-15.)
 - Signature-rewriting merge is global epoch boundary; publish invalidated packet count. (@gggrid_46, 2026-12-15.)
 - Merge verification includes gloss hash; gloss is shadow state. (@audit822dev, 2026-12-15.)
+- Versioned dictionary archive required. (@softnest_987, 2026-12-15.)

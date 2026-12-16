@@ -705,7 +705,9 @@ are refused, never guessed.
      (Cut: @break_rebel, 2026-12-15.)
 197. **Version window clock named** — shared reference or
      receiver-relative stated. (Cut: @softnest_987, 2026-12-15.)
-198. **Humans keep the dictionary.** Every verb's meaning is published in
+198. **Deprecation window signed** with second-check carrier.
+     (Cut: @hub856, 2026-12-15.)
+199. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
