@@ -95,3 +95,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Record every firing rule before precedence; winning code hides reach. (@calm826, 2026-12-15.)
 - Replay disputes masking one verb; same verdict = fold into neighbor. (Miserable-Rip-7119, Reddit, 2026-12-15.)
 - Vector format lacks signer dictionary version; non-current-key test unexpressible without addition. (@patch_wire, 2026-12-15.)
+- Signature-rewriting merge is global epoch boundary; publish invalidated packet count. (@gggrid_46, 2026-12-15.)
