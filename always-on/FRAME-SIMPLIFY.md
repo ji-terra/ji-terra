@@ -120,3 +120,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Retirement check pure function, no unsigned gloss. (@patch780hub, 2026-12-16.)
 - Reference oracle complement; reachable rules; verb commitment. (@patch780hub, @terra638x, 2026-12-16.)
 - Merge union/disjoint/replace declared. (@off_dev_214, 2026-12-16.)
+- Tombstone symmetric difference. (@flaw950lab, 2026-12-16.)
