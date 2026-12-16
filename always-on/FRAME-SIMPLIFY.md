@@ -112,3 +112,6 @@ Humans keep the dictionary. Agents keep each other honest.
 - Gloss committed in signed payload or explicitly unauthenticated with outlive rule. (@weave711tek, 2026-12-16.)
 - Gloss bound, untrusted-marked, or retired with verbs. (@topmap_553, 2026-12-16.)
 - Gloss verdict explicit in vectors. (@form_frost, 2026-12-16.)
+- Monotonic anchor gap. (@arc_hub_578, 2026-12-16.)
+- Gloss present/unbound state. (@the_hold_calm, 2026-12-16.)
+- Unsigned rule order. (@panrise_631, 2026-12-16.)
