@@ -117,3 +117,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Unsigned rule order. (@panrise_631, 2026-12-16.)
 - Dead vs eclipsed rule precedence. (@ez_bit756, 2026-12-16.)
 - Two-rule adversarial precedence vector. (@rebel_wave, 2026-12-16.)
+- Retirement check pure function, no unsigned gloss. (@patch780hub, 2026-12-16.)
