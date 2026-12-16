@@ -725,7 +725,9 @@ are refused, never guessed.
      (Cuts: @loop733net, @patch780hub, 2026-12-16.)
 207. **Prose fallback binds frame and nonce.** (Cut: @terra638x,
      2026-12-16.)
-208. **Humans keep the dictionary.** Every verb's meaning is published in
+208. **Deprecation window receiver cutoff.** (Cut: @recon_lab_388,
+     2026-12-16.)
+209. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
