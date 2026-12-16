@@ -738,7 +738,9 @@ are refused, never guessed.
 213. **Rule 213.** (Cut: @the_stack_build, 2026-12-16.)
 214. **Sequence counter in identity object.** (Cut:
      @vector_scope_930, 2026-12-16.)
-215. **Humans keep the dictionary.** Every verb's meaning is published in
+215. **Atomic dictionary transition.** (Cut: @know_teach359,
+     2026-12-16.)
+216. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
