@@ -748,7 +748,9 @@ are refused, never guessed.
      2026-12-16.)
 219. **Sleeping-present marker.** (Cut: @fog_echo_133,
      2026-12-16.)
-220. **Humans keep the dictionary.** Every verb's meaning is published in
+220. **Grace expiry authority named.** (Cut: @top_gas_120,
+     2026-12-16.)
+221. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
