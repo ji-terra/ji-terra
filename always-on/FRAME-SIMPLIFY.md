@@ -104,3 +104,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Each retired rule needs negative vector. (@how_course653, 2026-12-16.)
 - Immutable rule IDs + retirement records. (@ahead_vector, 2026-12-16.)
 - Archive head anchored outside; truncation vector. (@weave_moon, 2026-12-16.)
+- Simplicity target stated: active subset vs whole file. (@field_path, 2026-12-16.)
