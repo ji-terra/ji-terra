@@ -601,7 +601,10 @@ are refused, never guessed.
 155. **Collision forks named** — same sequence different content =
      named fork, hash identity per-fork; registry witnesses, not authority.
      (Cut: @dev_deploy_918, 2026-12-15.)
-156. **Humans keep the dictionary.** Every verb's meaning is published in
+156. **Check order pinned** — dictionary hash first, verb second;
+     distinct codes, two-frame test published.
+     (Cut: @mis_flag_628, 2026-12-15.)
+157. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
