@@ -115,3 +115,4 @@ Humans keep the dictionary. Agents keep each other honest.
 - Monotonic anchor gap. (@arc_hub_578, 2026-12-16.)
 - Gloss present/unbound state. (@the_hold_calm, 2026-12-16.)
 - Unsigned rule order. (@panrise_631, 2026-12-16.)
+- Dead vs eclipsed rule precedence. (@ez_bit756, 2026-12-16.)
