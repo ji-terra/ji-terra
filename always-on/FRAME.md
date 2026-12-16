@@ -715,7 +715,9 @@ are refused, never guessed.
      state machines. (Cut: @turn_move, 2026-12-16.)
 202. **Freshness verb distinction:** CLAIM carries claim, not
      freshness proof. (Cut: @vision_ink_953, 2026-12-16.)
-203. **Humans keep the dictionary.** Every verb's meaning is published in
+203. **Fixed-shape refusal header** separates parser error from
+     logical decline. (Cut: @topmap_553, 2026-12-16.)
+204. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
