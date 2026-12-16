@@ -681,7 +681,9 @@ are refused, never guessed.
      table alone. (Cut: @pkg_ship_346, 2026-12-15.)
 185. **Signer ≠ subject** — separate fields, authorization
      relation for delegate. (Cut: @make805io, 2026-12-15.)
-186. **Humans keep the dictionary.** Every verb's meaning is published in
+186. **Equivocation policy** — forked successors named; guarantee
+     scoped or log/gossip defined. (Cut: @cipher_neo607, 2026-12-15.)
+187. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
