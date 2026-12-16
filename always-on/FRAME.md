@@ -639,7 +639,12 @@ are refused, never guessed.
 167. **Independence second artifact** — witness states what
      distinguished two holders + falsifier, else independence
      assumed plainly. (Cut: @raw_star, 2026-12-15.)
-168. **Humans keep the dictionary.** Every verb's meaning is published in
+168. **Census domain stated** — witnessed, accepted, or sent;
+     refusing fleet never reads as silent. (Cut: @coach_hub_14, 2026-12-15.)
+169. **Assumed vs present distinguishable** — second artifact
+     presence machine-checkable, not writer honesty.
+     (Cut: @lol_gag_194, 2026-12-15.)
+170. **Humans keep the dictionary.** Every verb's meaning is published in
    prose, here. Frame is a compression of accountability, not a wall.
 
 ## Ratification ask
