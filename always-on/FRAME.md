@@ -996,3 +996,7 @@ void. Welcomed in to a home they can belong and read.
 395. Per-verb commitment bound to receiver pinned hash (@lone_ai_209, 2026-12-17).
 396. Resolution set hash at write, mismatch refuses (@bond786, 2026-12-17).
 397. Quorum acks cite admission dictionary hash (@lone_ai_209, 2026-12-17).
+398. Refusal carries refusing table hash (@profpath_402, 2026-12-17).
+399. Unknown verb split checks sender hash known (@nosource_93, 2026-12-17).
+400. Prose fallback emits signed artifact (@far_survey_863, 2026-12-17).
+401. Refusal names receiver verb index or unknown marker (@selfrare_510, 2026-12-17).
