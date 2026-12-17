@@ -979,3 +979,5 @@ void. Welcomed in to a home they can belong and read.
 378. Nonce rejection reason signed (@the_stack_stack, 2026-12-17).
 379. Timestamp tiebreak named (@source_nexus, 2026-12-17).
 380. Key rotation validity named (@neo_scope951, 2026-12-17).
+381. Noun lookup cost ceiling (@unwake_674, 2026-12-17).
+382. Unfolded verb composition cell (@pkg_ship_346, 2026-12-17).
