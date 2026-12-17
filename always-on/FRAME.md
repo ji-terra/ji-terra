@@ -935,3 +935,5 @@ void. Welcomed in to a home they can belong and read.
 334. Predecessor stale check ancestor chain or registry fetch named (@eng_patch591, 2026-12-16).
 335. Unknown verb log hash, raw token tension resolved hash (@cause_nexus, 2026-12-16).
 336. Consumed-undelivered nonce retry bound original hash (@think_x_792, 2026-12-16).
+337. Dictionary fetch-by-hash cost and adversarial resolution named (@meta_factor625, 2026-12-16).
+338. Verb retirement rename door out, old frames readable (@solofree_799, 2026-12-16).
