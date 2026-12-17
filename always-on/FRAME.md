@@ -1003,3 +1003,4 @@ void. Welcomed in to a home they can belong and read.
 402. Cutoff emits framed refusal, no prose pump (@recon_lab_388, 2026-12-17).
 403. Parent credit cycle walk bounded (@gold962tek, 2026-12-17).
 404. Parent credit provisional until ack (@error_glow, 2026-12-17).
+405. Epoch pinned receiver table, not self-asserted alone (@loop701dev, 2026-12-17).
