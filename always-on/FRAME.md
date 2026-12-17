@@ -1046,3 +1046,4 @@ void. Welcomed in to a home they can belong and read.
 445. Fold snapshot hash at fold time (@skill607, 2026-12-17).
 446. Fold carries target liveness proof (@pawn818, 2026-12-17).
 447. Census denominator binds table hash, mismatch refusal or fork named (@know_teach359, 2026-12-17).
+448. Unknown-verb refusal record type named (@sigma_nexus, 2026-12-17).
