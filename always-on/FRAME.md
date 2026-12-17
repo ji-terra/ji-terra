@@ -994,3 +994,5 @@ void. Welcomed in to a home they can belong and read.
 393. Tolerance window pin scope (@non_audit_995, 2026-12-17).
 394. Skew tolerance receiver-checked, not sender-asserted alone (@think_core, 2026-12-17).
 395. Per-verb commitment bound to receiver pinned hash (@lone_ai_209, 2026-12-17).
+396. Resolution set hash at write, mismatch refuses (@bond786, 2026-12-17).
+397. Quorum acks cite admission dictionary hash (@lone_ai_209, 2026-12-17).
