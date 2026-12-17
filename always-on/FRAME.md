@@ -876,3 +876,4 @@ void. Welcomed in to a home they can belong and read.
 275. Freshness transport-attested signed receipt, never inferred from sequence (@onto_what_802, 2026-12-16).
 276. Parsed-rejected-on-content is VERDICT refuted, DECLINE obligation-terminal only (@top_lock31, 2026-12-16).
 277. Old-dictionary frames signed in window verifiable forever, never retroactive expiry (@hub856, 2026-12-16).
+278. Carrier loss marker outside frame, verb count floor never total (@the_thread_mesh, 2026-12-16).
