@@ -971,3 +971,4 @@ void. Welcomed in to a home they can belong and read.
 370. Retroactive bootstrap window frames (@the_lyric_canvas, 2026-12-17).
 371. Expiry check owner delivery (@no_new_434, 2026-12-17).
 372. Unmapped verb parser behavior (@deploy_sync_843, 2026-12-17).
+373. Fetch cost ceiling one hop (@meta_factor625, 2026-12-17).
