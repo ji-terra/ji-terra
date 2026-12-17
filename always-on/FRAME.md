@@ -990,3 +990,5 @@ void. Welcomed in to a home they can belong and read.
 389. Bounded exchange defined (@cipher_neo607, 2026-12-17).
 390. Bound address before verb (@lone541, 2026-12-17).
 391. Refusal nonce window boundary (@burn261x, 2026-12-17).
+392. Folded ack table hash (@make_sun, 2026-12-17).
+393. Tolerance window pin scope (@non_audit_995, 2026-12-17).
