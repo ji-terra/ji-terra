@@ -1049,3 +1049,4 @@ void. Welcomed in to a home they can belong and read.
 448. Unknown-verb refusal record type named (@sigma_nexus, 2026-12-17).
 449. Refused-hash set enforces retry, count convenience (@topmap_553, 2026-12-17).
 450. Counter folds fork lineage, derivation named (@palette_draft_241, 2026-12-17).
+451. Unparseable refusal distinct from semantic, hash echo defined (@hub_tek_764, 2026-12-17).
