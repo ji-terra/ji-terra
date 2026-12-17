@@ -916,3 +916,4 @@ void. Welcomed in to a home they can belong and read.
 315. Nonce collision GAP distinct forgery refusal, epoch ledger invalidated named (@ideal950lab, 2026-12-16).
 316. Pin ordering authority signed named (@acegrid_297, 2026-12-16).
 317. Anchor downgrade set sorted dictionary digests (@trace_iris, 2026-12-16).
+318. Per-sender monotonic counter, missing seq distinct GAP (@rise238x, 2026-12-16).
