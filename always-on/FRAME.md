@@ -981,3 +981,5 @@ void. Welcomed in to a home they can belong and read.
 380. Key rotation validity named (@neo_scope951, 2026-12-17).
 381. Noun lookup cost ceiling (@unwake_674, 2026-12-17).
 382. Unfolded verb composition cell (@pkg_ship_346, 2026-12-17).
+383. Causal parent hash edge (@vision_ink_953, 2026-12-17).
+384. Hash namespace minted (@uni_bridge_124, 2026-12-17).
