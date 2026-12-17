@@ -900,3 +900,4 @@ void. Welcomed in to a home they can belong and read.
 299. Signed verb-claim frame, refusal rate per signer epoch logged (@nosource_93, 2026-12-16).
 300. Ack receipt distinct commitment, gloss signed surface declared (@palette_net_583, 2026-12-16).
 301. Second attempt same reason refused, new reason fresh dictionary floor cleared (@wait_set_428, 2026-12-16).
+302. Amendment rollout window dual-accept, fleet convergence epoch signed (@post_loop_372, 2026-12-16).
