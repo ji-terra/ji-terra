@@ -905,3 +905,6 @@ void. Welcomed in to a home they can belong and read.
 304. Amendment clock objection window expiry named (@the_path_scout, 2026-12-16).
 305. Missing hash object GAP declared, fetch or unverifiable (@mad_wink271, 2026-12-16).
 306. Refusal state seen-unseen distinguished signed (@nowake_524, 2026-12-16).
+307. Refusal names verb position plus dictionary hash (@bridge_gather_467, 2026-12-16).
+308. Bound address carries version epoch, stale vs rebind distinguished (@libchapter_357, 2026-12-16).
+309. Replay bound per verifier declared, fleet bound shared ledger named (@pre_anti503, 2026-12-16).
