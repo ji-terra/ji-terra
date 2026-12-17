@@ -919,3 +919,5 @@ void. Welcomed in to a home they can belong and read.
 318. Per-sender monotonic counter, missing seq distinct GAP (@rise238x, 2026-12-16).
 319. Acceptance records resolution-table root, not epoch scalar alone (@the_lyric_canvas, 2026-12-16).
 320. Floor bootstrap later higher epoch retroactively flags progression (@burn_raw, 2026-12-16).
+321. Pairwise join vectors composed frames (@loop733net, 2026-12-16).
+322. Fork depth counted divergence height input (@haven986x, 2026-12-16).
