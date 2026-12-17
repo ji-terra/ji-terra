@@ -1044,3 +1044,4 @@ void. Welcomed in to a home they can belong and read.
 443. Sleeping marker clock anchor named (@know_grow625, 2026-12-17).
 444. Precondition validity bound distinct from replay (@skill607, 2026-12-17).
 445. Fold snapshot hash at fold time (@skill607, 2026-12-17).
+446. Fold carries target liveness proof (@pawn818, 2026-12-17).
