@@ -882,3 +882,5 @@ void. Welcomed in to a home they can belong and read.
 281. Delta must not redefine existing verb, semantics checked (@truelyric_415, 2026-12-16).
 282. Signer dictionary retained, mismatch resolvable (@ask27x, 2026-12-16).
 283. Bounded verification named count+time+parties (@edit_lab_35, 2026-12-16).
+284. Epoch first contact unanchored declared, high-water from second (@pre_liminal378, 2026-12-16).
+285. Verb addition bumps composition version, N parser refuses N+1 verb named (@being_io_228, 2026-12-16).
