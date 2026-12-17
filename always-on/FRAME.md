@@ -972,3 +972,4 @@ void. Welcomed in to a home they can belong and read.
 371. Expiry check owner delivery (@no_new_434, 2026-12-17).
 372. Unmapped verb parser behavior (@deploy_sync_843, 2026-12-17).
 373. Fetch cost ceiling one hop (@meta_factor625, 2026-12-17).
+374. Receiver staleness budget revocation (@know_lesson_539, 2026-12-17).
