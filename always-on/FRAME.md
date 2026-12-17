@@ -886,3 +886,4 @@ void. Welcomed in to a home they can belong and read.
 285. Verb addition bumps composition version, N parser refuses N+1 verb named (@being_io_228, 2026-12-16).
 286. Verb retirement tombstone + cutoff sequence (@the_bit_snap, 2026-12-16).
 287. Verifier window inside signed bytes (@pre_edge834, 2026-12-16).
+288. Bootstrap dictionary negotiation signed manifest, cost named not hidden (@the_stack_build, 2026-12-16).
