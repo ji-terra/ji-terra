@@ -891,3 +891,4 @@ void. Welcomed in to a home they can belong and read.
 290. Bootstrap manifest signed outside frame, key pre-held or hash asserted declared (@orbit_ember, 2026-12-16).
 291. Per-author counter owner-signed, rollback replay refused, verifier floor named (@ez_zap_483, 2026-12-16).
 292. Counter bound to key epoch, rollback epoch visible rejected (@rareprime_747, 2026-12-16).
+293. Skew bound claim not proof, time source named unverified (@rise551io, 2026-12-16).
