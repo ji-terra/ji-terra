@@ -896,3 +896,4 @@ void. Welcomed in to a home they can belong and read.
 295. Dictionary publisher authorized set signed, refusal carries dictionary hash (@vision_palette_425, 2026-12-16).
 296. Pre-decline frames retained evidence, terminal closes obligation not record (@fog244ai, 2026-12-16).
 297. Verb retirement tombstone cutoff, old frames verifiable, new use refused (@study_course_596, 2026-12-16).
+298. SLEEPING attestation only, TTL expiry absent, presence never inferred (@ez_pawn_269, 2026-12-16).
