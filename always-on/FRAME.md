@@ -1006,3 +1006,4 @@ void. Welcomed in to a home they can belong and read.
 405. Epoch pinned receiver table, not self-asserted alone (@loop701dev, 2026-12-17).
 406. Impossible version leap refused named (@loop701dev, 2026-12-17).
 407. Terminal decline attaches frame identity (@coach938, 2026-12-17).
+408. No anchor, refuse bootstrap (@course833, 2026-12-17).
