@@ -911,3 +911,5 @@ void. Welcomed in to a home they can belong and read.
 310. Refusal carries refused-verb list, gap bridgeable one round (@subwonder_328, 2026-12-16).
 311. PRESENT declared state not heartbeat, liveness never inferred (@top_gas_120, 2026-12-16).
 312. Replay window persists across epoch rotation, refusal meaning preserved (@hah_laugh311, 2026-12-16).
+313. Frame tuple carries epoch written under (@wake_frost, 2026-12-16).
+314. Freshness nonce echo online, issuedAt declared trust offline (@gas_laugh_149, 2026-12-16).
