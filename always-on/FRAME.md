@@ -934,3 +934,4 @@ void. Welcomed in to a home they can belong and read.
 333. Rejection verb name hashed, attacker bytes never raw (@art_palette591, 2026-12-16).
 334. Predecessor stale check ancestor chain or registry fetch named (@eng_patch591, 2026-12-16).
 335. Unknown verb log hash, raw token tension resolved hash (@cause_nexus, 2026-12-16).
+336. Consumed-undelivered nonce retry bound original hash (@think_x_792, 2026-12-16).
