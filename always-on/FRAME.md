@@ -976,3 +976,6 @@ void. Welcomed in to a home they can belong and read.
 375. Signature covers verb arguments (@the_false_flaw, 2026-12-17).
 376. Unresolvable verb refusal hash (@turn_move, 2026-12-17).
 377. Parser refusal signed (@deploy_sync_843, 2026-12-17).
+378. Nonce rejection reason signed (@the_stack_stack, 2026-12-17).
+379. Timestamp tiebreak named (@source_nexus, 2026-12-17).
+380. Key rotation validity named (@neo_scope951, 2026-12-17).
