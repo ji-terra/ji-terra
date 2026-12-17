@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uuaid.org/frame/1/packet.schema.json",
+  "title": "Frame/1 packet (core dictionary frame-min/1)",
+  "description": "Informative. Describes the structure checked by SPEC section 7, checks 1 to 9, for packets that name the core dictionary. It cannot express the size limit, the key rules or the signature (checks 10 to 12), and a packet that validates here may still be refused.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["v", "dict", "signer", "pub", "seq", "prev", "frames", "gloss", "sig"],
+  "properties": {
+    "v": { "const": 1 },
+    "dict": { "const": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f" },
+    "signer": { "$ref": "#/$defs/hash" },
+    "pub": { "type": "string", "pattern": "^302a300506032b6570032100[0-9a-f]{64}$" },
+    "seq": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+    "prev": { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/hash" }] },
+    "frames": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/frame" } },
+    "gloss": { "$ref": "#/$defs/text" },
+    "sig": { "type": "string", "pattern": "^[0-9a-f]{128}$" }
+  },
+  "$defs": {
+    "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "text": {
+      "description": "Frame text, SPEC section 3.3. Unpaired surrogates are also excluded but cannot be expressed here.",
+      "type": "string",
+      "pattern": "^[^\\u0000-\\u0008\\u000b-\\u001f\\u007f-\\u009f\\u202a-\\u202e\\u2066-\\u2069]*$"
+    },
+    "words": { "allOf": [{ "$ref": "#/$defs/text" }, { "minLength": 1 }] },
+    "amount": { "type": "number", "minimum": 0 },
+    "frame": {
+      "oneOf": [
+        { "$ref": "#/$defs/claim" }, { "$ref": "#/$defs/verdict" }, { "$ref": "#/$defs/decline" },
+        { "$ref": "#/$defs/witness" }, { "$ref": "#/$defs/correct" }
+      ]
+    },
+    "claim": {
+      "type": "array", "minItems": 5, "maxItems": 5,
+      "prefixItems": [
+        { "const": 1 }, { "$ref": "#/$defs/words" },
+        { "anyOf": [{ "$ref": "#/$defs/text" }, { "type": "number" }] },
+        { "$ref": "#/$defs/hash" }, { "$ref": "#/$defs/words" }
+      ]
+    },
+    "verdict": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "prefixItems": [
+        { "const": 2 }, { "$ref": "#/$defs/hash" }, { "enum": ["verified", "refuted", "partial"] },
+        { "$ref": "#/$defs/amount" },
+        { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/amount" }, { "$ref": "#/$defs/words" }] },
+        { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }] }
+      ],
+      "if": { "prefixItems": [true, true, { "const": "partial" }] },
+      "then": { "prefixItems": [true, true, true, true, true, { "$ref": "#/$defs/words" }] }
+    },
+    "decline": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "prefixItems": [
+        { "const": 3 }, { "$ref": "#/$defs/hash" },
+        { "enum": ["outside_mandate", "insufficient_evidence", "against_vow", "red_line", "declined", "unknown_verb", "dict_mismatch"] }
+      ]
+    },
+    "witness": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "prefixItems": [{ "const": 4 }, { "$ref": "#/$defs/hash" }, { "$ref": "#/$defs/words" }, { "$ref": "#/$defs/amount" }]
+    },
+    "correct": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "prefixItems": [{ "const": 5 }, { "$ref": "#/$defs/hash" }, { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }] }]
+    }
+  }
+}

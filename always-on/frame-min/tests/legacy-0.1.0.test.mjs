@@ -1,4 +1,4 @@
-import {newKey,claim,verdict,decline,witness,correct,verify,adjudicate,packet,DICT_HASH} from './frame-min.mjs';
+import {newKey,claim,verdict,decline,witness,correct,verify,adjudicate,packet,DICT_HASH} from '../frame-min.mjs';
 let n=0,f=0; const t=(name,c)=>{n++; if(!c){f++;console.log('FAIL',name);} };
 const a=newKey(),b=newKey();
 const c=claim({key:a,signer:'agent-a',subject:'square-listings',value:2,evidence:'e'.repeat(64),falsifier:'listings!=2',gloss:'two listings'});

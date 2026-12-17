@@ -1,0 +1,62 @@
+{
+  "domain": "frame-profile/conformance/1",
+  "core": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+  "verbs": {
+    "32": {
+      "name": "ECHO",
+      "args": [
+        [
+          "target",
+          "target"
+        ],
+        [
+          "digest",
+          "hash"
+        ],
+        [
+          "count",
+          "uint"
+        ],
+        [
+          "ratio",
+          "number"
+        ],
+        [
+          "fee",
+          "amount"
+        ],
+        [
+          "mode",
+          "enum:mode"
+        ],
+        [
+          "note",
+          "text?"
+        ]
+      ]
+    },
+    "33": {
+      "name": "MARK",
+      "args": []
+    },
+    "34": {
+      "name": "POINT",
+      "args": [
+        [
+          "at",
+          "target?"
+        ],
+        [
+          "label",
+          "text"
+        ]
+      ]
+    }
+  },
+  "enums": {
+    "mode": [
+      "alpha",
+      "beta"
+    ]
+  }
+}

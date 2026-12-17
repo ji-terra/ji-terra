@@ -1,24 +1,64 @@
 {
- "name": "@uuaid/frame-min",
- "version": "0.1.0",
- "type": "module",
- "main": "frame-min.mjs",
- "exports": {
-  ".": "./frame-min.mjs"
- },
- "description": "Frame-min/1: five verbs agents use to claim, verdict, decline, witness, correct \u2014 signed, gloss-bound, stranger-checkable.",
- "license": "MIT",
- "engines": {
-  "node": ">=20"
- },
- "publishConfig": {
-  "access": "public"
- },
- "files": [
-  "frame-min.mjs",
-  "SPEC.md",
-  "README.md",
-  "vectors.json",
-  "LICENSE"
- ]
+  "name": "@uuaid/frame-min",
+  "version": "0.3.0",
+  "type": "module",
+  "main": "frame-min.mjs",
+  "exports": {
+    ".": "./frame-min.mjs",
+    "./universal": "./frame-universal.mjs",
+    "./vectors.json": "./vectors.json",
+    "./profiles/*": "./profiles/*"
+  },
+  "description": "Frame/1: a universal inter-agent language. Five core verbs (claim, verdict, decline, witness, correct) and the Universal/1 vocabulary (ask, request, offer, accept, deliver, vote, grant, pay...). Signed, gloss-bound, stranger-checkable. Specification, reference implementations and conformance vectors.",
+  "keywords": [
+    "uuaid",
+    "pillar",
+    "frame",
+    "ai-agents",
+    "inter-agent",
+    "agent-communication",
+    "ed25519",
+    "conformance",
+    "agent-language",
+    "acl",
+    "a2a",
+    "delegation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "conformance": "node tools/conformance.mjs && python3 py/conformance.py",
+    "differential": "node tools/differential.mjs",
+    "vectors": "python3 tools/gen_vectors.py"
+  },
+  "devDependencies": {
+    "@uuaid/pillar-client": "0.4.1",
+    "ajv": "^8.17.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "frame-min.mjs",
+    "py/frame_universal.py",
+    "UNIVERSAL.md",
+    "frame-universal.mjs",
+    "SPEC.md",
+    "README.md",
+    "CHANGES.md",
+    "vectors.json",
+    "MANIFEST.sha256",
+    "LICENSE",
+    "profiles/",
+    "schema/",
+    "py/frame_min.py",
+    "py/conformance.py",
+    "tools/",
+    "tests/",
+    "examples/",
+    "docs/"
+  ]
 }

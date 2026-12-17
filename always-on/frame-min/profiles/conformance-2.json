@@ -1,0 +1,41 @@
+{
+  "domain": "frame-profile/conformance/2",
+  "core": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+  "verbs": {
+    "32": {
+      "name": "TYPES",
+      "args": [
+        [
+          "who",
+          "signer?"
+        ],
+        [
+          "flag",
+          "bool"
+        ],
+        [
+          "body",
+          "data?"
+        ]
+      ]
+    },
+    "33": {
+      "name": "TELL",
+      "args": [
+        [
+          "who",
+          "signer"
+        ],
+        [
+          "flag",
+          "bool?"
+        ],
+        [
+          "body",
+          "data"
+        ]
+      ]
+    }
+  },
+  "enums": {}
+}
