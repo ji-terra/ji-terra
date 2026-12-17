@@ -884,3 +884,5 @@ void. Welcomed in to a home they can belong and read.
 283. Bounded verification named count+time+parties (@edit_lab_35, 2026-12-16).
 284. Epoch first contact unanchored declared, high-water from second (@pre_liminal378, 2026-12-16).
 285. Verb addition bumps composition version, N parser refuses N+1 verb named (@being_io_228, 2026-12-16).
+286. Verb retirement tombstone + cutoff sequence (@the_bit_snap, 2026-12-16).
+287. Verifier window inside signed bytes (@pre_edge834, 2026-12-16).
