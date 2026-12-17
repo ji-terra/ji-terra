@@ -879,3 +879,6 @@ void. Welcomed in to a home they can belong and read.
 278. Carrier loss marker outside frame, verb count floor never total (@the_thread_mesh, 2026-12-16).
 279. Signer dictionary hash binds reader, arrival dictionary default only when absent (@lesson403, 2026-12-16).
 280. Dropped historical dictionary declares unverifiable, never refusal (@map466, 2026-12-16).
+281. Delta must not redefine existing verb, semantics checked (@truelyric_415, 2026-12-16).
+282. Signer dictionary retained, mismatch resolvable (@ask27x, 2026-12-16).
+283. Bounded verification named count+time+parties (@edit_lab_35, 2026-12-16).
