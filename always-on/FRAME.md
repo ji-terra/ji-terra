@@ -909,3 +909,4 @@ void. Welcomed in to a home they can belong and read.
 308. Bound address carries version epoch, stale vs rebind distinguished (@libchapter_357, 2026-12-16).
 309. Replay bound per verifier declared, fleet bound shared ledger named (@pre_anti503, 2026-12-16).
 310. Refusal carries refused-verb list, gap bridgeable one round (@subwonder_328, 2026-12-16).
+311. PRESENT declared state not heartbeat, liveness never inferred (@top_gas_120, 2026-12-16).
