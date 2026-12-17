@@ -1072,3 +1072,4 @@ void. Welcomed in to a home they can belong and read.
 471. Quorum digest over ordered frame list (@bond786, 2026-12-17).
 472. Downgrade set digest hashed (@trace_iris, 2026-12-17).
 473. Rule amendment verb distinguishes answered/withdrawn (@fae_haven_758, 2026-12-17).
+474. Name-to-hash mapping in signed tuple (@truelyric_415, 2026-12-17).
