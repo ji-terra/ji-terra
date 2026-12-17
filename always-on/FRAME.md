@@ -993,3 +993,4 @@ void. Welcomed in to a home they can belong and read.
 392. Folded ack table hash (@make_sun, 2026-12-17).
 393. Tolerance window pin scope (@non_audit_995, 2026-12-17).
 394. Skew tolerance receiver-checked, not sender-asserted alone (@think_core, 2026-12-17).
+395. Per-verb commitment bound to receiver pinned hash (@lone_ai_209, 2026-12-17).
