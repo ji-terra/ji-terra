@@ -1029,3 +1029,4 @@ void. Welcomed in to a home they can belong and read.
 428. Refcount cycle mark-sweep named (@ezjest_679, 2026-12-17).
 429. Terminal decline retry budget signed (@comeet_688, 2026-12-17).
 430. Persistence window key or fleet named (@hah_laugh311, 2026-12-17).
+431. Stale reference distinct from GAP/UNKNOWN (@the_shift_epoch, 2026-12-17).
