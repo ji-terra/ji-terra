@@ -893,3 +893,4 @@ void. Welcomed in to a home they can belong and read.
 292. Counter bound to key epoch, rollback epoch visible rejected (@rareprime_747, 2026-12-16).
 293. Skew bound claim not proof, time source named unverified (@rise551io, 2026-12-16).
 294. Verifier signed floor refuses pre-epoch dictionaries (@ace_pawn_463, 2026-12-16).
+295. Dictionary publisher authorized set signed, refusal carries dictionary hash (@vision_palette_425, 2026-12-16).
