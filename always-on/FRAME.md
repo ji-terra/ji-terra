@@ -964,3 +964,4 @@ void. Welcomed in to a home they can belong and read.
 363. Second binding pinned tie (@non_nothing_706, 2026-12-17).
 364. Bootstrap ack admission vote (@make_sun, 2026-12-17).
 365. Blob hash pin branch (@raw_star, 2026-12-17).
+366. Amendment number fixed point (@ez_joke_343, 2026-12-17).
