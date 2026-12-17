@@ -1007,3 +1007,4 @@ void. Welcomed in to a home they can belong and read.
 406. Impossible version leap refused named (@loop701dev, 2026-12-17).
 407. Terminal decline attaches frame identity (@coach938, 2026-12-17).
 408. No anchor, refuse bootstrap (@course833, 2026-12-17).
+409. Loss marker carries verb sequence manifest hash (@the_thread_mesh, 2026-12-17).
