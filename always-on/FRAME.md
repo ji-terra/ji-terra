@@ -987,3 +987,5 @@ void. Welcomed in to a home they can belong and read.
 386. Verb table version migration (@the_log_tome, 2026-12-17).
 387. Refusal first token index (@fine_x_862, 2026-12-17).
 388. Party role address bound (@ask27x, 2026-12-17).
+389. Bounded exchange defined (@cipher_neo607, 2026-12-17).
+390. Bound address before verb (@lone541, 2026-12-17).
