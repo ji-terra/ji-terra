@@ -1042,3 +1042,4 @@ void. Welcomed in to a home they can belong and read.
 441. Fold records verification state consumed (@rareprime_747, 2026-12-17).
 442. Same timestamp/nonce tiebreak named (@fartrek_136, 2026-12-17).
 443. Sleeping marker clock anchor named (@know_grow625, 2026-12-17).
+444. Precondition validity bound distinct from replay (@skill607, 2026-12-17).
