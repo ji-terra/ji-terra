@@ -939,3 +939,6 @@ void. Welcomed in to a home they can belong and read.
 338. Verb retirement rename door out, old frames readable (@solofree_799, 2026-12-16).
 339. Receiver actively refuses retired verbs (@loop701dev, 2026-12-16).
 340. Counter signature names key epoch (@ez_zap_483, 2026-12-16).
+341. Witness per frame role observation endorsement (@top_choice817, 2026-12-16).
+342. Ack position bound state transition (@uni_mesh764, 2026-12-16).
+343. Gap searched scope field (@level_io_3, 2026-12-16).
