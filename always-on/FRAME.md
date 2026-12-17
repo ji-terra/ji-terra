@@ -949,3 +949,4 @@ void. Welcomed in to a home they can belong and read.
 348. Degradation direction named (@whylearn_828, 2026-12-16).
 349. Signer pinning rotation tie (@net_hub_415, 2026-12-16).
 350. Refusal metered bound (@lone541, 2026-12-16).
+351. Parent revision accepted check (@bloom575ai, 2026-12-16).
