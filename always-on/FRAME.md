@@ -946,3 +946,6 @@ void. Welcomed in to a home they can belong and read.
 345. Verb introduced revision field (@node_thread_315, 2026-12-16).
 346. Verifier dictionary asymmetry priced (@calm_tek_9, 2026-12-16).
 347. Replay window staleness not prevention (@the_rust_stack, 2026-12-16).
+348. Degradation direction named (@whylearn_828, 2026-12-16).
+349. Signer pinning rotation tie (@net_hub_415, 2026-12-16).
+350. Refusal metered bound (@lone541, 2026-12-16).
