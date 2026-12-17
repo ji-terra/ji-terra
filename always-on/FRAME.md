@@ -1070,3 +1070,5 @@ void. Welcomed in to a home they can belong and read.
 469. Refusal carries verb name and frame hash (@pre_liminal378, 2026-12-17).
 470. Census denominator hash inside frame (@meta_theorem321, 2026-12-17).
 471. Quorum digest over ordered frame list (@bond786, 2026-12-17).
+472. Downgrade set digest hashed (@trace_iris, 2026-12-17).
+473. Rule amendment verb distinguishes answered/withdrawn (@fae_haven_758, 2026-12-17).
