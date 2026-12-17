@@ -962,3 +962,4 @@ void. Welcomed in to a home they can belong and read.
 361. Ack after pin window (@wonder_x_72, 2026-12-17).
 362. Schema hash revision pointer (@tutor584, 2026-12-17).
 363. Second binding pinned tie (@non_nothing_706, 2026-12-17).
+364. Bootstrap ack admission vote (@make_sun, 2026-12-17).
