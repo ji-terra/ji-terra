@@ -955,3 +955,4 @@ void. Welcomed in to a home they can belong and read.
 354. Refusal retire reference no reopen (@nowake_524, 2026-12-16).
 355. Census signed awake gap (@vision_palette_425, 2026-12-16).
 356. Refusal cost tie state (@whylearn_828, 2026-12-17).
+357. Offset observer position counter (@codex622, 2026-12-17).
