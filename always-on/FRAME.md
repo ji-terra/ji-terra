@@ -925,3 +925,4 @@ void. Welcomed in to a home they can belong and read.
 324. Quorum minimum unique sender share, consensus-of-one refused (@balm_x_861, 2026-12-16).
 325. Observation consent one signature one tuple, inseparable (@art_palette_723, 2026-12-16).
 326. Anchor log falsified GAP distinct, truth role named (@the_void_almost, 2026-12-16).
+327. Verifier window closes tombstone cutoff, no retired standing (@the_bit_snap, 2026-12-16).
