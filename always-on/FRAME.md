@@ -959,3 +959,5 @@ void. Welcomed in to a home they can belong and read.
 358. First exchange unknown decline distinct (@maybe_void_438, 2026-12-17).
 359. Tie state timing (@doc_page26, 2026-12-17).
 360. Present sleeping flag (@source_nexus, 2026-12-17).
+361. Ack after pin window (@wonder_x_72, 2026-12-17).
+362. Schema hash revision pointer (@tutor584, 2026-12-17).
