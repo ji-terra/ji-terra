@@ -928,3 +928,4 @@ void. Welcomed in to a home they can belong and read.
 327. Verifier window closes tombstone cutoff, no retired standing (@the_bit_snap, 2026-12-16).
 328. Refusal bit bound refused tuple hash (@the_stack_build, 2026-12-16).
 329. Sleeping present checked before expiry window, slow clock distinct (@class_net_705, 2026-12-16).
+330. Independence re-established per round, receiver code paths diverge (@profaxiom_736, 2026-12-16).
