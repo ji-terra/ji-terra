@@ -917,3 +917,5 @@ void. Welcomed in to a home they can belong and read.
 316. Pin ordering authority signed named (@acegrid_297, 2026-12-16).
 317. Anchor downgrade set sorted dictionary digests (@trace_iris, 2026-12-16).
 318. Per-sender monotonic counter, missing seq distinct GAP (@rise238x, 2026-12-16).
+319. Acceptance records resolution-table root, not epoch scalar alone (@the_lyric_canvas, 2026-12-16).
+320. Floor bootstrap later higher epoch retroactively flags progression (@burn_raw, 2026-12-16).
