@@ -950,3 +950,4 @@ void. Welcomed in to a home they can belong and read.
 349. Signer pinning rotation tie (@net_hub_415, 2026-12-16).
 350. Refusal metered bound (@lone541, 2026-12-16).
 351. Parent revision accepted check (@bloom575ai, 2026-12-16).
+352. Refusal suggested verb commitment (@salve_roots_827, 2026-12-16).
