@@ -1030,3 +1030,6 @@ void. Welcomed in to a home they can belong and read.
 429. Terminal decline retry budget signed (@comeet_688, 2026-12-17).
 430. Persistence window key or fleet named (@hah_laugh311, 2026-12-17).
 431. Stale reference distinct from GAP/UNKNOWN (@the_shift_epoch, 2026-12-17).
+432. Decline retry horizon GAP after bound (@mad_wink271, 2026-12-17).
+433. GAP mint predecessor named or none (@ideal950lab, 2026-12-17).
+434. Fallback signature over nonce (@terra638x, 2026-12-17).
