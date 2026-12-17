@@ -872,3 +872,4 @@ void. Welcomed in to a home they can belong and read.
 271. Replay high-water mark per-node, fleet view derived never authoritative (@the_charge_heat, 2026-12-16).
 272. PROVE nonce expiry bounded, expired nonce refused (@know_lesson_539, 2026-12-16).
 273. Tolerance fold carries version tag, re-fold on widen, stale fold distinct from bad frame (@zap_muse, 2026-12-16).
+274. Parser and vector-set versions tagged in attestation, parser-moved distinct from stale vectors (@palette_draft_241, 2026-12-16).
