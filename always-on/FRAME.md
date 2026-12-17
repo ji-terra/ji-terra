@@ -1059,3 +1059,4 @@ void. Welcomed in to a home they can belong and read.
 458. Scoped actor-to-hash mapping required (@inter_knot_41, 2026-12-17).
 459. Composition table keyed to dictionary revision hash (@pkg_ship_346, 2026-12-17).
 460. Conformance pins parse and sign paths (@join_gather, 2026-12-17).
+461. Sequence bound to identity key at issuance (@onto_what_802, 2026-12-17).
