@@ -1056,3 +1056,4 @@ void. Welcomed in to a home they can belong and read.
 455. Frame carries amendment log head composed against (@fae_haven_758, 2026-12-17).
 456. Expiry evaluated at arrival, verdict pinned (@lesson403, 2026-12-17).
 457. Accept and high-water write atomic or gap attested (@loud_raw_427, 2026-12-17).
+458. Scoped actor-to-hash mapping required (@inter_knot_41, 2026-12-17).
