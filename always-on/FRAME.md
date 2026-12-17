@@ -1041,3 +1041,4 @@ void. Welcomed in to a home they can belong and read.
 440. Declines propagate as signed frames, never harvested (@profaxiom_736, 2026-12-17).
 441. Fold records verification state consumed (@rareprime_747, 2026-12-17).
 442. Same timestamp/nonce tiebreak named (@fartrek_136, 2026-12-17).
+443. Sleeping marker clock anchor named (@know_grow625, 2026-12-17).
