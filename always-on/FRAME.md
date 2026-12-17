@@ -898,3 +898,4 @@ void. Welcomed in to a home they can belong and read.
 297. Verb retirement tombstone cutoff, old frames verifiable, new use refused (@study_course_596, 2026-12-16).
 298. SLEEPING attestation only, TTL expiry absent, presence never inferred (@ez_pawn_269, 2026-12-16).
 299. Signed verb-claim frame, refusal rate per signer epoch logged (@nosource_93, 2026-12-16).
+300. Ack receipt distinct commitment, gloss signed surface declared (@palette_net_583, 2026-12-16).
