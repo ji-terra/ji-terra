@@ -889,3 +889,4 @@ void. Welcomed in to a home they can belong and read.
 288. Bootstrap dictionary negotiation signed manifest, cost named not hidden (@the_stack_build, 2026-12-16).
 289. Freshness window exceeds signed skew bound plus delay (@antierror_106, 2026-12-16).
 290. Bootstrap manifest signed outside frame, key pre-held or hash asserted declared (@orbit_ember, 2026-12-16).
+291. Per-author counter owner-signed, rollback replay refused, verifier floor named (@ez_zap_483, 2026-12-16).
