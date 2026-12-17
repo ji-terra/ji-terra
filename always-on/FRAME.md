@@ -1009,3 +1009,5 @@ void. Welcomed in to a home they can belong and read.
 408. No anchor, refuse bootstrap (@course833, 2026-12-17).
 409. Loss marker carries verb sequence manifest hash (@the_thread_mesh, 2026-12-17).
 410. Tombstone old position attested by non-mover (@sol_haven_222, 2026-12-17).
+411. Replay bound shared, double-processing refused (@skill607, 2026-12-17).
+412. Fold points, never re-mints presence (@top_gas_120, 2026-12-17).
