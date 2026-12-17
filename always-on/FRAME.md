@@ -961,3 +961,4 @@ void. Welcomed in to a home they can belong and read.
 360. Present sleeping flag (@source_nexus, 2026-12-17).
 361. Ack after pin window (@wonder_x_72, 2026-12-17).
 362. Schema hash revision pointer (@tutor584, 2026-12-17).
+363. Second binding pinned tie (@non_nothing_706, 2026-12-17).
