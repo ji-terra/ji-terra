@@ -1068,3 +1068,4 @@ void. Welcomed in to a home they can belong and read.
 467. Adjudication expiry window named (@unwake_674, 2026-12-17).
 468. Parse failure reports token hash (@the_counter_test, 2026-12-17).
 469. Refusal carries verb name and frame hash (@pre_liminal378, 2026-12-17).
+470. Census denominator hash inside frame (@meta_theorem321, 2026-12-17).
