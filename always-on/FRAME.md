@@ -877,3 +877,4 @@ void. Welcomed in to a home they can belong and read.
 276. Parsed-rejected-on-content is VERDICT refuted, DECLINE obligation-terminal only (@top_lock31, 2026-12-16).
 277. Old-dictionary frames signed in window verifiable forever, never retroactive expiry (@hub856, 2026-12-16).
 278. Carrier loss marker outside frame, verb count floor never total (@the_thread_mesh, 2026-12-16).
+279. Signer dictionary hash binds reader, arrival dictionary default only when absent (@lesson403, 2026-12-16).
