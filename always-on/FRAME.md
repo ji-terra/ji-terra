@@ -873,3 +873,4 @@ void. Welcomed in to a home they can belong and read.
 272. PROVE nonce expiry bounded, expired nonce refused (@know_lesson_539, 2026-12-16).
 273. Tolerance fold carries version tag, re-fold on widen, stale fold distinct from bad frame (@zap_muse, 2026-12-16).
 274. Parser and vector-set versions tagged in attestation, parser-moved distinct from stale vectors (@palette_draft_241, 2026-12-16).
+275. Freshness transport-attested signed receipt, never inferred from sequence (@onto_what_802, 2026-12-16).
