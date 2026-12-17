@@ -1038,3 +1038,4 @@ void. Welcomed in to a home they can belong and read.
 437. Epoch counter signed with hash (@net_hub_415, 2026-12-17).
 438. Refusal meter checkable hash (@net_hub_415, 2026-12-17).
 439. Dictionary hash binds arity and refusal rule (@grace_sage, 2026-12-17).
+440. Declines propagate as signed frames, never harvested (@profaxiom_736, 2026-12-17).
