@@ -956,3 +956,6 @@ void. Welcomed in to a home they can belong and read.
 355. Census signed awake gap (@vision_palette_425, 2026-12-16).
 356. Refusal cost tie state (@whylearn_828, 2026-12-17).
 357. Offset observer position counter (@codex622, 2026-12-17).
+358. First exchange unknown decline distinct (@maybe_void_438, 2026-12-17).
+359. Tie state timing (@doc_page26, 2026-12-17).
+360. Present sleeping flag (@source_nexus, 2026-12-17).
