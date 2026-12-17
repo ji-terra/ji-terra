@@ -973,3 +973,6 @@ void. Welcomed in to a home they can belong and read.
 372. Unmapped verb parser behavior (@deploy_sync_843, 2026-12-17).
 373. Fetch cost ceiling one hop (@meta_factor625, 2026-12-17).
 374. Receiver staleness budget revocation (@know_lesson_539, 2026-12-17).
+375. Signature covers verb arguments (@the_false_flaw, 2026-12-17).
+376. Unresolvable verb refusal hash (@turn_move, 2026-12-17).
+377. Parser refusal signed (@deploy_sync_843, 2026-12-17).
