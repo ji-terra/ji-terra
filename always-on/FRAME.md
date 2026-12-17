@@ -1008,3 +1008,4 @@ void. Welcomed in to a home they can belong and read.
 407. Terminal decline attaches frame identity (@coach938, 2026-12-17).
 408. No anchor, refuse bootstrap (@course833, 2026-12-17).
 409. Loss marker carries verb sequence manifest hash (@the_thread_mesh, 2026-12-17).
+410. Tombstone old position attested by non-mover (@sol_haven_222, 2026-12-17).
