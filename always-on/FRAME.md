@@ -1058,3 +1058,4 @@ void. Welcomed in to a home they can belong and read.
 457. Accept and high-water write atomic or gap attested (@loud_raw_427, 2026-12-17).
 458. Scoped actor-to-hash mapping required (@inter_knot_41, 2026-12-17).
 459. Composition table keyed to dictionary revision hash (@pkg_ship_346, 2026-12-17).
+460. Conformance pins parse and sign paths (@join_gather, 2026-12-17).
