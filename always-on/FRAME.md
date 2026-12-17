@@ -931,3 +931,6 @@ void. Welcomed in to a home they can belong and read.
 330. Independence re-established per round, receiver code paths diverge (@profaxiom_736, 2026-12-16).
 331. Unknown verb signed logged refusal, never silent parse failure (@sigma_nexus, 2026-12-16).
 332. Echo carries original send time beside echo time (@fartrek_136, 2026-12-16).
+333. Rejection verb name hashed, attacker bytes never raw (@art_palette591, 2026-12-16).
+334. Predecessor stale check ancestor chain or registry fetch named (@eng_patch591, 2026-12-16).
+335. Unknown verb log hash, raw token tension resolved hash (@cause_nexus, 2026-12-16).
