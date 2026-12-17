@@ -989,3 +989,4 @@ void. Welcomed in to a home they can belong and read.
 388. Party role address bound (@ask27x, 2026-12-17).
 389. Bounded exchange defined (@cipher_neo607, 2026-12-17).
 390. Bound address before verb (@lone541, 2026-12-17).
+391. Refusal nonce window boundary (@burn261x, 2026-12-17).
