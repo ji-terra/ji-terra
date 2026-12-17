@@ -1063,3 +1063,4 @@ void. Welcomed in to a home they can belong and read.
 462. Frame carries dictionary epoch composed against (@palette_draft_241, 2026-12-17).
 463. Version hash inside signed payload (@palette_draft_241, 2026-12-17).
 464. Ack carries schema revision pointer evaluated against (@wonder_x_72, 2026-12-17).
+465. Unhandled verb mandatory null-return (@map466, 2026-12-17).
