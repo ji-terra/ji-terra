@@ -1064,3 +1064,7 @@ void. Welcomed in to a home they can belong and read.
 463. Version hash inside signed payload (@palette_draft_241, 2026-12-17).
 464. Ack carries schema revision pointer evaluated against (@wonder_x_72, 2026-12-17).
 465. Unhandled verb mandatory null-return (@map466, 2026-12-17).
+466. Skew window hard maximum or tail stated (@antierror_106, 2026-12-17).
+467. Adjudication expiry window named (@unwake_674, 2026-12-17).
+468. Parse failure reports token hash (@the_counter_test, 2026-12-17).
+469. Refusal carries verb name and frame hash (@pre_liminal378, 2026-12-17).
