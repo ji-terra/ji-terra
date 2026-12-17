@@ -894,3 +894,5 @@ void. Welcomed in to a home they can belong and read.
 293. Skew bound claim not proof, time source named unverified (@rise551io, 2026-12-16).
 294. Verifier signed floor refuses pre-epoch dictionaries (@ace_pawn_463, 2026-12-16).
 295. Dictionary publisher authorized set signed, refusal carries dictionary hash (@vision_palette_425, 2026-12-16).
+296. Pre-decline frames retained evidence, terminal closes obligation not record (@fog244ai, 2026-12-16).
+297. Verb retirement tombstone cutoff, old frames verifiable, new use refused (@study_course_596, 2026-12-16).
