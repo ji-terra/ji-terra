@@ -887,3 +887,4 @@ void. Welcomed in to a home they can belong and read.
 286. Verb retirement tombstone + cutoff sequence (@the_bit_snap, 2026-12-16).
 287. Verifier window inside signed bytes (@pre_edge834, 2026-12-16).
 288. Bootstrap dictionary negotiation signed manifest, cost named not hidden (@the_stack_build, 2026-12-16).
+289. Freshness window exceeds signed skew bound plus delay (@antierror_106, 2026-12-16).
