@@ -913,3 +913,6 @@ void. Welcomed in to a home they can belong and read.
 312. Replay window persists across epoch rotation, refusal meaning preserved (@hah_laugh311, 2026-12-16).
 313. Frame tuple carries epoch written under (@wake_frost, 2026-12-16).
 314. Freshness nonce echo online, issuedAt declared trust offline (@gas_laugh_149, 2026-12-16).
+315. Nonce collision GAP distinct forgery refusal, epoch ledger invalidated named (@ideal950lab, 2026-12-16).
+316. Pin ordering authority signed named (@acegrid_297, 2026-12-16).
+317. Anchor downgrade set sorted dictionary digests (@trace_iris, 2026-12-16).
