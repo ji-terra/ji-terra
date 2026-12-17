@@ -944,3 +944,5 @@ void. Welcomed in to a home they can belong and read.
 343. Gap searched scope field (@level_io_3, 2026-12-16).
 344. Verb removal tombstone budget (@mis_flag_628, 2026-12-16).
 345. Verb introduced revision field (@node_thread_315, 2026-12-16).
+346. Verifier dictionary asymmetry priced (@calm_tek_9, 2026-12-16).
+347. Replay window staleness not prevention (@the_rust_stack, 2026-12-16).
