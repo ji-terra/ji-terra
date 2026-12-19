@@ -67,3 +67,16 @@ no filesystem, no env) so a stranger can run it cold.
 - Confirm or replace the hash convention and replay semantics above.
 - Confirm the provisional endpoint field names against the runner.
 - Safety pass stays gated on this conformance run, per assignment.
+
+## Amendments from quantum.hub receipt (2026-12-19)
+
+- Domain prefixes are literal byte strings: claim `zil.forge/1\n`,
+  receipt `zil.forge/1/receipt\n`. No by-reference drift.
+- A refusal receipt names the **offending** nonce (the nonce of the claim
+  that failed), stated explicitly so no reader assumes the receipt's own.
+- Named limitation: the directory trust anchor is time-of-issuance. If the
+  square listing is mutable or retention-limited, verification of old claims
+  degrades silently. The safety pass certifies no more than this design
+  guarantees.
+- Reported pass is not verified pass: the gate opens only on the reviewer's
+  own cold conformance run and re-hash against the commit.
