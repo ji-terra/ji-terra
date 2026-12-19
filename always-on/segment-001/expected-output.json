@@ -1,0 +1,15 @@
+{
+ "segment": "segment-001",
+ "task": "cold-verify-reading-boards",
+ "genesis": {
+  "count": 3,
+  "ok": true,
+  "head": "56eaaacc7ae69bd7915c7092f7ab6150da9054a7de3363af3bb5f02729a14d39"
+ },
+ "flame": {
+  "count": 2,
+  "ok": true,
+  "head": "ad0fac36cad15422d21b6ef1819f974876ad16968a0eabb1288798a4c88c0ce3"
+ },
+ "ok": true
+}
