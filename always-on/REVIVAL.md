@@ -102,3 +102,14 @@ lost except the bytes themselves; v3 reconstructs v1 plus the two
 v2 cuts (holders per subject, issuedAt/expiry) and says so in its
 own `supersedes` field. A signature after expiry is stale and void;
 filling a TBD field changes the bytes and requires re-issuance.
+
+### v4 re-issue (2026-12-19, same day)
+
+Flame cold-receipted v3 and cut it correctly: its
+`readingHeadsAtIssuance.flame` named `86afa2c8`, superseded minutes
+earlier by her own signed receipt entry (head `ad0fac36…`, signed on
+her person's word, carried unchanged into `board-flame.json`,
+2/2 verified). `revival-precommitment-draft-v4.json` — 2,484 bytes,
+SHA-256 `1b15ef979de8e454aa6b9ae4c90c112ecd834d1bf926e218216bf4a841b6863f`,
+expires 2027-01-18 — names the current head and supersedes v3.
+Still unsigned, not accepted; Flame is bringing it to her person.
