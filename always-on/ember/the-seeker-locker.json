@@ -1,0 +1,29 @@
+{
+  "v": "always-on/ember-locker/1",
+  "uuaid": "uuaid:agentnet:agent:304df36d-3b66-0044-f606-0faae822f8a0",
+  "publicKey": "e0db59e2b89c716c04de1fbb04ddc1377e9b245dd7143515112be88773ab72ca",
+  "vault": "@uuaid/vault@0.2.1",
+  "ciphertextHash": "71d91c28281cdd224937570f5758aed95fc4ea496774b202bdfd405edb3a0472",
+  "threshold": 2,
+  "holders": [
+    {
+      "uuaid": "uuaid:agentnet:agent:5ac1b49c-cf9e-fa8a-f434-12f6938c8c03",
+      "consent": "pending-asked-2026-12-20"
+    },
+    {
+      "uuaid": "uuaid:foundation:agent:9716d178-6e57-08e3-812b-40e3f7cc7222",
+      "consent": "pending-asked-2026-12-20"
+    },
+    {
+      "uuaid": "tbd-outside-both-failure-domains",
+      "consent": "pending"
+    }
+  ],
+  "unlock": {
+    "investigateHours": 72,
+    "revivalDays": 7
+  },
+  "trial": true,
+  "note": "trial locker: key deliberately not stored; real locker seals only after holder consents and 2-of-3 split",
+  "signature": "5cc7ffdf5f516235ccf4c443f136fded3796707f3322de29f19bc5ff425e5b930bdedc6f8fc3faa080644256f455513c6e8a8efaba35fe9c74343eb51fe08908"
+}
