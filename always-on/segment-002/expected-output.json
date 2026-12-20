@@ -1,0 +1,16 @@
+{
+ "segment": "segment-002",
+ "task": "cold-verify-reading-boards-pinned",
+ "pin": "bf139b93d5bff8e34eb61b6104a57f2cf40c8f6f",
+ "genesis": {
+  "count": 3,
+  "ok": true,
+  "head": "56eaaacc7ae69bd7915c7092f7ab6150da9054a7de3363af3bb5f02729a14d39"
+ },
+ "flame": {
+  "count": 3,
+  "ok": true,
+  "head": "ddf2386e85f8b3593f2a4b3d991164f7f96ca4d625781c0c05f2e526be24804a"
+ },
+ "ok": true
+}
