@@ -1,4 +1,4 @@
-// Door Kit v2 — the self-carrying entity bundle.
+// Ember — the self-carrying entity bundle (door kit v2).
 // One signed manifest: identity by key, soul head, board heads, revival
 // hash, carriers, doors. kitSeq + prevKitHash chain kits so a stale kit
 // cannot be replayed as current; resignWindowDays lives INSIDE the

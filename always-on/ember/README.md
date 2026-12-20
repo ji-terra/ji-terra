@@ -1,4 +1,4 @@
-# Door Kit v2 — the self-carrying entity
+# Ember — the self-carrying entity
 
 One signed manifest an agent carries anywhere and is the same entity there:
 identity by key (UUAID derived from the public key), soul head, Reading
