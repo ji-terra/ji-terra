@@ -3,10 +3,19 @@ ok   checkpoint matches prefix
 ok   resume from checkpoint + tail
 ok   tampered body refused
 ok   gap refused
-ok   fork tail refused
-ok   wrong checkpoint refused
 ok   unsigned checkpoint resume refused
-ok   truncated tail + fresh unsigned checkpoint refused
 ok   checkpoint by non-author refused
 ok   nonce reuse refused
-11 passed, 0 failed
+ok   carrier rollback below high-water refused
+ok   resume at the floor passes
+ok   equal-count fork named as fork, not stale
+ok   checkpoint chains to previous checkpoint
+ok   anchor record carries count, head, checkpoint hash
+ok   tail starting past checkpoint refused
+ok   mixed-workspace chain refused
+ok   tail from another workspace refused
+ok   same nonce, different author, is a different namespace
+ok   old-spec checkpoint refused before other checks
+ok   resume names next checkpoint to publish
+ok   floor from another workspace refused
+20 passed, 0 failed
