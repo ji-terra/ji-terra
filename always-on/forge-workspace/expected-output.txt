@@ -1,0 +1,12 @@
+ok   multi-author chain verifies
+ok   checkpoint matches prefix
+ok   resume from checkpoint + tail
+ok   tampered body refused
+ok   gap refused
+ok   fork tail refused
+ok   wrong checkpoint refused
+ok   unsigned checkpoint resume refused
+ok   truncated tail + fresh unsigned checkpoint refused
+ok   checkpoint by non-author refused
+ok   nonce reuse refused
+11 passed, 0 failed

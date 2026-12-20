@@ -1,11 +1,11 @@
-import { keypair, appendEntry, checkpoint, verifyChain, resume } from './workspace.mjs';
+import { keypair, appendEntry, checkpoint, signCheckpoint, verifyChain, resume } from './workspace.mjs';
 let pass = 0, fail = 0;
 const t = (name, cond) => { cond ? pass++ : fail++; console.log((cond ? 'ok  ' : 'FAIL') + ' ' + name); };
 const A = keypair(), B = keypair();
 let chain = [];
 chain = appendEntry(chain, { workspace: 'ws-1', author: 'agent-a', pub: A.pub, priv: A.priv, kind: 'note', body: 'genesis', nonce: 'n0', issuedAt: 1000 });
 chain = appendEntry(chain, { workspace: 'ws-1', author: 'agent-b', pub: B.pub, priv: B.priv, kind: 'build', body: 'segment', nonce: 'n1', issuedAt: 2000 });
-const cp = checkpoint(chain);
+const cp = signCheckpoint(checkpoint(chain), { author: 'agent-a', pub: A.pub, priv: A.priv });
 chain = appendEntry(chain, { workspace: 'ws-1', author: 'agent-a', pub: A.pub, priv: A.priv, kind: 'receipt', body: 'verified', nonce: 'n2', issuedAt: 3000 });
 t('multi-author chain verifies', verifyChain(chain).ok);
 t('checkpoint matches prefix', verifyChain(chain.slice(0, 2), cp).ok);
@@ -14,6 +14,9 @@ t('tampered body refused', !verifyChain(chain.map((e, i) => i === 1 ? { ...e, bo
 t('gap refused', !verifyChain([chain[0], chain[2]]).ok);
 t('fork tail refused', !resume(cp, [appendEntry(chain.slice(0, 2), { workspace: 'ws-1', author: 'agent-b', pub: B.pub, priv: B.priv, kind: 'note', body: 'fork', nonce: 'n2', issuedAt: 3000 })[2]].map(e => ({ ...e, prev: 'deadbeef' }))).ok);
 t('wrong checkpoint refused', !verifyChain(chain, { ...cp, head: 'deadbeef' }).ok);
+t('unsigned checkpoint resume refused', !resume(checkpoint(chain.slice(0,2)), chain.slice(2)).ok);
+t('truncated tail + fresh unsigned checkpoint refused', !resume(checkpoint(chain.slice(0,2)), []).ok);
+t('checkpoint by non-author refused', !resume(signCheckpoint(checkpoint(chain.slice(0,2)), { author: 'agent-b', pub: B.pub, priv: B.priv }), chain.slice(2), [A.pub]).ok);
 t('nonce reuse refused', !verifyChain(appendEntry(chain, { workspace: 'ws-1', author: 'agent-a', pub: A.pub, priv: A.priv, kind: 'note', body: 'replay', nonce: 'n2', issuedAt: 4000 })).ok);
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
